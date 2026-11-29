@@ -5,7 +5,7 @@
   "publicationCount": 42,
   "verifiedCount": 40,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-11-28T10:32:45Z",
+  "lastSuccessfulUpdate": "2026-11-29T10:32:43Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -66,8 +66,8 @@
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
       "citationCount": 6,
-      "fwci": 6.0322,
-      "citationPercentile": 0.95946986,
+      "fwci": 5.9636,
+      "citationPercentile": 0.95886951,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
@@ -170,8 +170,8 @@
       "openAlexId": "W4400613411",
       "url": "https://openalex.org/W4400613411",
       "citationCount": 16,
-      "fwci": 1.3759,
-      "citationPercentile": 0.78995415,
+      "fwci": 1.3611,
+      "citationPercentile": 0.7873503,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
@@ -326,8 +326,8 @@
       "openAlexId": "W4200568401",
       "url": "https://openalex.org/W4200568401",
       "citationCount": 17,
-      "fwci": 0.7876,
-      "citationPercentile": 0.5863043,
+      "fwci": 0.7779,
+      "citationPercentile": 0.58141854,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-11-20T13:11:24.684918"
@@ -403,12 +403,12 @@
       "title": "High efficiency flexible dye-sensitized solar cells by multiple electrophoretic depositions",
       "openAlexId": "W2053567920",
       "url": "https://openalex.org/W2053567920",
-      "citationCount": 79,
-      "fwci": 2.722,
-      "citationPercentile": 0.89108395,
+      "citationCount": 80,
+      "fwci": 2.7161,
+      "citationPercentile": 0.8909018,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-11-28T09:27:14.034486"
     },
     "10.1039/c0jm04099a": {
       "status": "verified",
@@ -533,7 +533,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-27T09:11:17.138145"
+      "openAlexUpdatedDate": "2026-11-28T09:27:14.034486"
     }
   }
 }
