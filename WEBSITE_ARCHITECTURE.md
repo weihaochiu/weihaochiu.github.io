@@ -149,6 +149,7 @@ flowchart TD
 | `scripts/update_journals.py` | 大型期刊資料更新器；彙整期刊識別、JCR profile、IF、quartile、來源與保留政策。 | publications + journal sources + existing JSON → `journals.json` |
 | `scripts/update_publication_authorships.py` | 更新作者／地址後立即計算並保存國際合作；人工鎖定 affiliation 與 collaboration 不受 OpenAlex/Crossref 覆蓋；`--collaboration-only` 可離線重算未鎖定資料。 | publications + Europe PMC/Crossref/OpenAlex/出版社 metadata → `publications.json` |
 | `scripts/export_ga4_summary.py` | 透過 GA4 Data API 匯出網站與互動事件摘要；另以 `sessionSource` 與 `sessionMedium` 匯出依 sessions 排序的 Top traffic sources；敏感憑證只由 GitHub Secrets／環境變數提供。 | GA4 property/credentials → `assets/data/ga-summary.json` |
+| `scripts/wait_for_pages_deployment.py` | 等待 GA4 data commit 的 Pages 部署；同時查核 Pages build 與該 SHA 的內建 Pages workflow，容許取消的重複執行由另一筆部署取代，只有部署成功才通過。 | data commit SHA + GitHub API → 部署成功或逾時失敗 |
 | `scripts/requirements.txt` | citation/OA scripts 的 Python dependencies。 | pip install 用 |
 | `requirements-ga4.txt` | GA4 export 專用 dependencies。 | pip install 用 |
 
@@ -173,7 +174,7 @@ flowchart TD
 
 重要維護規則：只要某個 workflow 更新的 JSON 會影響靜態生成的 publication 頁，就必須在同一 workflow 執行 `build_seo.py` 並把所有生成檔加入 `git add`；否則 JSON 與 HTML 會不同步。
 
-`update-ga4-summary.yml` 的完成條件不只是在 repository 產生 bot commit。當 `assets/data/ga-summary.json` 有變更時，commit step 會輸出實際包含新 JSON 的 commit SHA；workflow 使用內建 `github.token` 與最小的 `contents: write`、`pages: write` 權限呼叫 `POST /repos/{owner}/{repo}/pages/builds`，再輪詢最新 Pages build。只有 Pages build 的 `commit` 等於該 data commit SHA 且 `status` 為 `built` 才成功，避免把舊 commit 的成功 build 誤認為本次 GA4 資料已部署。
+`update-ga4-summary.yml` 的完成條件不只是在 repository 產生 bot commit。當 `assets/data/ga-summary.json` 有變更時，commit step 會輸出實際包含新 JSON 的 commit SHA；workflow 使用內建 `github.token` 與 `contents: write`、`pages: write`、`actions: read` 權限呼叫 `POST /repos/{owner}/{repo}/pages/builds`，再執行 `scripts/wait_for_pages_deployment.py`。檢查器每 5 秒輪詢，最多等待 180 秒；只有相同 data commit 的 Pages build 為 `built`，或 `dynamic/pages/pages-build-deployment` 執行整體為 `completed/success` 才通過。若重複的 Pages 執行被取消並暫時回報 `errored`，會繼續等候同 SHA 的替代部署，避免誤報失敗；其他 workflow 或其他 SHA 的成功不計入。持續失敗、取消或無部署結果都會逾時失敗並列出最後狀態；API 存取錯誤仍直接失敗。`tests/test_pages_deployment.py` 以離線狀態序列驗證取消／替代競速、SHA 與 workflow 篩選、真正失敗及逾時。
 
 ## 9. SEO、搜尋引擎與 AI 可讀性
 
@@ -329,11 +330,13 @@ flowchart TD
 
 ### `scripts/`
 
-`build_seo.py`、`validate_publications.py`、`export_ga4_summary.py`、`requirements.txt`、`test_mendeley_api.py`、`update_crossref_publications.py`、`update_google_scholar_citation_history.py`、`update_journals.py`、`update_mendeley.py`、`update_openalex_citation_history.py`、`update_openalex_publications.py`、`update_openalex_stats.py`、`update_scholar.py`、`update_unpaywall.py`，以及非必要 cache `__pycache__/update_openalex_publications.cpython-313.pyc`。
+`build_seo.py`、`validate_publications.py`、`export_ga4_summary.py`、`wait_for_pages_deployment.py`、`requirements.txt`、`test_mendeley_api.py`、`update_crossref_publications.py`、`update_google_scholar_citation_history.py`、`update_journals.py`、`update_mendeley.py`、`update_openalex_citation_history.py`、`update_openalex_publications.py`、`update_openalex_stats.py`、`update_scholar.py`、`update_unpaywall.py`，以及非必要 cache `__pycache__/update_openalex_publications.cpython-313.pyc`。
 
 ### `tests/`
 
 `test_generated_publication_validation.py` 覆蓋 research-publication、thesis、affiliation、author-role 與未知 scholarly output type 的 generated-page regression cases。
+
+`test_pages_deployment.py` 覆蓋 GA4 Pages 部署的取消／替代競速、相同 commit 的成功確認、錯誤 SHA／workflow 排除與失敗／逾時處理。
 
 ### `publications/`
 
