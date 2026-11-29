@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:55:38Z",
+  "generatedAt": "2026-11-29T08:47:52Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 88,
-    "activeUsers": 74,
-    "sessions": 79,
-    "engagementRate": 0.21518987341772153
+    "pageViews": 94,
+    "activeUsers": 80,
+    "sessions": 85,
+    "engagementRate": 0.2
   },
   "monthlyTrend": [
     {
@@ -34,16 +34,16 @@
     },
     {
       "month": "2026-11",
-      "pageViews": 87,
-      "activeUsers": 73
+      "pageViews": 94,
+      "activeUsers": 80
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 50,
-      "activeUsers": 46
+      "pageViews": 56,
+      "activeUsers": 52
     },
     {
       "title": "About | Wei-Hao Chiu",
@@ -133,8 +133,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 71,
-      "activeUsers": 68
+      "sessions": 77,
+      "activeUsers": 74
     },
     {
       "channel": "Organic Search",
@@ -156,8 +156,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 71,
-      "activeUsers": 68
+      "sessions": 77,
+      "activeUsers": 74
     },
     {
       "source": "google",
@@ -187,8 +187,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 19,
-      "pageViews": 20
+      "activeUsers": 22,
+      "pageViews": 23
     },
     {
       "country": "Taiwan",
@@ -197,8 +197,13 @@
     },
     {
       "country": "China",
-      "activeUsers": 7,
-      "pageViews": 7
+      "activeUsers": 6,
+      "pageViews": 6
+    },
+    {
+      "country": "Brazil",
+      "activeUsers": 5,
+      "pageViews": 5
     },
     {
       "country": "India",
@@ -214,11 +219,6 @@
       "country": "Singapore",
       "activeUsers": 4,
       "pageViews": 4
-    },
-    {
-      "country": "Brazil",
-      "activeUsers": 3,
-      "pageViews": 3
     },
     {
       "country": "Mexico",
@@ -264,7 +264,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 71
+      "activeUsers": 77
     },
     {
       "device": "mobile",
