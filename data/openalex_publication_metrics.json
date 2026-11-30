@@ -5,7 +5,7 @@
   "publicationCount": 42,
   "verifiedCount": 40,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-11-29T10:32:43Z",
+  "lastSuccessfulUpdate": "2026-11-30T11:44:40Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -209,11 +209,11 @@
       "openAlexId": "W4388655704",
       "url": "https://openalex.org/W4388655704",
       "citationCount": 11,
-      "fwci": 0.713,
-      "citationPercentile": 0.62295574,
+      "fwci": 0.7135,
+      "citationPercentile": 0.6236467,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-26T09:34:50.682384"
+      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
     },
     "10.1016/j.jpowsour.2023.233496": {
       "status": "verified",
@@ -365,11 +365,11 @@
       "openAlexId": "W2149766360",
       "url": "https://openalex.org/W2149766360",
       "citationCount": 15,
-      "fwci": 1.1195,
-      "citationPercentile": 0.75080772,
+      "fwci": 1.1172,
+      "citationPercentile": 0.75007591,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
     },
     "10.1016/j.jpowsour.2012.05.079": {
       "status": "verified",
@@ -443,11 +443,11 @@
       "openAlexId": "W2055510369",
       "url": "https://openalex.org/W2055510369",
       "citationCount": 97,
-      "fwci": 3.5709,
-      "citationPercentile": 0.92457731,
+      "fwci": 3.5625,
+      "citationPercentile": 0.9243634,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
     },
     "10.1016/j.solmat.2009.07.017": {
       "status": "verified",
@@ -533,7 +533,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-28T09:27:14.034486"
+      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
     }
   }
 }
