@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:18:05Z",
+  "generatedAt": "2026-11-30T09:53:09Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 94,
-    "activeUsers": 80,
-    "sessions": 85,
-    "engagementRate": 0.2
+    "pageViews": 100,
+    "activeUsers": 86,
+    "sessions": 91,
+    "engagementRate": 0.18681318681318682
   },
   "monthlyTrend": [
     {
@@ -34,16 +34,16 @@
     },
     {
       "month": "2026-11",
-      "pageViews": 94,
-      "activeUsers": 80
+      "pageViews": 100,
+      "activeUsers": 86
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 56,
-      "activeUsers": 52
+      "pageViews": 62,
+      "activeUsers": 58
     },
     {
       "title": "About | Wei-Hao Chiu",
@@ -133,8 +133,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 77,
-      "activeUsers": 74
+      "sessions": 83,
+      "activeUsers": 80
     },
     {
       "channel": "Organic Search",
@@ -156,8 +156,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 77,
-      "activeUsers": 74
+      "sessions": 83,
+      "activeUsers": 80
     },
     {
       "source": "google",
@@ -187,8 +187,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 22,
-      "pageViews": 23
+      "activeUsers": 26,
+      "pageViews": 27
     },
     {
       "country": "Taiwan",
@@ -216,6 +216,11 @@
       "pageViews": 6
     },
     {
+      "country": "Romania",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
       "country": "Singapore",
       "activeUsers": 4,
       "pageViews": 4
@@ -232,11 +237,6 @@
     },
     {
       "country": "Peru",
-      "activeUsers": 2,
-      "pageViews": 2
-    },
-    {
-      "country": "Romania",
       "activeUsers": 2,
       "pageViews": 2
     },
@@ -264,7 +264,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 77
+      "activeUsers": 83
     },
     {
       "device": "mobile",
