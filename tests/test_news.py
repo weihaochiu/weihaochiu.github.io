@@ -26,7 +26,7 @@ class NewsTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / 'data').mkdir()
-            for name in ('index.html', 'about.html', 'data/news.json', 'data/awards.json'):
+            for name in ('index.html', 'about.html', 'data/news.json', 'data/awards.json', 'data/publications.json'):
                 (root / name).write_bytes((ROOT / name).read_bytes())
             with patch.object(news, 'ROOT', root):
                 news.main()
@@ -71,7 +71,7 @@ class NewsTests(unittest.TestCase):
             root = Path(directory)
             (root / 'data').mkdir()
             (root / 'news').mkdir()
-            for name in ('index.html', 'about.html', 'data/awards.json'):
+            for name in ('index.html', 'about.html', 'data/awards.json', 'data/publications.json'):
                 (root / name).write_bytes((ROOT / name).read_bytes())
             source = root / 'data/news.json'
             source.write_text(json.dumps(items), encoding='utf-8')
@@ -121,3 +121,68 @@ class NewsTests(unittest.TestCase):
             for key in ('src', 'full'):
                 self.assertTrue((ROOT / photo[key]).is_file())
         self.assertIn('彥璋', story)
+
+    def test_related_publications_link_titles_to_individual_pages(self):
+        items = json.loads((ROOT / 'data/news.json').read_text(encoding='utf-8'))
+        publications = news.publication_records()
+        for identity in ('sdse-2026-poster-award', 'wcpec-9-2026-poster-presentations'):
+            with self.subTest(news=identity):
+                item = next(row for row in items if row['id'] == identity)
+                story = news.render([item], full=True, prefix='../', publications=publications)
+                for key in item['relatedPublications']:
+                    publication = publications[key]
+                    target = 'publications/' + news.publication_slug(publication) + '.html'
+                    self.assertTrue((ROOT / target).is_file())
+                    self.assertIn(f'<a href="../{target}">{news.esc(publication["title"])}</a>', story)
+                self.assertNotIn('Related publication:', story)
+                self.assertNotIn('../publications/', news.render([item], prefix='../'))
+
+    def test_related_publication_missing_from_prose_gets_explicit_link(self):
+        items = json.loads((ROOT / 'data/news.json').read_text(encoding='utf-8'))
+        item = next(row for row in items if row['id'] == 'twiche-2025-masterpiece-award')
+        publication = news.publication_records()[item['relatedPublications'][0]]
+        target = 'publications/' + news.publication_slug(publication) + '.html'
+        story = news.render([item], full=True, prefix='../')
+        self.assertTrue((ROOT / target).is_file())
+        self.assertIn('Related publication:', story)
+        self.assertIn(f'<a href="../{target}">{news.esc(publication["title"])}</a>', story)
+        self.assertIn('../about.html#awards', story)
+
+    def test_related_publications_preserve_escaped_text(self):
+        publication = {'id': 'safe-publication', 'title': '<script>alert("x")</script> & study'}
+        item = {'id': 'safe-news', 'sortDate': '2026-12-01', 'dateLabel': '1 December 2026',
+                'title': 'Safe news', 'summary': 'Summary',
+                'paragraphs': ['Read ' + publication['title'] + '.'],
+                'relatedPublications': [publication['id']]}
+        story = news.render([item], full=True, prefix='../', publications={publication['id']: publication})
+        self.assertNotIn('<script>', story)
+        self.assertIn('&lt;script&gt;', story)
+        self.assertIn('href="../publications/safe-publication.html"', story)
+
+    def test_rejects_invalid_publication_references_before_writing(self):
+        item = json.loads((ROOT / 'data/news.json').read_text(encoding='utf-8'))[0]
+        key = item['relatedPublications'][0]
+        for references in ('not-a-list', [None], ['missing-publication'], [key, key]):
+            with self.subTest(references=references), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                (root / 'data').mkdir()
+                (root / 'data/publications.json').write_bytes((ROOT / 'data/publications.json').read_bytes())
+                (root / 'data/news.json').write_text(json.dumps([{**item, 'relatedPublications': references}]), encoding='utf-8')
+                with patch.object(news, 'ROOT', root), self.assertRaises(ValueError):
+                    news.main()
+                self.assertFalse((root / 'index.html').exists())
+
+    def test_shared_or_overlapping_titles_keep_every_paper_link(self):
+        publications = {
+            'first': {'id': 'first', 'title': 'Solar cells'},
+            'second': {'id': 'second', 'title': 'Solar cells'},
+            'third': {'id': 'third', 'title': 'Stable solar cells'},
+            'fourth': {'id': 'fourth', 'title': 'Stable solar cells under stress'},
+        }
+        item = {'id': 'shared-title-news', 'sortDate': '2026-12-01', 'dateLabel': '1 December 2026',
+                'title': 'Research update', 'summary': 'Summary',
+                'paragraphs': ['Solar cells and Stable solar cells under stress.'],
+                'relatedPublications': list(publications)}
+        story = news.render([item], full=True, prefix='../', publications=publications)
+        for key in publications:
+            self.assertEqual(story.count(f'href="../publications/{key}.html"'), 1)

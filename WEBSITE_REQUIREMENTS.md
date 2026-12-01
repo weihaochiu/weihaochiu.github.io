@@ -117,12 +117,14 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 
 - Homepage Latest News shows up to three manually curated updates, newest first, after metrics. View all news opens `news.html`; each complete entry has a stable story URL and historical hash-link compatibility. Primary navigation includes News between About and Research, linking to `news.html`.
 - News source is `data/news.json`; rebuild through the SEO generator rather than editing generated news HTML. News does not add scholarly outputs or awards to analytics.
+- Every current and future News story discussing a publication already recorded in `data/publications.json` must link directly to that publication’s individual `publications/<slug>.html` page. Store the manually verified record IDs in optional `relatedPublications`; link exact titles in the story text, or show an explicit Related publication link when the title is absent or differs. Each distinct paper needs its own link. Preserve existing award/source links, and do not infer a paper from a merely similar research topic or substitute the Publications index, an external DOI or a conference website for the individual local page. Unknown or duplicate IDs must fail generation before pages are written; add the link when a missing publication is verified and recorded.
 - The SDSE 2026 Honorable Mention poster award is recorded in Awards (11 total), with a separate News entry and the user-provided poster-side group photograph. Publish neither certificate nor award-announcement slide. Preserve the full photograph composition and provide a compressed lazy-loaded preview, accessible caption and full-size link.
 - Display 14–16 October 2026 explicitly as conference dates. Preserve certificate author order; do not infer photo identities, a ceremony date, unverified translations or a DOI.
 
 ## News archive performance and tone — 23 October 2026
 
 - Award announcements use natural congratulatory language rather than certificate-verification prose. Preserve verified award names and collaborators; do not invent personal roles or identities.
+- News copy uses concise first-person updates for Wei-Hao Chiu’s own participation. State the event or result directly, avoid repeated congratulations within a story and generic significance claims, and preserve formal titles, names, role distinctions, dates and source-attributed technical claims. Do not invent personal reactions or conversations.
 - Homepage retains only the latest three summaries. Optional thumbnail links sit beside the text (140 px on desktop/tablet, 88 px on mobile), preserve the complete image composition and use a separate small WebP asset. Photo-free entries have no empty placeholder.
 - Latest and annual archive pages contain at most 10 summaries each, with static Previous/Next links and year navigation. Full article text and display photos belong to individual story pages. Do not load all historical news JSON in the browser or implement pagination by hiding already-downloaded full stories.
 - Preserve `news.html#<id>` links and existing navigation, analytics, award counts and SEO; include generated news URLs in the sitemap.
@@ -141,7 +143,7 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 ## CSET award reporting — 23 October 2026
 
 - Include the official CSET 2023 Taiwan Innotech Bronze Medal report as news; label 28 December 2023 as the report publication date. Reuse the existing award without increasing counts.
-- The TwIChE 2025 story uses the user-selected two-paragraph celebratory copy beginning “A happy milestone for our team”. Keep the CSET source label dated 18 September 2025, the TwIChE official recipient-list link, November conference dates and photographs. The award record retains the work title.
+- The TwIChE 2025 story keeps two celebratory paragraphs, naming both award recipients and thanking the supplied attendees. The 1 December 2026 Humanizer revision replaces the “A happy milestone for our team” opening with a direct first-person update. Keep the CSET source label dated 18 September 2025, the TwIChE official recipient-list link, November conference dates and photographs. The award record retains the work title.
 - News page headers show the title without the generic research-updates subtitle; retain descriptive SEO metadata.
 
 ## Experience and Education logos — 23 October 2026

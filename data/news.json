@@ -3,12 +3,15 @@
     "id": "sdse-2026-poster-award",
     "sortDate": "2026-10-16",
     "dateLabel": "14–16 October 2026 · Conference dates",
-    "title": "Congratulations to the SDSE 2026 Poster Award Team!",
-    "summary": "Congratulations to Iqra Shaheen and our collaborators on receiving an Honorable Mention poster award at SDSE 2026 for our work on vanadium redox flow battery electrodes!",
+    "title": "Honorable Mention for our SDSE 2026 poster",
+    "summary": "Our poster on vanadium redox flow battery electrodes received an Honorable Mention at SDSE 2026. Congratulations to Iqra Shaheen and our collaborators!",
     "paragraphs": [
-      "Congratulations to Iqra Shaheen and our collaborators on receiving an Honorable Mention poster award at SDSE 2026!",
-      "Our poster, “Nanostructured g-C3N4-Decorated Graphite Felt Electrodes for Enhanced Redox Kinetics in Vanadium Redox Flow Batteries,” was presented at the 4th International Conference on Smart Devices and Sustainable Energy in New Taipei City, Taiwan, on 14–16 October 2026.",
-      "This work was a collaboration among Iqra Shaheen, Yu-Xian Lee, Wei-Hao Chiu, Shih-Hsuan Chen, and Kun-Mu Lee. Congratulations to everyone involved!"
+      "Congratulations to Iqra Shaheen and our collaborators on the Honorable Mention poster award at SDSE 2026!",
+      "Our poster, “Nanostructured g-C3N4-Decorated Graphite Felt Electrodes for Enhanced Redox Kinetics in Vanadium Redox Flow Batteries,” was presented at the 4th International Conference on Smart Devices and Sustainable Energy in New Taipei City, Taiwan, from 14 to 16 October 2026.",
+      "The authors are Iqra Shaheen, Yu-Xian Lee, Wei-Hao Chiu, Shih-Hsuan Chen, and Kun-Mu Lee."
+    ],
+    "relatedPublications": [
+      "sdse-2026-c3n4-graphite-felt"
     ],
     "image": {
       "src": "assets/images/news/sdse-2026-poster.webp",
@@ -27,11 +30,14 @@
     "id": "twiche-2025-masterpiece-award",
     "sortDate": "2025-11-30",
     "dateLabel": "29–30 November 2025 · Conference dates",
-    "title": "Congratulations to Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu on the Chemical Engineering Masterpiece Award!",
-    "summary": "Congratulations to Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu on receiving the Chemical Engineering Masterpiece Award! Our Frontier Materials Research Group (FMRG) team also shared recent research at the 2025 TwIChE annual meeting in Tainan.",
+    "title": "Chemical Engineering Masterpiece Award and our 2025 TwIChE visit",
+    "summary": "Prof. Kun-Mu Lee and I received the Chemical Engineering Masterpiece Award. Our Frontier Materials Research Group (FMRG) also joined the 2025 TwIChE annual meeting in Tainan.",
     "paragraphs": [
-      "A happy milestone for our team—congratulations to Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu on receiving the Chemical Engineering Masterpiece Award (化工傑作獎)!",
-      "Our Frontier Materials Research Group (FMRG) team also took part in the 72nd TwIChE Annual Meeting at National Cheng Kung University in Tainan on 29–30 November 2025. Thank you to Dr. Shih-Hsuan Chen (陳世軒), 彥璋, 翊銘, and 煥瑜 for joining Prof. Lee and Dr. Chiu to share the lab’s work."
+      "Prof. Kun-Mu Lee and I received the Chemical Engineering Masterpiece Award (化工傑作獎). Congratulations to our team!",
+      "Our Frontier Materials Research Group (FMRG) also took part in the 72nd TwIChE Annual Meeting at National Cheng Kung University in Tainan on 29 and 30 November 2025. Thank you to Dr. Shih-Hsuan Chen (陳世軒), 彥璋, 翊銘, and 煥瑜 for joining us to share the lab’s work."
+    ],
+    "relatedPublications": [
+      "10.29803/ce.202402_71(1).0002"
     ],
     "image": {
       "src": "assets/images/news/twiche-2025-group.webp",
@@ -70,12 +76,11 @@
     "id": "taiwan-innotech-2023-bronze-award",
     "sortDate": "2023-12-28",
     "dateLabel": "28 December 2023 · CSET news publication date",
-    "title": "Congratulations on the Bronze Medal at the 2023 Taiwan Innotech Expo!",
-    "summary": "Congratulations to Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu on receiving a Bronze Medal at the 2023 Taiwan Innotech Expo for their perovskite solar cell module technology!",
+    "title": "Bronze Medal at the 2023 Taiwan Innotech Expo",
+    "summary": "Prof. Kun-Mu Lee and I received a Bronze Medal at the 2023 Taiwan Innotech Expo for our perovskite solar cell module technology.",
     "paragraphs": [
-      "Congratulations to Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu on receiving a Bronze Medal at the 2023 Taiwan Innotech Expo!",
-      "In its report dated 28 December 2023, the Center for Sustainability and Energy Technologies (CSET), Chang Gung University, highlighted the team’s work on high-efficiency, high-stability perovskite solar cell modules and their potential for scalable, cost-effective energy applications.",
-      "The date shown for this news entry is the CSET report publication date, rather than the award ceremony date."
+      "Our work on perovskite solar cell modules earned Prof. Kun-Mu Lee and me a Bronze Medal at the 2023 Taiwan Innotech Expo. Congratulations to everyone involved!",
+      "The Center for Sustainability and Energy Technologies (CSET) at Chang Gung University reported the award on 28 December 2023. The report described high-efficiency, high-stability modules with potential for scalable, cost-effective energy applications."
     ],
     "relatedUrl": "about.html#awards",
     "sources": [
@@ -89,12 +94,16 @@
     "id": "wcpec-9-2026-poster-presentations",
     "sortDate": "2026-11-20",
     "dateLabel": "15–20 November 2026 · Conference dates",
-    "title": "Sharing Two Poster Contributions at WCPEC-9 in Daejeon",
-    "summary": "Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu attended WCPEC-9 in Daejeon, South Korea, sharing two poster contributions on green-solvent processing and the reliability of perovskite solar cells for space applications.",
+    "title": "Two posters at WCPEC-9 in Daejeon",
+    "summary": "Prof. Kun-Mu Lee and I attended WCPEC-9 in Daejeon, South Korea. Our two posters covered green-solvent processing and the reliability of perovskite solar cells for space applications.",
     "paragraphs": [
-      "Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu attended the 9th World Conference on Photovoltaic Energy Conversion (WCPEC-9), held at the Daejeon Convention Center in Daejeon, South Korea, on 15–20 November 2026. The team shared two poster contributions co-authored by Dr. Chiu.",
-      "On 16 November, “Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells” (poster 3-1-AP-02) addressed green-solvent control of solubility and crystallization in wide-bandgap perovskite solar cells.",
-      "On 17 November, Dr. Chiu presented “Performance and Stability of PVDF-HFP-Modified Perovskite Solar Cells under Space-Relevant Coupled Vacuum, Illumination, and Thermal Stress” (poster 3-2-BP-02; abstract PP0017). This work examines device performance and stability under coupled environmental stresses relevant to space applications, with a focus on improving perovskite solar cell reliability."
+      "Prof. Kun-Mu Lee and I attended the 9th World Conference on Photovoltaic Energy Conversion (WCPEC-9) at the Daejeon Convention Center in Daejeon, South Korea, from 15 to 20 November 2026. I was a co-author on two posters at the meeting.",
+      "Our 16 November contribution was “Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells” (poster 3-1-AP-02).",
+      "On 17 November, I presented “Performance and Stability of PVDF-HFP-Modified Perovskite Solar Cells under Space-Relevant Coupled Vacuum, Illumination, and Thermal Stress” (poster 3-2-BP-02; abstract PP0017)."
+    ],
+    "relatedPublications": [
+      "wcpec-9-2026-green-solvents",
+      "wcpec-9-2026-pvdf-hfp-space-reliability"
     ],
     "image": {
       "src": "assets/images/news/wcpec-9-2026-poster.webp",
