@@ -79,6 +79,8 @@ flowchart TD
 
 Publications sorting is handled by `PUBLICATION_METRIC_SORTS`, `publicationSortValue` and `comparePublications` in `app.js`. Google Scholar reads `publications.json.citationCount`; OpenAlex citations/FWCI, Crossref citations and Mendeley readers use their separately enriched verified records. All modes preserve publication-type sections and section navigation. Metric modes and Title A–Z render a list across all filtered years within each type, preserving numeric or alphabetical order instead of rebuilding year groups. Equal metrics use newest publication year first; missing values follow verified zero values. Only date views add year subgroups. The filters use three columns on desktop, two on tablet and one on mobile so source-specific sort labels remain readable. `build_seo.py` preserves these source-HTML controls and applies `PUBLICATION_LIST_ASSET_VERSION` to the list page's CSS/JS URLs; individual-page versions remain independently managed. `tests/publication_sort.test.js`, invoked by `tests/test_publication_sort.py`, checks numeric/source/tie/missing-value rules and the actual `initCollection` render/filter/reset path, including Title A–Z and type separation.
 
+在 Publications 頁，`initYearFilter` 依目前載入的成果資料填入年份複選框。列表每次重新顯示時讀取勾選的年份集合，再套用搜尋、類型、主題及排序。年度圖表點選與 Reset 共用同一個年份控制項。
+
 ### 4.3 圖片與 PWA 資源
 
 | 路徑 | 用途 |

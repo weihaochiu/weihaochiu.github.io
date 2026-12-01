@@ -118,6 +118,67 @@ function fillSelect(el,vals,label='All',mode='numeric-desc'){
   items.sort(mode==='alpha'?(a,b)=>String(a).localeCompare(String(b),'en',{sensitivity:'base'}):(a,b)=>Number(b)-Number(a));
   el.innerHTML=`<option value="">${label}</option>`+items.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
 }
+
+function initYearFilter(control, years, render) {
+  if (control?.tagName !== 'DETAILS') {
+    fillSelect(control, years, 'All years');
+    control?.addEventListener('change', render);
+    return {
+      selectedYears: () => control?.value ? [Number(control.value)] : [],
+      setYear(year) { if (control) control.value = year == null ? '' : String(year); }
+    };
+  }
+
+  const summary = control.querySelector('summary');
+  const options = control.querySelector('.year-filter-options');
+  const available = [...new Set(years.filter(year => Number.isInteger(year) && year > 0))];
+  available.sort((a, b) => b - a);
+  options.innerHTML = available.map(year =>
+    `<label><input type="checkbox" value="${year}"> ${year}</label>`
+  ).join('');
+  const checkboxes = [...options.querySelectorAll('input')];
+  const selectedYears = () => checkboxes.filter(box => box.checked).map(box => Number(box.value));
+
+  function updateSummary() {
+    const selected = selectedYears();
+    if (!selected.length) summary.textContent = 'All years';
+    else if (selected.length <= 2) summary.textContent = selected.join(', ');
+    else summary.textContent = `${selected.length} years selected`;
+    summary.title = selected.length > 2 ? selected.join(', ') : '';
+  }
+
+  function setYear(year) {
+    for (const box of checkboxes) box.checked = box.value === String(year);
+    updateSummary();
+  }
+
+  options.addEventListener('change', () => {
+    updateSummary();
+    render();
+  });
+  control.querySelector('.year-filter-all').addEventListener('click', () => {
+    setYear(null);
+    control.open = false;
+    summary.focus();
+    render();
+  });
+  control.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && control.open) {
+      event.preventDefault();
+      control.open = false;
+      summary.focus();
+    }
+  });
+  control.addEventListener('focusout', event => {
+    if (event.relatedTarget && !control.contains(event.relatedTarget)) control.open = false;
+  });
+  document.addEventListener('click', event => {
+    if (control.open && !control.contains(event.target)) control.open = false;
+  });
+  updateSummary();
+  return {selectedYears, setYear};
+}
+
 function formatDate(x){
   if(!x)return 'Not available';
   const d=new Date(x);
@@ -667,9 +728,9 @@ async function initCollection(){
     $('#patentGrantedTotal')?.replaceChildren(document.createTextNode(String(granted)));
     $('#patentApplicationTotal')?.replaceChildren(document.createTextNode(String(applications)));
   }
-  const search=$('#searchInput'),year=$('#yearFilter'),topic=$('#topicFilter'),publicationType=$('#publicationTypeFilter'),sort=$('#sortFilter'),count=$('#resultCount'),countUnit=$('#resultUnit'),container=$('#collectionContainer'),empty=$('#emptyState');
+  const search=$('#searchInput'),topic=$('#topicFilter'),publicationType=$('#publicationTypeFilter'),sort=$('#sortFilter'),count=$('#resultCount'),countUnit=$('#resultUnit'),container=$('#collectionContainer'),empty=$('#emptyState');
   const jurisdiction=$('#jurisdictionFilter'),stage=$('#statusFilter'),assignee=$('#assigneeFilter'),view=$('#patentViewFilter');
-  fillSelect(year,rows.map(yearOf),'All years','numeric-desc');
+  const yearFilter = initYearFilter($('#yearFilter'), rows.map(yearOf), render);
   if(topic){
     if(name==='publications')fillPublicationThemeSelect(topic,taxonomy);
     else fillSelect(topic,rows.map(x=>x.topic).filter(Boolean),'All themes','alpha');
@@ -682,7 +743,7 @@ async function initCollection(){
   }
   const card={publications:publicationCard,patents:patentCard,projects:projectCard,awards:awardCard}[name];
   function applyChartSelection(selectedYear,category){
-    if(year)year.value=String(selectedYear);
+    yearFilter.setYear(selectedYear);
     if(topic&&category)topic.value=`category:${category}`;
     render();
     $('.filter-bar')?.scrollIntoView({behavior:'smooth',block:'center'});
@@ -691,9 +752,10 @@ async function initCollection(){
   else singleChart($('#collectionYearChart'),rows,y=>applyChartSelection(y,''));
   function render(){
     const q=(search?.value||'').trim().toLowerCase();
+    const selectedYears = new Set(yearFilter.selectedYears());
     let list=rows.filter(x=>{
       const searchMatch=!q||JSON.stringify(x).toLowerCase().includes(q);
-      const yearMatch=!year?.value||String(yearOf(x))===year.value;
+      const yearMatch = !selectedYears.size || selectedYears.has(yearOf(x));
       const topicMatch=!topic||!topic.value||(name==='publications'?publicationMatchesTheme(x,topic.value):x.topic===topic.value);
       const publicationTypeMatch=!publicationType?.value||x.publicationType===publicationType.value;
       const jurisdictionMatch=!jurisdiction?.value||x.jurisdiction===jurisdiction.value;
@@ -753,8 +815,16 @@ async function initCollection(){
     container.innerHTML=Object.keys(g).sort((a,b)=>mode==='date-asc'?a-b:b-a).map(y=>`<section class="year-group"><div class="year-heading"><h3>${y}</h3><span>${g[y].length} record${g[y].length===1?'':'s'}</span></div><div class="collection-list">${g[y].map(card).join('')}</div></section>`).join('');
     if(name==='publications')requestAnimationFrame(focusHashPublication);
   }
-  [search,year,topic,publicationType,sort,jurisdiction,stage,assignee,view].filter(Boolean).forEach(e=>e.addEventListener(e===search?'input':'change',render));
-  $('#clearFilters')?.addEventListener('click',()=>{if(search)search.value='';if(year)year.value='';if(topic)topic.value='';if(publicationType)publicationType.value='';if(jurisdiction)jurisdiction.value='';if(stage)stage.value='';if(assignee)assignee.value='';if(view)view.value='families';if(sort)sort.value='date-desc';render()});
+  [search,topic,publicationType,sort,jurisdiction,stage,assignee,view].filter(Boolean).forEach(e=>e.addEventListener(e===search?'input':'change',render));
+  $('#clearFilters')?.addEventListener('click',()=>{
+    yearFilter.setYear(null);
+    for (const field of [search,topic,publicationType,jurisdiction,stage,assignee]) {
+      if (field) field.value='';
+    }
+    if(view)view.value='families';
+    if(sort)sort.value='date-desc';
+    render();
+  });
   render();
 }
 

@@ -115,7 +115,7 @@ class ConferencePublicationTests(unittest.TestCase):
                     self.assertIn('<strong>Presentation date:</strong> ' + presentation_date, markup)
                     self.assertIn('<strong>Presentation code:</strong> ' + code, markup)
                     self.assertIn('href="' + conference['url'] + '"', markup)
-                    script_version = ('publication-sort-20261201' if path.name == 'publications.html'
+                    script_version = ('publication-years-20261201' if path.name == 'publications.html'
                                       else 'conference-presentations-20261201')
                     self.assertIn('app.js?v=' + script_version, markup)
         self.assertEqual(self.records['wcpec-9-2026-green-solvents']['conference']['abstractNumber'], '')

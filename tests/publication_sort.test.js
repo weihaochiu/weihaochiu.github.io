@@ -115,6 +115,26 @@ function element(value=''){
   return {value,innerHTML:'',textContent:'',listeners:{},addEventListener(name,callback){this.listeners[name]=callback}};
 }
 
+function yearDropdown(){
+  const control=element(), summary=element(), options=element(), all=element();
+  const boxes=new Map();
+  control.tagName='DETAILS';
+  control.querySelector=selector=>({'summary':summary,'.year-filter-options':options,'.year-filter-all':all})[selector];
+  summary.focus=()=>{};
+  options.querySelectorAll=()=>{
+    for(const [,year] of options.innerHTML.matchAll(/<input type="checkbox" value="(\d+)"/g)){
+      boxes.set(year,{value:year,checked:false});
+    }
+    return boxes.values();
+  };
+  function toggle(year){
+    const box=boxes.get(String(year));
+    box.checked=!box.checked;
+    options.listeners.change();
+  }
+  return {control,summary,boxes,toggle,showAll:()=>all.listeners.click()};
+}
+
 async function collectionFixture(){
   const records=[
     publication('new-low',2026,metricValues(1)),
@@ -129,7 +149,9 @@ async function collectionFixture(){
   records[3].title='Zebra conference';
   records[4].title='Aardvark';
   const elements={'[data-collection]':{dataset:{collection:'publications'}}};
-  for(const id of ['searchInput','yearFilter','topicFilter','publicationTypeFilter','sortFilter','resultCount','collectionContainer','emptyState','clearFilters'])elements[`#${id}`]=element();
+  for(const id of ['searchInput','topicFilter','publicationTypeFilter','sortFilter','resultCount','collectionContainer','emptyState','clearFilters'])elements[`#${id}`]=element();
+  const years=yearDropdown();
+  elements['#yearFilter']=years.control;
   elements['#sortFilter'].value='date-desc';
   const datasets={publications:records,publication_taxonomy:{}};
   for(const [name,key] of [['openalex_publication_metrics','openalex'],['crossref_publication_metrics','crossref'],['mendeley_metrics','mendeley']]){
@@ -140,7 +162,7 @@ async function collectionFixture(){
   const change=(id,value)=>{const el=elements[`#${id}`];el.value=value;el.listeners[id==='searchInput'?'input':'change']()};
   const html=()=>elements['#collectionContainer'].innerHTML;
   const ids=()=>[...html().matchAll(/<article[^>]* id="pub-([^"]+)"/g)].map(match=>match[1]);
-  return {elements,change,html,ids};
+  return {elements,change,html,ids,years};
 }
 
 test('metric rendering ranks across years within separate publication-type sections',async()=>{
@@ -166,9 +188,9 @@ test('type, year, search and theme filters still apply before metric sorting',as
   fixture.change('sortFilter','citations-desc');
   fixture.change('publicationTypeFilter','international-journal');
   assert.deepEqual(fixture.ids(),['new-tie','old-tie','new-low']);
-  fixture.change('yearFilter','2026');
+  fixture.years.toggle(2026);
   assert.deepEqual(fixture.ids(),['new-low']);
-  fixture.change('yearFilter','');
+  fixture.years.toggle(2026);
   fixture.change('searchInput','new-tie');
   assert.deepEqual(fixture.ids(),['new-tie']);
   fixture.change('searchInput','');
@@ -186,12 +208,68 @@ test('Title A–Z ranks across years while preserving publication-type sections'
   assert.match(fixture.html(),/publication-section-nav/);
   fixture.change('publicationTypeFilter','international-journal');
   assert.deepEqual(fixture.ids(),['old-tie','new-tie','new-low']);
-  fixture.change('yearFilter','2026');
+  fixture.years.toggle(2026);
   assert.deepEqual(fixture.ids(),['new-low']);
 });
 
-test('the published sort control labels every metric source explicitly',()=>{
+test('the year menu combines nonconsecutive years and clears them independently of type and sort',async()=>{
+  const {years,change,ids,elements}=await collectionFixture();
+  assert.deepEqual([...years.boxes.keys()],['2026','2025','2012','2010']);
+  assert.equal(years.summary.textContent,'All years');
+  change('sortFilter','citations-desc');
+  years.control.open=true;
+  years.toggle(2026);
+  years.toggle(2012);
+  assert.equal(years.control.open,true);
+  assert.equal(years.summary.textContent,'2026, 2012');
+  assert.deepEqual(ids(),['old-tie','new-low','conference-low']);
+  assert.equal(elements['#resultCount'].textContent,3);
+  change('publicationTypeFilter','international-journal');
+  assert.deepEqual(ids(),['old-tie','new-low']);
+  years.toggle(2025);
+  assert.equal(years.summary.textContent,'3 years selected');
+  assert.equal(years.summary.title,'2026, 2025, 2012');
+  assert.deepEqual(ids(),['new-tie','old-tie','new-low']);
+  years.toggle(2026);
+  assert.deepEqual(ids(),['new-tie','old-tie']);
+  years.showAll();
+  assert.equal(years.control.open,false);
+  assert.equal(years.summary.textContent,'All years');
+  assert.deepEqual(ids(),['new-tie','old-tie','new-low']);
+  years.toggle(2010);
+  assert.equal(elements['#emptyState'].hidden,false);
+  years.toggle(2010);
+  assert.deepEqual(ids(),['new-tie','old-tie','new-low']);
+  years.toggle(2012);
+  elements['#clearFilters'].listeners.click();
+  assert.equal(years.summary.textContent,'All years');
+  assert.equal(ids().length,5);
+  assert.equal(elements['#sortFilter'].value,'date-desc');
+});
+
+test('collections with a native single-year selector still filter, accept chart selection and clear',()=>{
+  const context=loadApp();
+  const select=element();
+  let renders=0;
+  const years=context.initYearFilter(select,[2026,2024],()=>renders++);
+  assert.match(select.innerHTML,/<option value="2024">2024<\/option>/);
+  years.setYear(2024);
+  assert.deepEqual([...years.selectedYears()],[2024]);
+  select.value='2026';
+  select.listeners.change();
+  assert.deepEqual([...years.selectedYears()],[2026]);
+  assert.equal(renders,1);
+  years.setYear(null);
+  assert.deepEqual([...years.selectedYears()],[]);
+});
+
+test('the published filters expose the year menu and label every metric source',()=>{
   const html=fs.readFileSync(path.join(root,'publications.html'),'utf8');
+  const yearMenu=html.match(/<details[^>]*id="yearFilter"[^>]*>(.*?)<\/details>/s)?.[1];
+  assert.ok(yearMenu);
+  assert.match(yearMenu,/<summary[^>]*>All years<\/summary>/);
+  assert.match(yearMenu,/class="year-filter-all"/);
+  assert.match(yearMenu,/class="year-filter-options"/);
   const select=html.match(/<select[^>]*id="sortFilter"[^>]*>(.*?)<\/select>/s)?.[1];
   assert.ok(select);
   for(const label of ['Most cited (Google Scholar)','Most cited (OpenAlex)','Most cited (Crossref)','Highest FWCI (OpenAlex)','Most Mendeley readers'])assert.ok(select.includes(label),label);

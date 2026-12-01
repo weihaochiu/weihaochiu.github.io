@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = 'https://weihaochiu.github.io'
 TODAY = date.today().isoformat()
 CONFERENCE_PRESENTATION_SCRIPT_VERSION = 'conference-presentations-20261201'
-PUBLICATION_LIST_ASSET_VERSION = 'publication-sort-20261201'
+PUBLICATION_LIST_ASSET_VERSION = 'publication-years-20261201'
 EMAIL_LINKS = '<a href="mailto:weihao.chiu@gmail.com">Personal Email</a><a href="mailto:d000019005@cgu.edu.tw">CGU Email</a>'
 GA_TAG = '''<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G82XWMCJDE"></script>
