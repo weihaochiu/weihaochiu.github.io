@@ -12472,7 +12472,8 @@
       ],
       "warnings": [
         "europe-pmc: No DOI match",
-        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.jpowsour.2012.05.079%22&format=json&pageSize=5: HTTP Error 503:"
+        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.jpowsour.2012.05.079%22&format=json&pageSize=5: HTTP Error 503:",
+        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.jpowsour.2012.05.079%22&format=json&pageSize=5: HTTP Error 503: Service Temporarily Unavailable"
       ]
     },
     "id": "10.1016/j.jpowsour.2012.05.079",
@@ -14155,7 +14156,8 @@
       ],
       "warnings": [
         "europe-pmc: No DOI match",
-        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.solmat.2009.07.017%22&format=json&pageSize=5: HTTP Error 503:"
+        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.solmat.2009.07.017%22&format=json&pageSize=5: HTTP Error 503:",
+        "europe-pmc: Unable to fetch https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016/j.solmat.2009.07.017%22&format=json&pageSize=5: The read operation timed out"
       ]
     },
     "id": "10.1016/j.solmat.2009.07.017",
