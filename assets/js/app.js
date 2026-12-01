@@ -272,6 +272,42 @@ function publicationMatchesTheme(p,value){
   return false;
 }
 
+const PUBLICATION_METRIC_SORTS={
+  'citations-desc':{label:'Google Scholar citations',source:'scholar',field:'citationCount'},
+  'openalex-citations-desc':{label:'OpenAlex citations',source:'openalex',field:'citationCount'},
+  'crossref-citations-desc':{label:'Crossref citations',source:'crossref',field:'citationCount'},
+  'fwci-desc':{label:'FWCI (OpenAlex)',source:'openalex',field:'fwci'},
+  'mendeley-readers-desc':{label:'Mendeley readers',source:'mendeley',field:'readerCount'}
+};
+
+function publicationSortValue(p,mode){
+  const metric=PUBLICATION_METRIC_SORTS[mode];
+  if(!metric||!isResearchAnalyticsOutput(p))return null;
+  if(metric.field==='citationCount'&&p.analytics?.citationMetrics===false)return null;
+  if(metric.field==='fwci'&&p.analytics?.fwci!==true)return null;
+  const record=metric.source==='scholar'?p:p[metric.source];
+  if(!record||(metric.source!=='scholar'&&record.status!=='verified'))return null;
+  const value=record[metric.field];
+  if(value==null||typeof value==='boolean'||(typeof value==='string'&&!value.trim()))return null;
+  const number=Number(value);
+  return Number.isFinite(number)&&number>=0?number:null;
+}
+
+function comparePublications(a,b,mode){
+  const dateOrder=String(b.sortDate||b.date||'').localeCompare(String(a.sortDate||a.date||''));
+  const titleOrder=String(a.title||'').localeCompare(String(b.title||''));
+  if(PUBLICATION_METRIC_SORTS[mode]){
+    const valueA=publicationSortValue(a,mode),valueB=publicationSortValue(b,mode);
+    if(valueA===null&&valueB!==null)return 1;
+    if(valueB===null&&valueA!==null)return -1;
+    const metricOrder=valueA===null?0:valueB-valueA;
+    return metricOrder||yearOf(b)-yearOf(a)||dateOrder||titleOrder||publicationKey(a).localeCompare(publicationKey(b));
+  }
+  if(mode==='date-asc')return -dateOrder||titleOrder;
+  if(mode==='title-asc')return titleOrder||dateOrder;
+  return dateOrder||titleOrder;
+}
+
 function normalizeScholarUrl(value){
   let url=String(value||'').trim();
   if(!url)return '';
@@ -666,7 +702,7 @@ async function initCollection(){
       return searchMatch&&yearMatch&&topicMatch&&publicationTypeMatch&&jurisdictionMatch&&stageMatch&&assigneeMatch;
     });
     const mode=sort?.value||'date-desc';
-    list.sort((a,b)=>mode==='date-asc'?String(a.sortDate||a.date).localeCompare(String(b.sortDate||b.date)):mode==='title-asc'?String(a.title||a.titleEn).localeCompare(String(b.title||b.titleEn)):mode==='citations-desc'?Number(b.citationCount||0)-Number(a.citationCount||0):String(b.sortDate||b.date).localeCompare(String(a.sortDate||a.date)));
+    list.sort((a,b)=>name==='publications'?comparePublications(a,b,mode):mode==='date-asc'?String(a.sortDate||a.date).localeCompare(String(b.sortDate||b.date)):mode==='title-asc'?String(a.title||a.titleEn).localeCompare(String(b.title||b.titleEn)):String(b.sortDate||b.date).localeCompare(String(a.sortDate||a.date)));
     if(empty)empty.hidden=!!list.length;
     if(name==='patents'&&view?.value==='families'){
       const groups=[...list.reduce((map,item)=>{
@@ -694,6 +730,7 @@ async function initCollection(){
     if(count)count.textContent=list.length;
     if(countUnit)countUnit.textContent=name==='patents'?'documents shown':'shown';
     if(name==='publications'){
+      const metricSort=PUBLICATION_METRIC_SORTS[mode];
       const configuredTypes=Array.isArray(taxonomy.publicationTypes)&&taxonomy.publicationTypes.length?taxonomy.publicationTypes:FALLBACK_PUBLICATION_TYPES;
       const visibleTypes=configuredTypes
         .filter(type=>list.some(record=>record.publicationType===type.value))
@@ -703,7 +740,10 @@ async function initCollection(){
         const typed=list.filter(record=>record.publicationType===type.value);
         const groups=typed.reduce((output,record)=>((output[yearOf(record)]??=[]).push(record),output),{});
         const years=Object.keys(groups).sort((a,b)=>mode==='date-asc'?a-b:b-a);
-        return `<section class="publication-type-section" id="publication-section-${esc(type.value)}"><div class="publication-section-heading"><div><span class="eyebrow">Publication type</span><h2>${esc(type.label)}</h2></div><strong>${typed.length}</strong></div>${years.map(value=>`<section class="year-group"><div class="year-heading"><h3>${value}</h3><span>${groups[value].length} record${groups[value].length===1?'':'s'}</span></div><div class="collection-list">${groups[value].map(card).join('')}</div></section>`).join('')}</section>`;
+        const content=metricSort||mode==='title-asc'
+          ?`<p class="chart-note">${metricSort?`${esc(metricSort.label)}: highest first across years; ties use newest year first. Records without this metric appear last.`:'Title A–Z across all matching years.'}</p><div class="collection-list">${typed.map(card).join('')}</div>`
+          :years.map(value=>`<section class="year-group"><div class="year-heading"><h3>${value}</h3><span>${groups[value].length} record${groups[value].length===1?'':'s'}</span></div><div class="collection-list">${groups[value].map(card).join('')}</div></section>`).join('');
+        return `<section class="publication-type-section" id="publication-section-${esc(type.value)}"><div class="publication-section-heading"><div><span class="eyebrow">Publication type</span><h2>${esc(type.label)}</h2></div><strong>${typed.length}</strong></div>${content}</section>`;
       }).join('');
       container.innerHTML=navigation+sections;
       requestAnimationFrame(focusHashPublication);

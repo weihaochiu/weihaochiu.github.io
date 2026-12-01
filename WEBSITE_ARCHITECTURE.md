@@ -77,6 +77,8 @@ flowchart TD
 | `assets/js/openalex-publications.js` | 將每篇論文對應 OpenAlex work、citation count 與連結；需避免與 HTML/server-generated 按鈕重複渲染。 |
 | `assets/js/international-collaboration-insights.js` | 只讀取每篇已保存的 `internationalCollaboration` 判定，產生摘要、年度趨勢、合作國家／機構、影響力比較及可下載逐篇查核表。 |
 
+Publications sorting is handled by `PUBLICATION_METRIC_SORTS`, `publicationSortValue` and `comparePublications` in `app.js`. Google Scholar reads `publications.json.citationCount`; OpenAlex citations/FWCI, Crossref citations and Mendeley readers use their separately enriched verified records. All modes preserve publication-type sections and section navigation. Metric modes and Title A–Z render a list across all filtered years within each type, preserving numeric or alphabetical order instead of rebuilding year groups. Equal metrics use newest publication year first; missing values follow verified zero values. Only date views add year subgroups. The filters use three columns on desktop, two on tablet and one on mobile so source-specific sort labels remain readable. `build_seo.py` preserves these source-HTML controls and applies `PUBLICATION_LIST_ASSET_VERSION` to the list page's CSS/JS URLs; individual-page versions remain independently managed. `tests/publication_sort.test.js`, invoked by `tests/test_publication_sort.py`, checks numeric/source/tie/missing-value rules and the actual `initCollection` render/filter/reset path, including Title A–Z and type separation.
+
 ### 4.3 圖片與 PWA 資源
 
 | 路徑 | 用途 |

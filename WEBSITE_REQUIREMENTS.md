@@ -30,6 +30,15 @@
 
 Verified collection files in `data/` remain authoritative. Do not replace them with inferred or generated content.
 
+## Publication metric sorting — 1 December 2026
+
+- Publications offers separate descending sorts for Google Scholar citations, OpenAlex citations, Crossref citations, OpenAlex FWCI and Mendeley readers. Each option and result note identifies its metric source.
+- All sort modes preserve the separate International Journal, Chinese Journal, Conference, Other, Unclassified and Theses & Dissertations sections and their navigation. Never mix publication types into one ranked list.
+- Metric sorts and Title A–Z rank matching records across years within each publication-type section; the selected search, year, theme and publication-type filters still apply. Only date-based views add year subgroups.
+- The selected metric is the primary descending sort key. Only equal values use publication year descending, then publication date and title for deterministic ordering.
+- Use the existing source-specific JSON without substituting another provider's count. External metrics require a verified record; citation/FWCI analytics flags and research-analytics exclusions remain authoritative. Missing or invalid values sort after valid values, including genuine zero values; do not invent missing metrics.
+- The SEO generator preserves the sort controls and versions the Publications page's JavaScript and CSS together so deployments load the current sorting behavior.
+
 ## Publication Open Access and sharing — 15 July 2026
 
 - The website is hosted on GitHub Pages, not Google Sites.
