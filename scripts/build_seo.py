@@ -506,12 +506,15 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
   detail_sections = []
   if p.get('conference'): detail_sections.append('<section class="publication-detail-section"><h2>Conference information</h2>'+conference_info_html(p,'../')+'</section>')
   if abstract:
-    detail_sections.append('<section class="publication-detail-section"><h2>Abstract</h2><p itemprop="abstract">'+esc(abstract)+'</p></section>')
+    abstract_label = str(p.get('abstractLabel') or 'Abstract').strip() or 'Abstract'
+    detail_sections.append('<section class="publication-detail-section"><h2>'+esc(abstract_label)+'</h2><p itemprop="abstract">'+esc(abstract)+'</p></section>')
   if highlights:
     detail_sections.append('<section class="publication-detail-section"><h2>Highlights</h2><ul class="publication-highlights">'+''.join('<li>'+esc(item)+'</li>' for item in highlights)+'</ul></section>')
   if ga_path:
     ga_alt = p.get('graphicalAbstractAlt') or ('Graphical abstract for '+str(p.get('title') or 'this publication'))
-    detail_sections.append('<section class="publication-detail-section graphical-abstract"><h2>Graphical Abstract</h2><figure><img src="../'+esc(ga_path)+'" alt="'+esc(ga_alt)+'" loading="lazy"/><figcaption>Graphical abstract</figcaption></figure></section>')
+    ga_source = str(p.get('graphicalAbstractSource') or '').strip()
+    ga_credit = ' · <a href="'+esc(ga_source)+'" target="_blank" rel="noopener noreferrer">Source</a>' if ga_source.startswith(('https://', 'http://')) else ''
+    detail_sections.append('<section class="publication-detail-section graphical-abstract"><h2>Graphical Abstract</h2><figure><img src="../'+esc(ga_path)+'" alt="'+esc(ga_alt)+'" loading="lazy"/><figcaption>Graphical abstract'+ga_credit+'</figcaption></figure></section>')
   if keywords:
     detail_sections.append('<section class="publication-detail-section"><h2>Keywords</h2><div class="publication-keywords">'+''.join('<span itemprop="keywords">'+esc(item)+'</span>' for item in keywords)+'</div></section>')
   details = ''.join(detail_sections)

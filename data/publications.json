@@ -42,16 +42,21 @@
       "Hydrogen-free TiO2 modification achieved stable superhydrophilicity.",
       "NR400-TiO2/GF delivered 85.8% energy efficiency at 80 mA cm−2."
     ],
-    "keywords": [],
+    "keywords": [
+      "In-situ hydrothermal growth",
+      "TiO2 nanorod",
+      "Anatase/rutile heterojunction",
+      "Vanadium redox flow battery"
+    ],
     "graphicalAbstract": "GA/10.1016_j.cej.2026.183177.png",
     "graphicalAbstractAlt": "Phase-engineered TiO2 nanorods grown on graphite felt by an H2-free hydrothermal process, showing synergistic anatase–rutile phases and improved vanadium redox flow battery performance.",
     "contentStatus": {
       "abstract": "available",
       "highlights": "available",
-      "keywords": "pending",
+      "keywords": "available",
       "graphicalAbstract": "available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "User-provided abstract, highlights and graphical abstract; Crossref and Elsevier API publication metadata"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "User-provided abstract, highlights and graphical abstract; Crossref and Elsevier API publication metadata; keywords verified 2026-12-01: Published original, p. 1, https://www.frontiergroup.tw/_files/ugd/00bbe1_3407f6eb2d994cbe829e6443f50f5968.pdf"
     },
     "topic": "Redox Flow Batteries",
     "tags": [
@@ -803,16 +808,23 @@
       "Buried layers are critical weak points for long-term space operation.",
       "Better barriers, interfaces, and materials can improve stability in space."
     ],
-    "keywords": [],
+    "keywords": [
+      "Perovskite tandems",
+      "Space photovoltaics",
+      "Interconnecting layer",
+      "Atomic oxygen",
+      "Reliability",
+      "Encapsulation"
+    ],
     "graphicalAbstract": "GA/10.1016_j.mtener.2026.102359.png",
     "graphicalAbstractAlt": "Graphical abstract showing space stressors, key device regions, failure mechanisms, and design strategies for 2T perovskite tandem solar cells in space",
     "contentStatus": {
       "abstract": "available",
       "highlights": "available",
-      "keywords": "pending",
+      "keywords": "available",
       "graphicalAbstract": "available",
-      "verifiedDate": "2026-07-20",
-      "verifiedSource": "Author-provided content"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Author-provided content; keywords verified 2026-12-01: Published original, p. 1, https://www.frontiergroup.tw/_files/ugd/00bbe1_eca3a129856c4a1c9472e44130422e79.pdf"
     },
     "authorOrder": 2,
     "topic": "Space PV & Reliability",
@@ -4285,11 +4297,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "PubMed publisher-supplied record"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "PubMed publisher-supplied record; graphicalAbstract verified 2026-12-01: https://static.wixstatic.com/media/00bbe1_31269baea2e94cf8b7e7a9d0f23a8089~mv2.jpg ; record: https://www.frontiergroup.tw/prof-lee-2025; highlights: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_986e14ad8c4f4d8a8009fe061a741b9c.pdf (checked 2026-12-01)"
     },
     "abstract": "A series of asymmetric hole-transporting materials (HTMs) based on cyclopenta[2,1-b;3,4-b']dithiophene cores tethered with p-methoxytriphenylamines donor units with or without incorporated fluorine atoms were rationally designed, synthesized, and employed in perovskite solar cells (PSCs). A comprehensive comparison is conducted encompassing the absorption spectra, electrochemical characteristics, thermal stability, density functional theory (DFT) calculations, hole mobility, and surface morphology, as revealed by scanning electron microscopy (SEM) and atomic force microscopy (AFM), steady-state and time-resolved photoluminescence measurements, water contact angle analyzes, and photovoltaic parameters of the PSCs. The fluorinated HTMs, P-oF and P-mF, demonstrated enhanced hole mobility and more efficient charge extraction at the perovskite/HTM interface compared to their non-fluorinated counterpart. Consequently, PSCs employing P-oF and P-mF achieved power conversion efficiencies (PCEs) of 21.52% and 19.78%, respectively, with negligible hysteresis, outperforming devices based on P-H, which exhibited a PCE of 17.05%. Moreover, the operational stability of the device incorporating P-series as the HTM exceeded that of the PSCs employing the benchmark material of spiro-OMeTAD. The findings presented herein underscore the facile accessibility and potential of asymmetric compounds as alternative HTMs for PSCs. The results provide valuable insights and serve as a reference for the development of optimal HTMs for PSCs.",
     "keywords": [
@@ -4940,7 +4952,10 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "4ee277d3cafab8dd20c4"
-    }
+    },
+    "graphicalAbstract": "GA/10.1002_asia.202500719.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Asymmetric Fluorinated Cyclopenta [2, 1‐b: 3, 4‐b'] Dithiophene‐Based Hole‐Transporting Materials for Perovskite Solar Cell",
+    "graphicalAbstractSource": "https://www.frontiergroup.tw/prof-lee-2025"
   },
   {
     "date": "2025-01",
@@ -4990,11 +5005,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "PubMed/PMC publisher article record"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "PubMed/PMC publisher article record; graphicalAbstract verified 2026-12-01: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bb29/11744647/0cb4d1d61516/ADVS-12-2410666-g009.jpg ; record: https://pmc.ncbi.nlm.nih.gov/articles/PMC11744647/; highlights: no separate publisher section in https://pmc.ncbi.nlm.nih.gov/articles/PMC11744647/ (checked 2026-12-01)"
     },
     "abstract": "The structural modification of hole-transporting materials (HTMs) is an effective strategy for enhancing photovoltaic performance in perovskite solar cells (PSCs). Herein, a series of dithienopyran (DTP)-based HTMs (Me-H, Ph-H, CF3-H, CF3-mF, and CF3-oF) is designed and synthesized by substituting different functional groups on the DTP unit and are used fabricating PSCs. In comparison with Me-H having two methyl substituents on the dithienopyrano ring, the Ph-H having two phenyl substituents on the ring exhibits higher PCEs. Notably, the incorporation of trifluoromethyl groups in CF3-H endows the molecule with a larger dipole moment, deeper HOMO energy level, better film morphology, closer molecular stacking, more efficient defect-passivation, enhanced hydrophobicity, and better photovoltaic performance when compared with the Ph-H counterpart. Furthermore, the HTMs of CF3-mF and CF3-oF, which feature fluorine-substituted triphenylamine, demonstrated excellent film-forming properties, more suitable energy levels, enhanced charge mobility, and improved passivation of the buried interface between HTMs and perovskite. As a result, PSCs employing CF3-mF and CF3-oF gave impressive PCEs of 23.41 and 24.13%, respectively. In addition, the large-area (1.00 cm2) PSCs based on CF3-oF achieved a PCE of 22.31%. Moreover, the PSCs devices with CF3 series HTMs exhibited excellent long-term stability under different conditions.",
     "keywords": [
@@ -5627,7 +5642,10 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "43487d236501ecf4d75c"
-    }
+    },
+    "graphicalAbstract": "GA/10.1002_advs.202410666.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Judicious Molecular Design of 5H‑Dithieno[3,2‑b:2′,3′‑d]Pyran-based Hole-Transporting Materials for Highly Efficient and Stable Perovskite Solar Cells",
+    "graphicalAbstractSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11744647/"
   },
   {
     "date": "2024-10",
@@ -6011,11 +6029,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "CGU Pure publisher metadata"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "CGU Pure publisher metadata; highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S1385894724054639; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S1385894724054639-ga1_lrg.jpg ; record: https://www.sciencedirect.com/science/article/pii/S1385894724054639"
     },
     "abstract": "Metal halide perovskites have sparked considerable interest in photovoltaic (PV) research due to their exceptional optoelectronic attributes. The remarkable power conversion efficiency (PCE), superior power-to-weight ratios, adaptability to flexible substrates, and robust radiation tolerance position perovskite solar cells (PSCs) as a compelling option for futuristic space PV applications. In this study, we enhance the stability of PSCs by incorporating the additive poly (vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP) into the perovskite composition and evaluate their performance under vacuum and gamma-ray irradiation conditions. The fluorine content in PVDF-HFP establishes strong hydrogen bonding with the perovskite's organic cations and coordination bonds with Pb2+ ions, facilitating effective defect mitigation within the perovskite matrix. PVDF-HFP PSCs showed a marked increase in PCE of 22.54 %, comparing to 19.85 % for the pristine one. Furthermore, PVDFHFP PSCs retained 70 % of their initial PCE after 600 h in a vacuum environment (2 x 10-7torr). Additionally, it exhibited strong resilience to gamma-ray exposure. These results indicate that the integration of PVDFHFP as an additive in perovskite solar cells significantly enhances their stability and performance in the harsh space condition.",
     "keywords": [
@@ -6285,7 +6303,16 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "8ebee9e0e73f74665be0"
-    }
+    },
+    "highlights": [
+      "PVDF-HFP addition is a key factor contributing to enhanced performance and stability of solar cells in space environments.",
+      "PVDF-HFP PSCs showed an improved PCE of 22.54% over pristine due to increased carrier lifetimes and reduced charge transport resistance.",
+      "PVDF-HFP addition enhances the crystallinity and stability of perovskite films in vacuum conditions.",
+      "PVDF-HFP PSCs demonstrated significantly better resilience compared to pristine PSCs under gamma-ray exposure."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.cej.2024.153974.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for A systematic investigation of PVDF-HFP in perovskite solar cells for improved space mission reliability",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S1385894724054639"
   },
   {
     "date": "2024-02",
@@ -6322,9 +6349,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S2213343723024806; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S2213343723024806-ga1_lrg.jpg ; record: https://www.sciencedirect.com/science/article/pii/S2213343723024806"
     },
     "abstract": "The environmental toxicity of chemicals used in electroless plating process is often overlooked. In fact, the wastewater from the electroless plating process contains metal complexes, reducing agents and stabilizers that can create hazard to our environment. To address this concern, an additive-free electroless deposition process on graphene/Cu foil is proposed. The defect structure of graphene plays a pivotal role by acting as a reservoir for concentrating photoelectrons generated from ultra-thin cuprous oxide (Cu2O) located at the interface of graphene and Cu foil upon exposure to light irradiation. In the Cu ion solution, Cu ions were anchored on the defect sites and formed a Cu-C4 structure with graphene. The Cu-C4 sites accumulate abundant photoelectrons and trigger the reduction of Cu ions to form island-like growth of Cu, which immediately was oxidized to Cu2O, leaving only a small portion of metallic Cu. Concurrently, the presence of Cu ions induces the generation of additional defect sites on graphene, providing further growth sites for Cu deposition. This process continues until the entire graphene surface is covered by the deposited Cu2O. Ultimately, the deposition of metallic oxides with lower redox potential can be achieved. The proposed deposition mechanism assisted by irradiation of photo-catalyst and defect structure of graphene material provides a truly environmentally friendly electroless plating process. By eliminating the need for additives and significantly reducing the environmental hazards associated with electroless plating, this method holds great promise for sustainable materials manufacturing.",
     "keywords": [
@@ -6648,7 +6677,15 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "cbc891db6ae55590348b"
-    }
+    },
+    "highlights": [
+      "The additive-free electroless process ensures environmental sustainability.",
+      "In situ spectroscopy analysis revealed the deposition and growth of electroless Cu2O.",
+      "The formation of Cu–C bonds enhances the adhesion between Cu2O and graphene."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.jece.2023.111741.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Additive-free electroless deposition on graphene/copper foil: Photo-induced and defect-assisted approach for environmentally friendly plating",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S2213343723024806"
   },
   {
     "date": "2024-01",
@@ -6696,11 +6733,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "National Central University research portal"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "National Central University research portal; highlights: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_7ef9b826a7064bcd935c48522a382add.pdf (checked 2026-12-01); graphicalAbstract verified 2026-12-01: Publisher issue contents, explicitly labelled graphical abstract; https://onlinelibrary.wiley.com/toc/2367198x/2024/8/8 ; original image: https://onlinelibrary.wiley.com/cms/asset/cbf4cedd-62e7-4047-8abe-b87cbbb49b9f/solr202300988-blkfxd-0001-m.jpg"
     },
     "abstract": "In this study, three novel star-shaped small molecules HYC-oF, HYC-mF, and HYC-H are designed and synthesized and are applied in perovskite solar cells (PSCs) as efficient hole-transporting materials (HTMs). Compared with non-fluorinated HYC-H, F-substituted analogs HYC-oF and HYC-mF exhibited enhanced hole mobility, suitable energy level alignment, improved interfacial contact and hole extraction/transport capability, better passivation effect, as well as increased hydrophobicity. PSC fabrication by spin-coating this series of HYC-oF, HYC-mF, and HYC-H molecules on a bar-coated perovskite layer yielded PCEs values of 19.64%, 18.38%, and 16.98%, respectively. In order to realize a fully scalable PSC preparation process, sequential coating of HYC-oF layer on perovskite layer all by thermal-assisted bar-coating (TABC) method was carried out on 10 x 10 cm(2) area. The TABC-based HYC-oF layer had a compact and uniform morphology with full surface coverage on the TABC-based perovskite film. Under optimized condition, the PSCs fabricated from such film exhibited a PCE of 18.49% as compared with a lower power conversion efficiency (PCE) of 17.51% from the reference cell using TABC-based spiro-OMeTAD. This work demonstrates the potential of fluorinated star-shaped cyclopenta[2,1-b;3,4-b ']dithiophene (CPDT)-based molecule as HTM for achieving efficient PSC in both small and large scale.",
     "keywords": [
@@ -7231,7 +7268,10 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "6384a20b3b17bdceaca1"
-    }
+    },
+    "graphicalAbstract": "GA/10.1002_solr.202300988.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Fluorination of Star-Shaped Cyclopenta[2,1-b;3,4-b′]dithiophene Derivatives and Its Application as Hole-Transporting Materials in Scalable Perovskite Solar Cell Fabrication by Bar Coating",
+    "graphicalAbstractSource": "https://onlinelibrary.wiley.com/toc/2367198x/2024/8/8"
   },
   {
     "date": "2023-11",
@@ -7263,11 +7303,11 @@
     "graphicalAbstractAlt": "Graphical abstract showing the YC-oF fluorinated cyclopentadithiophene-based hole-transport material and a perovskite solar cell power conversion efficiency of 22.41%",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
-      "keywords": "pending",
+      "highlights": "not-available",
+      "keywords": "not-available",
       "graphicalAbstract": "available",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "Royal Society of Chemistry article page"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Royal Society of Chemistry article page; highlights: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_36b0288d3a6843bb9c94dd387cb03c0b.pdf (checked 2026-12-01); keywords: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_36b0288d3a6843bb9c94dd387cb03c0b.pdf (checked 2026-12-01)"
     },
     "authorOrder": 7,
     "topic": "Hole-Transporting Materials",
@@ -7715,9 +7755,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: Published original, p. 1, https://www.frontiergroup.tw/_files/ugd/00bbe1_5c3ef361e47f4f0bb7035d4e885f698b.pdf"
     },
     "abstract": "The stability and photovoltaic performance of perovskite solar cells (PSCs) are greatly affected by the use of holetransporting materials (HTMs). Polycyclic aromatic hydrocarbons (PAHs) are known for their planar structures, which facilitate efficient charge transport and intermolecular interactions, resulting they possess unique electronic and optical properties. In this study, we describe the synthesis of three D-7C-D type PAHs-based HTMs compounds (DC-1, DC-2, and DC-3) that contain dihydronaphtho[1,2,3,4-rst]pentaphene (DHNP) as a 7C conjugation bridge, p-methoxy group-substituted arylamine, and diphenylamine-substituted carbazole groups as the donor groups. These DHNP-based molecules can be used as hole-transporting materials in PSCs due to their favorable frontier molecular orbitals (HOMO/LUMO) energy levels. The PSC devices fabricated with DC-1 yielded a highly efficient power conversion efficiency (PCE) of 18.09%, outperforming those based on DC-2 (13.21%) and DC-3 (14.91%), and slightly higher than those using control spiro-OMeTAD (16.93%). The proposed novel D-7C-D molecules demonstrate potential as HTMs with promising performance for PSCs and contribute to the development of high-efficiency perovskite solar cells.",
     "keywords": [
@@ -8067,7 +8109,12 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "22263005d9cb73d9d398"
-    }
+    },
+    "highlights": [
+      "Three novel hole-transporting materials with DHNP moiety have been synthesized.",
+      "The DHNP is a potential candidate for constructing stable and efficient PSCs.",
+      "The best device performance was the DC-1-based device with PCE of 18.09%."
+    ]
   },
   {
     "date": "2023-09",
@@ -8103,11 +8150,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "PubMed publisher-supplied record"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "PubMed publisher-supplied record; graphicalAbstract verified 2026-12-01: https://static.wixstatic.com/media/00bbe1_f9bed201a9d242a3a9ff122791692f90~mv2.jpg ; record: https://www.frontiergroup.tw/prof-lee-2023; highlights: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_5c0b4fb673e64603a6d3c17e4129d8e8.pdf (checked 2026-12-01)"
     },
     "abstract": "In this work, we have successfully synthesized 15 new examples (LLA01-06; LinLi01-10) of small-molecule hole-transporting materials (HTM) using the less explored indolocarbazole (ICbz) as core moiety. Different from previously reported ICbz HTMs, LinLi01-10 exhibit new molecular designs in which 3,4-ethylenedioxythiophene (EDOT) units are inserted as crucial p-spacers and fluorine atoms are introdcued into end-group molecules. These substantially improve the materials solubility and device power conversion efficiencies (PCEs) while fabricated in perovskite solar cells (PSC). More importantly, LinLi01-10 are generated by a sustainable synthetic approach involving the use of straightforward C-H/C-Br couplings as key transformations, thus avoiding additional synthetic transformations including halogenation and borylation reactions called substrate prefunctionalizations usually required in Suzuki reactions. Most HTM molecules can be purified simply by reprecipitations instead of conducting column chromatography. In contrast to LLA01-06 without additional EDOT moieties, PSC devices using LinLi01-10 as hole-transport layers display promising PCEs of up to 17.5 %. Interestingly, PSC devices employing seven of the LinLi01-10 as hole-transport molecules, respectively, are all able to show an immediate >10 % PCE (t=0) without any device oxidation/aging process that is necessary for the commercial spiro-OMeTAD based PSCs.",
     "keywords": [
@@ -8362,7 +8409,10 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "6a23149c15ecf94c5eee"
-    }
+    },
+    "graphicalAbstract": "GA/10.1002_asia.202300681.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for New Molecular Design, Step‐Saving Synthesis, and Applications of Indolocarbazole Core‐Based Oligo (hetero) arenes",
+    "graphicalAbstractSource": "https://www.frontiergroup.tw/prof-lee-2023"
   },
   {
     "date": "2023-09",
@@ -8403,9 +8453,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S1566119923001039; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S1566119923001039-ga1_lrg.jpg ; record: https://www.sciencedirect.com/science/article/pii/S1566119923001039"
     },
     "abstract": "Perovskite films with few defects play a key role in preparing high-performance perovskite solar cells (PSCs). Here, cesium halides, such as CsCl, CsBr, and CsI, were introduced as a modulator into 1st PbI2 precursor for manipulating the crystallization of perovskite films. By introducing CsI dense homogeneous perovskite films with high crystallinity, preferential orientation, and a pure black perovskite phase were prepared. In addition, the carrier lifetime of perovskite films was significantly increased because of the suppressed nonradiative recombination. Correspondingly, the power conversion efficiency (PCE) of small-area devices using CsI regulation was increased from 17.45 to 20.29%. Furthermore, the device showed excellent stability maintaining 75% of its initial PCE after 350 h of continuous irradiation. This study demonstrates that CsI-added is a reliable way to prepare PSCs for practical applications.",
     "keywords": [
@@ -8790,7 +8842,15 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "f03d6f3ad3ac41215fd8"
-    }
+    },
+    "highlights": [
+      "A new strategy of adding cesium salt in the PbI2 first solution was used via sequential two-step deposition method.",
+      "Cesium supported to produce rougher surface of PbI2 film, it caused flatter, fewer defect, and high-quality perovskite film.",
+      "The power conversion efficiency was improved from 17.45% to 20.29% after CsI doping."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.orgel.2023.106847.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Enhancing efficiency and stability of perovskite solar cells through two-step deposition method with the addition of cesium halides to PbI2 precursor",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S1566119923001039"
   },
   {
     "date": "2023-07",
@@ -8829,15 +8889,15 @@
       "pentafulvalene-fused derivatives",
       "perovskite solar cells"
     ],
-    "graphicalAbstract": "",
-    "graphicalAbstractAlt": "",
+    "graphicalAbstract": "GA/10.1002_adfm.202306367.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Fluorinated Pentafulvalene‐Fused Hole‐Transporting Material Enhances the Performance of Perovskite Solar Cells with Efficiency Exceeding 23%",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "",
-      "verifiedSource": ""
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights: no separate publisher section in https://www.frontiergroup.tw/_files/ugd/00bbe1_ed26fb200f03404ca1911e08b38cbf97.pdf (checked 2026-12-01); graphicalAbstract verified 2026-12-01: Publisher issue contents, explicitly labelled graphical abstract; https://advanced.onlinelibrary.wiley.com/toc/16163028/2023/33/48 ; original image: https://advanced.onlinelibrary.wiley.com/cms/asset/d0c1a944-f1a9-4edc-b281-9a3e741e6e93/adfm202306367-gra-0001-m.jpg"
     },
     "authorOrder": 3,
     "topic": "Hole-Transporting Materials",
@@ -9360,7 +9420,8 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "ebdd27052e65913d110d"
-    }
+    },
+    "graphicalAbstractSource": "https://advanced.onlinelibrary.wiley.com/toc/16163028/2023/33/48"
   },
   {
     "date": "2023-02",
@@ -9400,9 +9461,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S1385894722054067; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S1385894722054067-ga1_lrg.jpg ; record: https://www.sciencedirect.com/science/article/pii/S1385894722054067"
     },
     "abstract": "Two new spirocore-based hole-transporting materials (HTMs), spiro-1 and spiro-2, with 5H-spiro(benzo[1,2-b:6,5-b']dithiophene-4,4 & PRIME;-cyclopenta[2,1-b:3,4-b & PRIME;]dithiophen)-5-one moiety connected with multiple triphenyl-amine donor substituents are synthesized via two-step synthesis with low cost and simple procedures and used as HTM in perovskite solar cells (PSCs). The correlation between different HTM structures and the performance of the PSCs was investigated systematically. Experiments results on the thermal stability, photophysical, electro-chemical, charge-transporting, as well as film-forming properties show that spiro-1 and spiro-2 are suitable candidate as HTMs for PSCs. The fabricated PSCs with spiro-1 and spiro-2 as HTMs achieved an excellent power conversion efficiency (PCE) of 21.67 % and 19.65 % respectively, both with negligible hysteresis. The obtained PCE of 21.67 % based on spiro-1 is higher than that of the reference solar cell using traditional HTM of spi-roOMeTAD (20.59 %) under the same conditions. It may be ascribed to the higher hole mobility, the more efficient hole extraction at the HTM/perovskite interface, the better film morphology. Moreover, the devices based on the new HTM showed good long-term stability and maintained over 80 % of their initial efficiency under continuous stressing at 85 C and light illumination at 50 C for 500 h in air without any encapsulation, which were superior to that of spiroOMeTAD. This work demonstrates that the newly developed spirofused molecules are promising HTMs for highly efficient and stable PSCs for the future commercialization of PSCs.",
     "keywords": [
@@ -9776,7 +9839,15 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "fd9bf7a0f28fc18c8933"
-    }
+    },
+    "highlights": [
+      "Facile synthesis of D-A-D spirotype HTMs were developed for PSCs.",
+      "A champion PCE of 21.67% has been achieved on PSCs based on spiro-1.",
+      "PSCs with the new D-A-D spirotype HTMs demonstrate excellent long-term thermal stability."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.cej.2022.139926.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Facile synthesis of spiro-core-based hole-transporting material for high-performance and stable perovskite solar cells",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S1385894722054067"
   },
   {
     "date": "2022-08",
@@ -9817,11 +9888,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "MDPI article page"
+      "graphicalAbstract": "not-available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "MDPI article page; highlights: no separate publisher section in https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9370445/fullTextXML (checked 2026-12-01); graphicalAbstract: no separate publisher section in https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9370445/fullTextXML (checked 2026-12-01)"
     },
     "abstract": "In recent years, additive engineering has received considerable attention for the fabrication of high-performance perovskite solar cells (PSCs). In this study, a non-ionic surfactant, polyoxyethylene (20) sorbitan monolaurate (Tween 20), was added as an additive into the MAPbI(3) perovskite layer, and the thermal-assisted blade-coating method was used to fabricate a high-quality perovskite film. The Tween 20 effectively passivated defects and traps in the MAPbI(3) perovskite films. Such a film fabricated with an appropriate amount of Tween 20 on the substrate showed a higher photoluminescence (PL) intensity and longer carrier lifetime. At the optimal concentration of 1.0 mM Tween 20, the performance of the PSC was apparently enhanced, and the champion PSC demonstrated a PCE of 18.80%. Finally, this study further explored and compared the effect on the device performance and ambient stability of the MAPbI(3) perovskite film prepared by the spin-coating method and the thermal-assisted blade coating.",
     "keywords": [
@@ -10247,11 +10318,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
       "graphicalAbstract": "available",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "MDPI article page"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "MDPI article page; highlights absent from matching publisher full XML/article record: https://mdpi-res.com/d_attachment/polymers/polymers-14-01580/article_deploy/polymers-14-01580.xml (checked 2026-12-01); publisher subject headings are not substituted for author keywords."
     },
     "abstract": "In this work, two novel tetra-substituted X-shaped molecules X1 and X2 that were constructed with anthracene as the central core and arylamine as the donor groups have been synthesized. The HTMs X1 and X2 were synthesized in two steps from industrially accessible and moderately reasonable beginning reagents. These new HTMs are described in terms of utilization of light absorption, energy level, thermal properties, hole mobility (mu(h)), and film-forming property. The photovoltaic performances of these HTMs were effectively assessed in perovskite solar cells (PSCs). The devices based on these HTMs accomplished an overall efficiency of 16.10% for X1 and 10.25% for X2 under standard conditions (AM 1.5 G and 100 mW cm(-2)). This precise investigation provides another perspective on the use of HTMs in PSCs with various device configurations.",
     "keywords": [
@@ -10612,9 +10683,9 @@
       "abstract": "available",
       "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "ScienceDirect article page"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "ScienceDirect article page; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S1385894721031909-ga1_lrg.jpg ; record: https://www.sciencedirect.com/science/article/pii/S1385894721031909"
     },
     "abstract": "As the performance in terms of efficiency and device stability of perovskite solar cells (PSCs) has made rapid progress in a short period of time, the upscaling of PSCs becomes an important issue for massive commercial applications, where the cost of device manufacturing is a determining factor for wide spread uses. Device fabrication by printing technique is one such low-cost process for large scale preparation. However, one of the reasons limiting the progress of a fully printed PSCs is the lack of appropriate hole-transporting materials (HTMs) that can be printed. Herein, a new donor-acceptor-donor (D-A-D) type hole-transporting material with 4-dicyanomethylene-4H-cyclopenta[2,1-b;3,4-b']dithiophene (diCN-CPDT) core tethered with two bis(alkoxy) diphenylaminocarbazole periphery groups, namely CB, was synthesized and applied as dopant-free HTM in fully printed PSCs by thermal-assisted blade-coating (TABC) method. The PSCs fabricated by fully scalable processes based on dopant-free CB as HTM exhibited an impressive power conversion efficiency (PCE) up to 21.09%, which is higher than that of devices with doped 2,2',7,7'-tetrakis-(N,N-di-p-methoxyphenylamine)9,9'-spirobifluorene (spiro-OMeTAD) (14.28%) under the same fabricating condition. Furthermore, the all TABC process is demonstrated to produce an area of 10 cm x 10 cm for the devices except for electrode with an average PCE of 19.68%. Additionally, the TABC-based dopant-free CB-based PSCs exhibited significantly improved long-term stability, retaining more than 94% PCE after 500 h compared to that using doped spiro-OMeTAD under a relative humidity of similar to 50%. This result demonstrated that the newly developed CB is a promising candidate HTM for high-performance fully printable PSCs.",
     "highlights": [
@@ -10917,7 +10988,10 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "55fd6f2ed23f640fb784"
-    }
+    },
+    "graphicalAbstract": "GA/10.1016_j.cej.2021.131609.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for High-performance perovskite solar cells based on dopant-free hole-transporting material fabricated by a thermal-assisted blade-coating method with efficiency exceeding 21%",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S1385894721031909"
   },
   {
     "date": "2021-12",
@@ -10953,11 +11027,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
       "graphicalAbstract": "available",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "MDPI article page"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "MDPI article page; highlights: no separate publisher section in https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8659835/fullTextXML (checked 2026-12-01)"
     },
     "abstract": "In this study, polycaprolactone (PCL)- and poly(acrylic acid) (PAA)-based electrospun nanofibers were prepared for the carriers of antimicrobials and designed composite nanofiber mats for chronic wound care. The PCL- and PAA-based electrospun nanofibers were prepared through in situ polymerization starting from PCL and acrylic acid (AA). Different amounts of AA were introduced to improve the hydrophilicity of the PCL electrospun nanofibers. A compatibilizer and a photoinitiator were then added to the electrospinning solution to form a grafted structure composed of PCL and PAA (PCL-g-PAA). The grafted PAA was mainly located on the surface of a PCL nanofiber. The optimization of the composition of PCL, AA, compatibilizer, and photoinitiator was studied, and the PCL-g-PAA electrospun nanofibers were characterized through scanning electron microscopy and H-1-NMR spectroscopy. Results showed that the addition of AA to PCL improved the hydrophilicity of the electrospun PCL nanofibers, and a PCL/AA ratio of 80/20 presented the best composition and had smooth nanofiber morphology. Moreover, poly[2 -(tert-butylaminoethyl) methacrylate]-grafted graphene oxide nanosheets (GO-g-PTA) functioned as an antimicrobial agent and was used as filler for PCL-g-PAA nanofibers in the preparation of composite nanofiber mats, which exerted synergistic effects promoted by the antibacterial properties of GO-g-PTA and the hydrophilicity of PCL-g-PAA electrospun nanofibers. Thus, the composite nanofiber mats had antibacterial properties and absorbed body fluids in the wound healing process, thereby promoting cell proliferation. The biodegradation of the PCL-g-PAA electrospun nanofibers also demonstrated an encouraging result of three-fold weight reduction compared to the neat PCL nanofiber. Our findings may serve as guidelines for the fabrication of electrospun nanofiber composites that can be used mats for chronic wound care.",
     "keywords": [
@@ -11285,11 +11359,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "MDPI article page"
+      "graphicalAbstract": "not-available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "MDPI article page; highlights, graphicalAbstract absent from matching publisher full XML/article record: https://mdpi-res.com/d_attachment/nanomaterials/nanomaterials-11-02125/article_deploy/nanomaterials-11-02125.xml (checked 2026-12-01); publisher subject headings are not substituted for author keywords."
     },
     "abstract": "Nowadays, a dye-sensitized solar cell (DSSC) attracts attention to its development widely due to its several advantages, such as simple processes, low costs, and flexibility. In this work, we demonstrate the difference in device structures between small size and large size cells (5 cm x 5 cm, 10 cm x 10 cm and 10 cm x 15 cm). The design of the photoanode and dye-sensitized process plays important roles in affecting the cell efficiency and stability. The effects of the TiO2 electrode, using TiCl4(aq) pretreatment and post-treatment processes, are also discussed, whereas, the open-circuit voltage (Voc), short-circuit current density (Jsc), and module efficiency are successfully improved. Furthermore, the effects on module performances by some factors, such as dye solution concentration, dye soaking temperature, and electrolyte injection method are also investigated. We have demonstrated that the output power of a 5 cm x 5 cm DSSC module increases from 86.2 mW to 93.7 mW, and the module efficiency achieves an outstanding performance of 9.79%. Furthermore, enlarging the DSSC modules to two sizes (10 cm x 10 cm and 10 cm x 15 cm) and comparing the performance with different module designs (C-DSSC and S-DSSC) also provides the specific application of polymer sealing and preparing high-efficiency large-area DSSC modules.",
     "keywords": [
@@ -11621,11 +11695,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending",
-      "verifiedDate": "2026-07-22",
-      "verifiedSource": "MDPI article page"
+      "graphicalAbstract": "not-available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "MDPI article page; highlights: no separate publisher section in https://pmc.ncbi.nlm.nih.gov/articles/PMC8234527/ (checked 2026-12-01); graphicalAbstract: no separate publisher section in https://pmc.ncbi.nlm.nih.gov/articles/PMC8234527/ (checked 2026-12-01)"
     },
     "abstract": "This study improved quality of CH3NH3PbI3 (MAPbI(3)) perovskite films by delaying thermal annealing in the spin coating process and introducing KI and I-2 to prepare MAPbI(3) films that were low in defects for high-efficiency perovskite solar cells. The influences of delayed thermal annealing time after coating the MAPbI(3) perovskite layer on the crystallized perovskite, the morphology control of MAPbI(3) films, and the photoelectric conversion efficiency of solar cells were investigated. The optimal delayed thermal annealing time was found to be 60 min at room temperature. The effect of KI/I-2 additives on the growth of MAPbI(3) films and the corresponding optimal delayed thermal annealing time were further investigated. The addition of KI/I-2 can improve perovskite crystallinity, and the conductivity and carrier mobility of MAPbI(3) films. Under optimized conditions, the photoelectric conversion efficiency of MAPbI(3) perovskite solar cells can reach 19.36% under standard AM1.5G solar illumination of 100 mW/cm(2).",
     "keywords": [
@@ -12055,9 +12129,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S0378775312019489; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S0378775312019489-fx1.jpg ; record: https://www.sciencedirect.com/science/article/pii/S0378775312019489"
     },
     "abstract": "The present study focuses on enhancing the efficiency of bifacial and back-illuminated dye-sensitized solar cells (DSCs) by incorporating SiO2 mesoporous layer on TiO2 electrode. The performance of DSCs is investigated by UV-visible spectroscopy, incident photon conversion efficiency (IPCE) and electrochemical impedance spectroscopy (EIS). It is observed that the current ratio of back- to front-DSC increases with the increase in the thickness of SiO2 layer, which in turn influences the incident light to dyed-TiO2 electrode, especially in the wavelength of 400-600 nm. The Ti foil based flexible small (0.28 cm(2)) and sub-module (5 cm x 10 cm) DSCs having this modification show high conversion efficiencies of 6.76 and 5.54% respectively under 100 mW cm(-2) (AM 1.5). (C) 2013 Elsevier B.V. All rights reserved.",
     "keywords": [
@@ -12240,7 +12316,15 @@
       "manualOverride": false,
       "lastEvaluated": "2026-12-01",
       "inputSignature": "cb9b786771da7e1909e8"
-    }
+    },
+    "highlights": [
+      "Coating SiO2 mesoporous layer on TiO2 electrode improves the incident light into dye-sensitized solar cells.",
+      "Coating SiO2 layer on TiO2 porous electrode shows an increase of JSC by approximately 17.6%.",
+      "Ti foil based flexible sub-module DSC (5 cm × 10 cm) shows high conversion efficiencies of 5.54% under 1 sun irradiation."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.jpowsour.2012.12.094.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Enhanced efficiency of bifacial and back-illuminated Ti foil based flexible dye-sensitized solar cells by decoration of mesoporous SiO2 layer on TiO2 anode",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S0378775312019489"
   },
   {
     "date": "2012-10",
@@ -12278,9 +12362,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S0378775312009482; graphicalAbstract verified 2026-12-01: https://ars.els-cdn.com/content/image/1-s2.0-S0378775312009482-fx1.jpg ; record: https://www.sciencedirect.com/science/article/pii/S0378775312009482"
     },
     "abstract": "Dye-sensitized solar cells (DSCs) are a promising PV device to solve global energy-related problems because it is clean, inexhaustible and readily available. In order to improve the stability and reliability of the DSCs, ionic liquid (IL) electrolyte is a good choice for replacement of volatile solvent electrolyte systems (e.g. acetonitrile). However, the high viscosity of ionic liquids leads to mass-transport limitations on the photocurrents in the DSCs. In this report, a new porous photoanode made by tetrapod-like ZnO (T-ZnO) nanopowders provides not only a fast electron transport path in ZnO but also an efficient ionic diffusion pathway in the photoanode pore, comparing to the spherical commercial ZnO (C-ZnO) nanopowders. In addition, the ionic diffusion dynamics of T-ZnO and C-ZnO devices are characterized by electrochemical impedance analysis (EIS), photocurrent transient dynamics. We observed the presence of a tetrapod-like framework, which allowed the photoanode to provide a more efficient ionic diffusion pathway than conventional one made of commercial spherical nanopowders provided. (C) 2012 Elsevier B.V. All rights reserved.",
     "keywords": [
@@ -12519,7 +12605,15 @@
       "manualOverride": false,
       "lastEvaluated": "2026-12-01",
       "inputSignature": "4d4599af6b4adf921fda"
-    }
+    },
+    "highlights": [
+      "The tetrapod-like ZnO nanopowder provides fast electron transport in ZnO and efficient ionic diffusion pathway in the photoanode pore.",
+      "The recombination rate of T-ZnO-based DSC is lower than that of C-ZnO one.",
+      "The ion diffusion ability in tetrapod-like ZnO is about two times improvement, which enables the regeneration ability of dye molecular by redox couples."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.jpowsour.2012.05.079.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Ionic liquid diffusion properties in tetrapod-like ZnO photoanode for dye-sensitized solar cells",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S0378775312009482"
   },
   {
     "date": "2011-10",
@@ -12556,9 +12650,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S037877531101233X; graphicalAbstract verified 2026-12-01: original publisher graphical summary, matching DOI/PII; https://ars.els-cdn.com/content/image/1-s2.0-S037877531101233X-fx1.jpg ; record: https://www.sciencedirect.com/science/article/abs/pii/S037877531101233X"
     },
     "abstract": "We investigate the long-term stability of performance for plastic dye-sensitized solar cells (DSSCs) based on organic iodides (TBAI or PMII) in methoxypropionitrile-based electrolytes. Plastic DSSCs containing TBAI maintain 96.9% of baseline efficiency under more than 1000 h prolonged one sun light irradiation and thermal stress (60 degrees C) aging. The factors of device long-term stability, such as the effects of organic iodides, cell-sealing conditions, and the sheet resistance of indium tin oxide coated polyethylene naphthalate substrate (ITO/PEN) are discussed via using electrochemical impedance spectroscopy and electrical resistance measurement. (C) 2011 Elsevier B.V. All rights reserved.",
     "keywords": [
@@ -12771,7 +12867,15 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "13ccad464893c34c33a8"
-    }
+    },
+    "highlights": [
+      "The durability of flexible DSSCs with TBAI and PMII cation iodides have been investigated under visible light-irradiation and 60 °C-thermal stress aging.",
+      "TBA+ on the TiO2 film surface blocks undesirable interfacial charge recombination to suppress surface protonation.",
+      "The conversion efficiency of the DSSCs maintains 96.9% of baseline efficiency after 1000 h accelerating aging test."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.jpowsour.2011.06.049.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for Improvement on the long-term stability of flexible plastic dye-sensitized solar cells",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/abs/pii/S037877531101233X"
   },
   {
     "date": "2011-04",
@@ -12806,9 +12910,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights verified 2026-12-01: https://www.sciencedirect.com/science/article/pii/S0378775310022718; graphicalAbstract verified 2026-12-01: original publisher graphical summary, matching DOI/PII; https://ars.els-cdn.com/content/image/1-s2.0-S0378775310022718-fx1.jpg ; record: https://www.sciencedirect.com/science/article/abs/pii/S0378775310022718"
     },
     "abstract": "A multiple electrophoretic deposition (EPD) of binder-free TiO2 photoanode has been developed to successfully fill the crack occurring after air-drying on the first EPD-TiO2 film surface. With the slow 2nd EPD, high quality TiO2 thin films are acquired on flexible ITO/PEN substrates at room temperature and the device efficiency of the dye-sensitized solar cell achieved 5.54% with a high fill factor of 0.721. Electrochemical impedance spectroscopy measurements analyze the great enhancement of the photovoltaic performance through multiple EPD. The electron diffusion coefficient improved by about 1 order of magnitude in crack-less multiple-EPD TiO2 films. With the scattering layer, the device reveals a high conversion efficiency of up to 6.63% under AM 1.5 G one sun irradiation, having a short circuit current density, open circuit voltage, and filling factor of 12.06 mA cm(-2), 0.763 V and 0.72, respectively. Crown Copyright (C) 2010 Published by Elsevier B.V. All rights reserved.",
     "keywords": [
@@ -13003,7 +13109,15 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "f29cd48c5a3f046cc1c8"
-    }
+    },
+    "highlights": [
+      "2nd EPD fills the crack occurred after air-drying on the first EPD-TiO2 film surface.",
+      "The device efficiency of the crack-less film has achieved 5.54% due to the filling factor improvement.",
+      "Through EIS analysis the electron diffusion coefficient has been improved about 1 order of magnitude in crack-less multiple-EPD films."
+    ],
+    "graphicalAbstract": "GA/10.1016_j.jpowsour.2010.12.063.jpg",
+    "graphicalAbstractAlt": "Graphical abstract for High efficiency flexible dye-sensitized solar cells by multiple electrophoretic depositions",
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/abs/pii/S0378775310022718"
   },
   {
     "date": "2011-02",
@@ -13040,9 +13154,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
-      "keywords": "pending",
-      "graphicalAbstract": "pending"
+      "highlights": "not-available",
+      "keywords": "not-available",
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Complete published original checked 2026-12-01: no author-keyword or Highlights sections: https://ir.lib.nycu.edu.tw/bitstreams/d21733c6-263c-468c-b34e-04c5272d7472/download; publisher graphical-abstract retrieval remains pending."
     },
     "abstract": "The recombination reaction of injected electrons with triiodide ion in the electrolyte limits the efficiency of dye-sensitized solar cells (DSSCs). This study reports the preparation of a sponge-like and conformal TiO2 underlayer by hydrogen peroxide oxidation of Ti foil. This underlayer serves as a charge recombination barrier layer at the nanocrystalline TiO2/substrate interface, and suppresses the recombination reaction. This sponge-like TiO2 underlayer increases the electrical contact area between the Ti substrate and nanocrystalline TiO2, helping nanocrystalline TiO2 attach to the Ti substrate. This study compares the performance of DSSCs that were subjected to different Ti surface treatments. Electrochemical impedance spectroscopy results confirm that the proposed sponge-like TiO2 underlayer increased the open-current voltage (V-OC) and fill factor (FF) due to prolonged electron life time (tau(eff)), and minimized resistance at the TiO2/Ti interface (R-CT). With an optimal thickness of nanocrystalline TiO2 and concentration of I-2, we achieved a conversion efficiency of 6.75% for a back-illuminated DSSC.",
     "authorships": [
@@ -13606,9 +13722,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
+      "highlights": "not-available",
       "keywords": "available",
-      "graphicalAbstract": "pending"
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Complete published original checked 2026-12-01; no Highlights section: https://ir.lib.nycu.edu.tw/bitstreams/4dde90e1-bf66-4f02-9e4f-fe891566316d/download"
     },
     "abstract": "Counter electrode coated with chemically polymerized poly(3,4-ethylenedioxythiophene) (PEDOT) in a dye-sensitized solar cell (DSSC) was studied. The surface morphology and the nature of I(-)/I(3)(-) redox reaction based on PEDOT film were investigated using Atomic Force Microscopy and Cyclic Voltammetry, respectively. The performance of the DSSCs containing the PEDOT coated electrode was compared with sputtered-Pt electrode. We found that the root mean square roughness decreases and conductivity increases as the molar ratio of imidazole (Im)/EDOT in the PEDOT film increases. The DSSC containing the PEDOT coated on fluorine doped tin oxide glass with Im/EDOT molar ratio of 2.0, showed a conversion efficiency of 7.44% compared to that with sputtered-Pt electrode (7.77%). The high photocurrents were attributed to the large effective Surface area of the electrode material resulting in good catalytic properties for T(3) reduction. Therefore, the incorporation of a multi-walled carbon nanotube (MWCNT) in the PEDOT film, coated on various substrates was also investigated. The DSSC containing the PEDOT films with 0.6 wt.% of MWCNT on stainless steel as counter electrode had the best cell performance of 8.08% with short-circuit current density, open-circuit voltage and fill factor of 17.00 mA cm(-2), 720 mV and 0.66, respectively. (C) 2009 Elsevier B.V. All rights reserved.",
     "keywords": [
@@ -14241,9 +14359,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
-      "keywords": "pending",
-      "graphicalAbstract": "pending"
+      "highlights": "not-available",
+      "keywords": "not-available",
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Complete published original checked 2026-12-01: no author-keyword or Highlights sections: https://ir.lib.nycu.edu.tw/bitstreams/fcb47483-c924-40e4-a19c-73dd5b40ed6f/download; publisher graphical-abstract retrieval remains pending."
     },
     "abstract": "The tetrapod-like ZnO nanopowders are employed to construct an efficient electron transport network as the photoanode of the dye-sensitized solar cells (DSCs). Due to the high extinction coefficient of the metal-free D149 dye offering a high photocurrent through the ZnO network, the best performance of DSCs based on a 42 mu m terapod-like ZnO film showed a high energy conversion efficiency of 4.9% with a high short-circuit photocurrent density of 12.3 mA cm(-2), an open-circuit photovoltage of 0.6 V, and a fill factor of 0.65 under AM 1.5 irradiation. Highly efficient electron transport may also be ascribed by a long effective electron diffusion length of 46 mu m determined from the electrochemical impedance spectroscopy which is consistent with thickness dependent J(SC) measurements.",
     "authorships": [
@@ -14575,9 +14695,11 @@
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
       "abstract": "available",
-      "highlights": "pending",
-      "keywords": "pending",
-      "graphicalAbstract": "pending"
+      "highlights": "not-available",
+      "keywords": "not-available",
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "highlights, keywords absent from matching publisher full XML/article record: https://pubs.acs.org/doi/10.1021/jp805239k (checked 2026-12-01); publisher subject headings are not substituted for author keywords."
     },
     "abstract": "Branched ZnO nanowires have been fabricated on conductive glass substrates via a solvothermal method for dye-sensitized solar cells (DSCs). The 1D branched nanostructures can afford a direct conduction pathway instead of interparticle hops while using nanoparticles. Furthermore, the short-circuit current density and the energy conversion efficiency of the branched ZnO nanowire DSCs are 4.27 mA/cm(2) and 1.51%,which are twice as high as the bare ZnO nanowire ones. The improvement was a consequence of the enlargement of the internal surface area within the photoelectrode and allowed us to achieve higher dye adsorption to significantly enhance the performance of the DSCs.",
     "authorships": [
@@ -14819,10 +14941,12 @@
     "scholarLinkVerified": true,
     "scholarProfileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
     "contentStatus": {
-      "abstract": "pending",
-      "highlights": "pending",
-      "keywords": "pending",
-      "graphicalAbstract": "pending"
+      "abstract": "available",
+      "highlights": "not-available",
+      "keywords": "available",
+      "graphicalAbstract": "pending",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "abstract verified 2026-12-01: https://www.sciencedirect.com/science/article/abs/pii/S0030401804009848; keywords verified 2026-12-01: Published original, p. 1, https://ir.lib.nycu.edu.tw/bitstream/11536/24140/1/000226614300034.pdf (indexed original; repository download currently unavailable); Complete published original checked 2026-12-01; no Highlights section: https://ir.lib.nycu.edu.tw/bitstreams/64a7b04d-5e92-43b6-a279-52163dee4ba2/download"
     },
     "authorships": [
       {
@@ -15014,7 +15138,13 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "6c406c50fd12ade66766"
-    }
+    },
+    "abstract": "We use the Collins integral together with a rate equation to calculate the transverse mode profiles near g1g2 = 1/4 in a tightly focused end-pumped Nd:YVO4 laser. The transverse mode locking is confirmed from the mode decomposition into the degenerate empty-cavity eigenmodes and from the observation of beam profile variation along the propagation distance. We obtain that the calculated transverse excess noise factor without considering the thermal effect is consistent with the previous research and it depends on the pump size. We further study the influence of the thermal lens effect on the K factor and discuss how to suppress the laser instabilities that occur near the degeneracy.",
+    "keywords": [
+      "Beam characteristics",
+      "Resonators",
+      "Diode-pumped lasers"
+    ]
   },
   {
     "date": "2021-08",
@@ -15031,18 +15161,22 @@
     "month": 8,
     "publisher": "",
     "doi": "10.29803/CE.202108_68(4).0006",
-    "abstract": "",
+    "abstract": "鈣鈦礦太陽能電池（PSC）已成為下一代備受矚目太陽能技術。然而鈣鈦礦電池再升級至鈣鈦礦模組（PSM）仍然面臨製造上的困難和長期穩定性問題。在此我們整理了現階段效率表現較好的大面積鈣鈦礦塗層技術（分別是刮刀塗佈法、狹縫式塗佈法與熱真空沉積法），從技術原理的角度去探討各項技術優劣，提出可以製造高品質、高穩定性的鈣鈦礦太陽能模組之看法。另外，本文也提出關於鈣鈦礦太陽能模組特有的模組結構問題，與解決各層材料或製程間不穩定的方法。雖然PSM仍有許多問題待解決，但依然有四大優勢，包括材料性質優異、製造方法簡易、成本低廉、且可相容於現有製程，發展潛力仍然備受矚目。",
     "highlights": [],
-    "keywords": [],
+    "keywords": [
+      "鈣鈦礦（perovskite）",
+      "太陽能（photovoltaic）",
+      "塗佈技術（coating method）"
+    ],
     "graphicalAbstract": "",
     "graphicalAbstractAlt": "",
     "contentStatus": {
-      "abstract": "pending",
+      "abstract": "available",
       "highlights": "not-available",
-      "keywords": "pending",
+      "keywords": "available",
       "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-08-03",
-      "verifiedSource": "Airiti Library and National Central Library bibliographic records"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Airiti Library and National Central Library bibliographic records; abstract verified 2026-12-01: https://www.airitilibrary.com/Article/Detail/10158359-202108-202109170004-202109170004-48-59 (original Chinese abstract); keywords verified 2026-12-01: https://www.airitilibrary.com/Article/Detail/10158359-202108-202109170004-202109170004-48-59 (author keywords)"
     },
     "authorOrder": 1,
     "topic": "Perovskite Solar Cells",
@@ -15754,18 +15888,25 @@
     "month": 10,
     "publisher": "",
     "doi": "",
-    "abstract": "",
+    "abstract": "近年來，鈣鈦礦太陽能電池(Perovskite solar cell；PSC)因其低加工成本和高效率而受到深入研究。其中，電子傳輸層在提取和傳輸光誘導電子、改變界面、調整界面能階和最大限度地減少鈣鈦礦太陽能電池中的電荷複合方面起著至關重要的作用。本文綜述了近年來電子傳輸材料的研究進展，從材料選擇進行切入討論電子傳輸層材料，進一步比較目前電子傳輸層之先進製備方式、摻雜技術與表面改質技術，以及這些參數對於電池性能與物理行為上的影響。電子傳輸層的技術進展亦是目前高效鈣鈦礦太陽能電池的重要研究方向，透過以上技術的疊加與處理，實現現今PCS的最高認證效率25.7%，並逐步朝商業化邁進。",
     "highlights": [],
-    "keywords": [],
+    "keywords": [
+      "鈣鈦礦太陽能電池",
+      "perovskite solar cell",
+      "電子傳輸層",
+      "electron transport layer",
+      "金屬氧化物",
+      "metal oxide"
+    ],
     "graphicalAbstract": "",
     "graphicalAbstractAlt": "",
     "contentStatus": {
-      "abstract": "pending",
+      "abstract": "available",
       "highlights": "not-available",
-      "keywords": "pending",
+      "keywords": "available",
       "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "https://www.materialsnet.com.tw/DocView.aspx?id=51511"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "https://www.materialsnet.com.tw/DocView.aspx?id=51511; abstract verified 2026-12-01: https://www.materialsnet.com.tw/DocView.aspx?id=51511 (original lead paragraph; not a separately titled full abstract); keywords verified 2026-12-01: https://www.materialsnet.com.tw/DocView.aspx?id=51511 (publisher-supplied page keywords)"
     },
     "authorOrder": 1,
     "topic": "Perovskite Solar Cells",
@@ -15931,7 +16072,8 @@
     "automationProtection": {
       "protected": true,
       "reason": "Bibliographic metadata verified from the user-provided source; preserve author order and source fields."
-    }
+    },
+    "abstractLabel": "Publisher summary"
   },
   {
     "date": "2022-11-02",
@@ -15949,18 +16091,25 @@
     "month": 11,
     "publisher": "",
     "doi": "",
-    "abstract": "",
+    "abstract": "由於SnO2仍存在著大量缺陷，如氧空位、未配位之Sn4+、表面吸附之羥基等，將會阻礙電荷傳輸，造成電荷複合，降低PSC之效應和穩定性。此外，於接觸介面處，未配位之I-、Pb2+和Pb-I之反位點亦對PSCs之性能有害，因此我們將透過物理或化學之方法來實現界面層優化。",
     "highlights": [],
-    "keywords": [],
+    "keywords": [
+      "鈣鈦礦太陽能電池",
+      "perovskite solar cell",
+      "電子傳輸層",
+      "electron transport layer",
+      "金屬氧化物",
+      "metal oxide"
+    ],
     "graphicalAbstract": "",
     "graphicalAbstractAlt": "",
     "contentStatus": {
-      "abstract": "pending",
+      "abstract": "available",
       "highlights": "not-available",
-      "keywords": "pending",
+      "keywords": "available",
       "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "https://www.materialsnet.com.tw/DocView.aspx?id=51512"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "https://www.materialsnet.com.tw/DocView.aspx?id=51512; abstract verified 2026-12-01: https://www.materialsnet.com.tw/DocView.aspx?id=51512 (original lead paragraph; not a separately titled full abstract); keywords verified 2026-12-01: https://www.materialsnet.com.tw/DocView.aspx?id=51512 (publisher-supplied page keywords)"
     },
     "authorOrder": 1,
     "topic": "Perovskite Solar Cells",
@@ -16126,7 +16275,8 @@
     "automationProtection": {
       "protected": true,
       "reason": "Bibliographic metadata verified from the user-provided source; preserve author order and source fields."
-    }
+    },
+    "abstractLabel": "Publisher excerpt"
   },
   {
     "date": "2021-06",
@@ -16145,7 +16295,7 @@
     "month": 6,
     "publisher": "台灣真空學會",
     "doi": "",
-    "abstract": "",
+    "abstract": "本文特別針對金屬有機框架材料添加於鈣鈦礦太陽能電池的發展做一簡要介紹。為了有效使用太陽光能作為日常生活所需能源，太陽能電池的研發成果變得格外重要，而鈣鈦礦太陽能電池已快速地達到高效率表現，未來要快速商業化，最大的挑戰就是穩定性。金屬有機框架料的添加，不但可以提升鈣鈦礦太陽能電池的穩定性，還可提升鈣鈦礦電池元件的光伏特性。本文嘗試整理許多不同的金屬有機框架材料，探討加入鈣鈦礦太陽能電池的效能，提供讀者了解金屬有機框架材料在此扮演的重要角色。",
     "highlights": [],
     "keywords": [
       "鈣鈦礦太陽能電池",
@@ -16158,12 +16308,12 @@
     "graphicalAbstract": "",
     "graphicalAbstractAlt": "",
     "contentStatus": {
-      "abstract": "pending",
+      "abstract": "available",
       "highlights": "not-available",
       "keywords": "available",
       "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "https://lawdata.com.tw/tw/detail.aspx?no=537187"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "https://lawdata.com.tw/tw/detail.aspx?no=537187; abstract verified 2026-12-01: https://lawdata.com.tw/tw/detail.aspx?no=537187"
     },
     "authorOrder": 2,
     "topic": "Perovskite Solar Cells",
@@ -22124,7 +22274,7 @@
     "doi": "",
     "doiUrl": "",
     "publicationUrl": "https://pure.lib.cgu.edu.tw/zh/publications/comprehensive-study-of-pvdf-hfp-in-perovskite-solar-cells-for-enh/",
-    "abstract": "",
+    "abstract": "Metal halide perovskites have sparked considerable interest in photovoltaic (PV) research due to their exceptional optoelectronic attributes. The remarkable power conversion efficiency (PCE), superior power to- weight ratios, adaptability to flexible substrates, and robust radiation tolerance position perovskite solar cells (PSCs) as a compelling option for futuristic space PV applications. In this study, we enhance the stability of PSCs by incorporating the additive poly (vinylidene fluoride-co-hexafluoropropylene) (PVDFHFP) into the perovskite composition and evaluate their performance under vacuum and gamma-ray irradiation conditions. The fluorine content in PVDF-HFP establishes strong hydrogen bonding with the perovskite’s organic cations and coordination bonds with Pb2+ ions, facilitating effective defect mitigation within the perovskite matrix. PVDF-HFP PSCs showed a marked increase in PCE of 22.54%, comparing to 19.85% for the pristine one. Furthermore, PVDF-HFP PSCs retained 70% of their initial PCE after 600 hours in a vacuum environment (2×10-7 torr). Additionally, it exhibited strong resilience to gamma-ray exposure. These results indicate that the integration of PVDF-HFP as an additive in perovskite solar cells significantly enhances their stability and performance in harsh space conditions.",
     "highlights": [],
     "keywords": [],
     "graphicalAbstract": "",
@@ -22236,12 +22386,12 @@
       "reason": "Manually verified CGU Pure conference record; preserve source-specific author order and metadata."
     },
     "contentStatus": {
-      "abstract": "not-available",
+      "abstract": "available",
       "highlights": "not-available",
       "keywords": "not-available",
       "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "https://pure.lib.cgu.edu.tw/zh/publications/comprehensive-study-of-pvdf-hfp-in-perovskite-solar-cells-for-enh/"
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "https://pure.lib.cgu.edu.tw/zh/publications/comprehensive-study-of-pvdf-hfp-in-perovskite-solar-cells-for-enh/; abstract verified 2026-12-01: Official ISOS 15 abstract book, p. 88, https://www.helmholtz-berlin.de/media/media/oea/ueber-uns/veranstaltungen/2024/isos-15/book-of-abstract.pdf ; existing institutional-record author order preserved"
     },
     "citation": "Wei-Hao Chiu, Kun-Mu Lee, Wei-Chen Chu, Seoungjun Ahn. Comprehensive Study of PVDF-HFP in Perovskite Solar Cells for Enhanced Space Mission Reliability. 2024 International Summit on Organic and Hybrid Photovoltaics Stability (ISOS 15) (2024).",
     "internationalCollaboration": {
@@ -25456,11 +25606,18 @@
     "doi": "10.1002/advs.77623",
     "doiUrl": "https://doi.org/10.1002/advs.77623",
     "publicationUrl": "https://doi.org/10.1002/advs.77623",
-    "abstract": "",
+    "abstract": "Developing hole‐transporting materials (HTMs) that simultaneously enable high efficiency, stability, and scalable processing remains a key challenge for perovskite solar cells (PSCs). Here, we report the facile synthesis of asymmetric fluorinated spiro‐type HTMs that integrate molecular design with scalable fabrication. The controlled incorporation and positioning of fluorine within a common asymmetric molecular framework tune the energy levels, solid‐state organization, and interfacial interactions of the HTMs. Coupling these materials with a fully blade‐coating–based fabrication process and vacuum‐assisted crystallization enables controlled film formation, yielding uniform, compact films with reduced defect density. As a result, PSCs based on the optimized HTM achieve a PCE of 24.49%, maintaining 23.28% for large‐area (1.00 cm2) devices with excellent operational stability. This work establishes a synergistic molecular–processing engineering strategy toward high‐performance and manufacturable PSCs.",
     "highlights": [],
-    "keywords": [],
-    "graphicalAbstract": "",
-    "graphicalAbstractAlt": "",
+    "keywords": [
+      "blade-coating fabrication",
+      "cyclopenta[2,1-b;3,4-b’]dithiophene",
+      "hole-transporting material",
+      "long-term stability",
+      "Perovskite solar cell",
+      "spiro-type structure"
+    ],
+    "graphicalAbstract": "GA/10.1002_advs.77623.webp",
+    "graphicalAbstractAlt": "Graphical abstract for Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells",
     "authorOrder": 7,
     "role": "Co-author",
     "topic": "Perovskite Solar Cells",
@@ -25886,12 +26043,12 @@
       "reason": "User-provided bibliography and Crossref metadata; preserve verified ordered authors and affiliations."
     },
     "contentStatus": {
-      "abstract": "not-available",
+      "abstract": "available",
       "highlights": "not-available",
-      "keywords": "not-available",
-      "graphicalAbstract": "not-available",
-      "verifiedDate": "2026-10-23",
-      "verifiedSource": "WHChiu-Journal Papers.pdf"
+      "keywords": "available",
+      "graphicalAbstract": "available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "WHChiu-Journal Papers.pdf; abstract verified 2026-12-01: Publisher-deposited open-access full text, https://pmc.ncbi.nlm.nih.gov/articles/PMC13554398/; keywords verified 2026-12-01: Published original, p. 1, https://www.frontiergroup.tw/_files/ugd/00bbe1_48fa3da3e35f4e3892d91c952f2a8296.pdf; graphicalAbstract verified 2026-12-01: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a693/13795536/2b08b70179ec/ADVS-13-e77623-g002.webp ; record: https://pmc.ncbi.nlm.nih.gov/articles/PMC13554398/"
     },
     "citation": "Kun-Mu Lee, Xiu-Ping Lin, Ya-Ho Chang, Cheng-Ting Tsai, Pei-Chen Chu, Yu-Hsun Chen, Wei-Hao Chiu, Yu-Che Lin, Sie-Rong Li, Hsiao-Chi Hsieh, Kang-Ling Liau, Shih-I. Lu, Chih-Min Wang, Yan-Duo Lin. Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells. Advanced Science, e77623 (2026). https://doi.org/10.1002/advs.77623",
     "internationalCollaboration": {
@@ -25922,7 +26079,8 @@
       ],
       "foreignAffiliationIds": []
     },
-    "sourceDocument": "WHChiu-Journal Papers.pdf"
+    "sourceDocument": "WHChiu-Journal Papers.pdf",
+    "graphicalAbstractSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554398/"
   },
   {
     "id": "10.7567/ssdm.2010.p-14-13",
@@ -25947,7 +26105,7 @@
     "doi": "10.7567/ssdm.2010.p-14-13",
     "doiUrl": "https://doi.org/10.7567/SSDM.2010.P-14-13",
     "publicationUrl": "https://pub.confit.atlas.jp/en/event/ssdm2010/presentation/P-14-13",
-    "abstract": "",
+    "abstract": "A multiple electrophoretic deposition (EPD) for binder-free deposition has been successfully developed to improve the TiO2 photoanode quality, and the device gave a high efficiency up to 6.63% under AM 1.5G one sun irradiation.",
     "highlights": [],
     "keywords": [],
     "graphicalAbstract": "",
@@ -26110,12 +26268,12 @@
       "reason": "User-confirmed SSDM 2010 conference output; preserve DOI/Crossref bibliographic metadata, thesis-verified full author names and program-verified author affiliations."
     },
     "contentStatus": {
-      "abstract": "pending",
+      "abstract": "available",
       "highlights": "not-available",
       "keywords": "pending",
       "graphicalAbstract": "not-available",
       "verifiedDate": "2026-12-01",
-      "verifiedSource": "Crossref DOI registration; SSDM 2010 program, p. 31; Wei-Hao Chiu doctoral thesis, p. 108. Full extended abstract and author keywords have not been retrieved."
+      "verifiedSource": "Crossref DOI registration; SSDM 2010 program, p. 31; Wei-Hao Chiu doctoral thesis, p. 108. Full extended abstract and author keywords have not been retrieved.; abstract verified 2026-12-01: Official SSDM 2010 program, printed p. 40, https://ssdm.jp/2010/DATA/06.pdf ; program synopsis only; full extended abstract and author keywords remain unverified"
     },
     "internationalCollaboration": {
       "status": "domestic",
@@ -26151,6 +26309,7 @@
       "lastEvaluated": "2026-12-01",
       "inputSignature": "e2b8b50551dc24f840e5"
     },
-    "citation": "Chiu, Wei-Hao; Lee, Kun-Mu; Hsieh, Wen-Feng. Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions. Extended Abstracts of the 2010 International Conference on Solid State Devices and Materials (2010). https://doi.org/10.7567/SSDM.2010.P-14-13"
+    "citation": "Chiu, Wei-Hao; Lee, Kun-Mu; Hsieh, Wen-Feng. Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions. Extended Abstracts of the 2010 International Conference on Solid State Devices and Materials (2010). https://doi.org/10.7567/SSDM.2010.P-14-13",
+    "abstractLabel": "Official program summary"
   }
 ]
