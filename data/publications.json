@@ -25916,5 +25916,234 @@
       "foreignAffiliationIds": []
     },
     "sourceDocument": "WHChiu-Journal Papers.pdf"
+  },
+  {
+    "id": "10.7567/ssdm.2010.p-14-13",
+    "publicationType": "conference",
+    "documentType": "conference-extended-abstract",
+    "language": "en",
+    "peerReviewStatus": "unverified",
+    "date": "2010-09-23",
+    "year": 2010,
+    "month": 9,
+    "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions",
+    "authors": [
+      "Chiu, Wei-Hao",
+      "Lee, Kun-Mu",
+      "Hsieh, Wen-Feng"
+    ],
+    "journal": "Extended Abstracts of the 2010 International Conference on Solid State Devices and Materials",
+    "publisher": "The Japan Society of Applied Physics",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.7567/ssdm.2010.p-14-13",
+    "doiUrl": "https://doi.org/10.7567/SSDM.2010.P-14-13",
+    "publicationUrl": "https://pub.confit.atlas.jp/en/event/ssdm2010/presentation/P-14-13",
+    "abstract": "",
+    "highlights": [],
+    "keywords": [],
+    "graphicalAbstract": "",
+    "graphicalAbstractAlt": "",
+    "authorOrder": 1,
+    "role": "First author",
+    "topic": "Dye-Sensitized Solar Cells",
+    "tags": [
+      "DSSC: Photoanodes",
+      "SSDM 2010",
+      "Conference extended abstract"
+    ],
+    "conference": {
+      "name": "2010 International Conference on Solid State Devices and Materials",
+      "acronym": "SSDM 2010",
+      "startDate": "2010-09-22",
+      "endDate": "2010-09-24",
+      "location": "The University of Tokyo, Tokyo, Japan",
+      "url": "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+      "urlType": "official-program",
+      "documentType": "conference-extended-abstract",
+      "presentationType": "Poster",
+      "acceptanceStatus": "",
+      "abstractNumber": "P-14-13"
+    },
+    "analytics": {
+      "coreJournalCount": false,
+      "journalMetrics": false,
+      "fwci": false,
+      "citationMetrics": false
+    },
+    "affiliations": [
+      {
+        "id": "aff-1",
+        "label": "1",
+        "department": "",
+        "institution": "National Chiao Tung University",
+        "address": "",
+        "raw": "National Chiao Tung Univ., Taiwan",
+        "city": "",
+        "country": "Taiwan",
+        "countryCode": "TW",
+        "sources": [
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf"
+        ]
+      },
+      {
+        "id": "aff-2",
+        "label": "2",
+        "department": "",
+        "institution": "Industrial Technology Research Institute",
+        "address": "",
+        "raw": "Indus. Tech. Res. Inst., Taiwan",
+        "city": "",
+        "country": "Taiwan",
+        "countryCode": "TW",
+        "sources": [
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf"
+        ]
+      },
+      {
+        "id": "aff-3",
+        "label": "3",
+        "department": "",
+        "institution": "National Cheng Kung University",
+        "address": "",
+        "raw": "National Cheng Kung Univ., Taiwan",
+        "city": "",
+        "country": "Taiwan",
+        "countryCode": "TW",
+        "sources": [
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf"
+        ]
+      }
+    ],
+    "authorships": [
+      {
+        "name": "Chiu, Wei-Hao",
+        "authorOrder": 1,
+        "authorPosition": "first",
+        "affiliationIds": [
+          "aff-1"
+        ],
+        "isEqualContributor": null,
+        "equalContributionGroup": "",
+        "isCorresponding": null,
+        "correspondingEmail": "",
+        "sources": [
+          "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+          "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+        ]
+      },
+      {
+        "name": "Lee, Kun-Mu",
+        "authorOrder": 2,
+        "authorPosition": "middle",
+        "affiliationIds": [
+          "aff-2"
+        ],
+        "isEqualContributor": null,
+        "equalContributionGroup": "",
+        "isCorresponding": null,
+        "correspondingEmail": "",
+        "sources": [
+          "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+          "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+        ]
+      },
+      {
+        "name": "Hsieh, Wen-Feng",
+        "authorOrder": 3,
+        "authorPosition": "last",
+        "affiliationIds": [
+          "aff-1",
+          "aff-3"
+        ],
+        "isEqualContributor": null,
+        "equalContributionGroup": "",
+        "isCorresponding": null,
+        "correspondingEmail": "",
+        "sources": [
+          "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+          "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+          "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+        ]
+      }
+    ],
+    "authorshipMetadata": {
+      "status": "partial",
+      "manualAffiliations": true,
+      "lockedFields": [
+        "authorships",
+        "affiliations"
+      ],
+      "lastChecked": "2026-12-01",
+      "sources": [
+        "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+        "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+        "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+      ],
+      "sourceUrls": {
+        "crossref": "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+        "conferenceProgram": "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+        "doctoralThesis": "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+      },
+      "requiresManualReview": true,
+      "missingFields": [
+        "corresponding author",
+        "equal contribution"
+      ],
+      "warnings": [
+        "Author affiliations are verified from the conference program, p. 31; corresponding-author and equal-contribution designations are not supplied."
+      ]
+    },
+    "metadataSource": "manual_verified",
+    "automationProtection": {
+      "protected": true,
+      "reason": "User-confirmed SSDM 2010 conference output; preserve DOI/Crossref bibliographic metadata, thesis-verified full author names and program-verified author affiliations."
+    },
+    "contentStatus": {
+      "abstract": "pending",
+      "highlights": "not-available",
+      "keywords": "pending",
+      "graphicalAbstract": "not-available",
+      "verifiedDate": "2026-12-01",
+      "verifiedSource": "Crossref DOI registration; SSDM 2010 program, p. 31; Wei-Hao Chiu doctoral thesis, p. 108. Full extended abstract and author keywords have not been retrieved."
+    },
+    "internationalCollaboration": {
+      "status": "domestic",
+      "isInternational": false,
+      "homeCountryCode": "TW",
+      "countryCodes": [
+        "TW"
+      ],
+      "partnerCountryCodes": [],
+      "partnerInstitutions": [],
+      "taiwanAffiliationIds": [
+        "aff-1",
+        "aff-2",
+        "aff-3"
+      ],
+      "foreignAffiliationIds": [],
+      "hasDualAffiliation": false,
+      "determinationMethod": "author-affiliation-address",
+      "confidence": "verified",
+      "sources": [
+        "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+        "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+        "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+      ],
+      "evidenceUrls": {
+        "crossref": "https://api.crossref.org/works/10.7567%2Fssdm.2010.p-14-13",
+        "conferenceProgram": "https://yumilab.ei.st.gunma-u.ac.jp/analog/SSDM2010program.pdf",
+        "doctoralThesis": "https://ir.lib.nycu.edu.tw/bitstream/11536/40833/1/480201.pdf"
+      },
+      "requiresManualReview": false,
+      "warnings": [],
+      "manualOverride": true,
+      "lastEvaluated": "2026-12-01",
+      "inputSignature": "e2b8b50551dc24f840e5"
+    },
+    "citation": "Chiu, Wei-Hao; Lee, Kun-Mu; Hsieh, Wen-Feng. Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions. Extended Abstracts of the 2010 International Conference on Solid State Devices and Materials (2010). https://doi.org/10.7567/SSDM.2010.P-14-13"
   }
 ]

@@ -3,6 +3,8 @@ import re
 import unittest
 from pathlib import Path
 
+from scripts.validate_publications import publication_slug
+
 ROOT = Path(__file__).resolve().parents[1]
 IDENTIFIERS = (
     'sdse-2025-sn-o2-mesoporous-ti-o2', 'sdse-2026-preheating-lma',
@@ -98,7 +100,7 @@ class ConferencePublicationTests(unittest.TestCase):
             if row.get('publicationType') != 'conference' or not conference:
                 continue
             with self.subTest(identity=row['id']):
-                page = (ROOT / 'publications' / (row['id'] + '.html')).read_text(encoding='utf-8')
+                page = (ROOT / 'publications' / (publication_slug(row) + '.html')).read_text(encoding='utf-8')
                 block = re.search(r'<div class="conference-meta">(.*?)</div>', page).group(1)
                 url = conference.get('url', '')
                 self.assertNotIn('pure.lib.cgu.edu.tw', url)

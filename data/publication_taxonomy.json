@@ -767,6 +767,12 @@
         "PSC: Hole-Transporting Materials",
         "PSC: Scalable Processing"
       ]
+    },
+    "10.7567/ssdm.2010.p-14-13": {
+      "category": "DSSC",
+      "subtopics": [
+        "DSSC: Photoanodes"
+      ]
     }
   }
 }
