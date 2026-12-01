@@ -2,6 +2,7 @@ const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const appScriptUrl=document.currentScript?.src||new URL('assets/js/app.js',document.baseURI).toString();
+const siteRootUrl=new URL('../../',appScriptUrl);
 const siteDataBaseUrl=new URL('../../data/',appScriptUrl);
 
 function sendAnalyticsEvent(eventName,link){
@@ -125,6 +126,7 @@ function initYearFilter(control, years, render) {
     control?.addEventListener('change', render);
     return {
       selectedYears: () => control?.value ? [Number(control.value)] : [],
+      setYears(values) { this.setYear(values[0]); },
       setYear(year) { if (control) control.value = year == null ? '' : String(year); }
     };
   }
@@ -147,11 +149,13 @@ function initYearFilter(control, years, render) {
     summary.title = selected.length > 2 ? selected.join(', ') : '';
   }
 
-  function setYear(year) {
-    for (const box of checkboxes) box.checked = box.value === String(year);
+  function setYears(years) {
+    const values = new Set(years.map(String));
+    for (const box of checkboxes) box.checked = values.has(box.value);
     updateSummary();
   }
 
+  const setYear = year => setYears(year == null ? [] : [year]);
   options.addEventListener('change', () => {
     updateSummary();
     render();
@@ -176,7 +180,7 @@ function initYearFilter(control, years, render) {
     if (control.open && !control.contains(event.target)) control.open = false;
   });
   updateSummary();
-  return {selectedYears, setYear};
+  return {selectedYears, setYears, setYear};
 }
 
 function formatDate(x){
@@ -186,13 +190,19 @@ function formatDate(x){
 }
 
 function setNavigation(){
-  const nav=$('.site-nav');if(!nav)return;
-  const links=[['about.html','About'],['news.html','News'],['research.html','Research'],['publications.html','Publications'],['patents.html','Patents'],['projects.html','Projects']];
-  const p=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-  const detailSection=location.pathname.toLowerCase().match(/\/(publications|patents|news)\//)?.[1]||'';
-  const prefix=detailSection?'../':'';
-  const aboutPages=new Set(['about.html','experience.html','education.html','awards.html']);
-  nav.innerHTML=links.map(([href,label])=>{const active=(href===p)||(href===`${detailSection}.html`)||(href==='about.html'&&aboutPages.has(p));return `<a ${active?'aria-current="page" ':''}href="${prefix}${href}">${label}</a>`}).join('');
+  const nav=$('.site-nav');
+  if(!nav)return;
+  const pathname=location.pathname.replace(/index\.html$/, '');
+  for(const link of $$('a',nav)){
+    const path=new URL(link.href).pathname;
+    const current=path===pathname ||
+      (path.endsWith('/about.html') && /\/(education|experience|awards)\.html$/.test(pathname)) ||
+      (path.endsWith('/news.html') && pathname.includes('/news/')) ||
+      (path.endsWith('/patents.html') && pathname.includes('/patents/'));
+    if(current)link.setAttribute('aria-current','page');
+  }
+  const menu=$('.publication-menu',nav);
+  if(menu)menu.classList.toggle('is-current', /\/publications(?:\.html|\/)/.test(pathname));
 }
 
 async function initMeta(){
@@ -285,7 +295,7 @@ function normalizeExternalUrl(value){
 }
 function publicationShareUrl(anchor){
   const slug=String(anchor||'').replace(/^pub-/,'');
-  return new URL(`publications/${slug}.html`,window.location.href).toString();
+  return new URL(`publications/${slug}.html`,siteRootUrl).toString();
 }
 function inferPublicationCategory(p){
   const text=`${p.topic||''} ${p.title||''} ${(p.tags||[]).join(' ')}`.toLowerCase();
@@ -312,11 +322,6 @@ function enrichPublications(rows,taxonomy={},mendeley={},unpaywall={},crossref={
     const typeInfo=typeMap.get(publicationType)||typeMap.get('unclassified')||FALLBACK_PUBLICATION_TYPES.at(-1);
     return {...p,publicationType,publicationTypeLabel:typeInfo.label,publicationTypeShortLabel:typeInfo.shortLabel,publicationTypeOrder:typeInfo.order,category,categoryLabel:labels[category]||category,subtopics,mendeley:metricMap[key]||null,openAccess:oaMap[key]||null,crossref:crossrefMap[key]||null,openalex:openalexMap[key]||null};
   });
-}
-function fillPublicationTypeSelect(el,taxonomy={}){
-  if(!el)return;
-  const types=Array.isArray(taxonomy.publicationTypes)&&taxonomy.publicationTypes.length?taxonomy.publicationTypes:FALLBACK_PUBLICATION_TYPES;
-  el.innerHTML=['<option value="">All publication types</option>',...types.filter(type=>type.value!=='unclassified').sort((a,b)=>(a.order||99)-(b.order||99)).map(type=>`<option value="${esc(type.value)}">${esc(type.shortLabel||type.label)}</option>`)].join('');
 }
 function fillPublicationThemeSelect(el,taxonomy={}){
   if(!el)return;
@@ -354,19 +359,37 @@ function publicationSortValue(p,mode){
   return Number.isFinite(number)&&number>=0?number:null;
 }
 
-function comparePublications(a,b,mode){
-  const dateOrder=String(b.sortDate||b.date||'').localeCompare(String(a.sortDate||a.date||''));
-  const titleOrder=String(a.title||'').localeCompare(String(b.title||''));
-  if(PUBLICATION_METRIC_SORTS[mode]){
-    const valueA=publicationSortValue(a,mode),valueB=publicationSortValue(b,mode);
-    if(valueA===null&&valueB!==null)return 1;
-    if(valueB===null&&valueA!==null)return -1;
-    const metricOrder=valueA===null?0:valueB-valueA;
-    return metricOrder||yearOf(b)-yearOf(a)||dateOrder||titleOrder||publicationKey(a).localeCompare(publicationKey(b));
+function publicationDate(record) {
+  if(record.publicationType === 'conference') return record.conference?.startDate || '';
+  return String(record.sortDate || record.date || record.year || '');
+}
+
+function compareDates(a, b, mode) {
+  if (!a || !b) return Number(!a) - Number(!b);
+  return mode === 'date-asc' ? a.localeCompare(b) : b.localeCompare(a);
+}
+
+function compareValues(a, b) {
+  if (a === null || b === null) return Number(a === null) - Number(b === null);
+  return b - a;
+}
+
+function compareTitles(a, b, mode) {
+  const order = String(a || '').localeCompare(String(b || ''), 'en', {sensitivity:'base'});
+  return mode === 'title-desc' ? -order : order;
+}
+
+function comparePublications(a, b, mode) {
+  const dateOrder = compareDates(publicationDate(a), publicationDate(b), mode);
+  const titleOrder = compareTitles(a.title, b.title, mode);
+  const tie = publicationKey(a).localeCompare(publicationKey(b));
+  const year = record => record.publicationType === 'conference'
+    ? publicationDate(record).slice(0,4) : String(record.year || publicationDate(record).slice(0,4));
+  const newest = compareDates(year(a), year(b), 'date-desc') || dateOrder;
+  if (PUBLICATION_METRIC_SORTS[mode]) {
+    return compareValues(publicationSortValue(a, mode), publicationSortValue(b, mode)) || newest || titleOrder || tie;
   }
-  if(mode==='date-asc')return -dateOrder||titleOrder;
-  if(mode==='title-asc')return titleOrder||dateOrder;
-  return dateOrder||titleOrder;
+  return mode.startsWith('title-') ? titleOrder || newest || tie : dateOrder || titleOrder || tie;
 }
 
 function normalizeScholarUrl(value){
@@ -431,14 +454,14 @@ function thesisPublicationCard(p){
   const emailUrl=`mailto:?subject=${encodeURIComponent(p.title||degree)}&body=${encodeURIComponent(`${shareText}\n\n${detailUrl}`)}`;
   const shareMenuId=`share-menu-${anchor}`;
   const share=`<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="${esc(shareMenuId)}" data-share-title="${esc(p.title)}" data-share-text="${esc(shareText)}" data-share-url="${esc(detailUrl)}">${SHARE_ICON}<span>Share</span></button><span class="share-menu" id="${esc(shareMenuId)}" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="${esc(detailUrl)}">Copy link</button><a role="menuitem" href="${esc(emailUrl)}">Email</a><a role="menuitem" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(detailUrl)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></span>`;
-  return `<article class="collection-card publication-card thesis-publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(detailUrl)}">${esc(p.title)}</a></h4><span class="date-badge">${esc(p.year)}</span></div>${p.titleZh?`<p class="local-title thesis-title-zh" lang="zh-Hant">${esc(p.titleZh)}</p>`:''}<p class="authors">${authors}</p><p class="thesis-meta">${esc(p.institution)} · ${esc(p.department)}<br>Advisor: ${esc(p.advisor)}</p><div class="card-labels"><span class="card-label publication-type-label">${esc(degree)}</span></div><div class="card-actions"><a class="action publication-detail-link" href="${esc(detailUrl)}">Details →</a>${repositoryAction}${share}</div></article>`;
+  return `<article class="collection-card publication-card thesis-publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(detailListLink(detailUrl))}">${esc(p.title)}</a></h4><span class="date-badge">${esc(p.year)}</span></div>${p.titleZh?`<p class="local-title thesis-title-zh" lang="zh-Hant">${esc(p.titleZh)}</p>`:''}<p class="authors">${authors}</p><p class="thesis-meta">${esc(p.institution)} · ${esc(p.department)}<br>Advisor: ${esc(p.advisor)}</p><div class="card-labels"><span class="card-label publication-type-label">${esc(degree)}</span></div><div class="card-actions"><a class="action publication-detail-link" href="${esc(detailListLink(detailUrl))}">Details →</a>${repositoryAction}${share}</div></article>`;
 }
 
 function conferenceInfo(p){
   const c=p.conference;if(p.publicationType!=='conference'||!c)return '';
   const acronym=c.acronym||'';
   const logo=acronym.startsWith('SDSE')?['sdse.png','Smart Devices and Sustainable Energy',1291,437]:acronym.startsWith('TwIChE')?['twiche.png','Taiwan Institute of Chemical Engineers',967,180]:acronym==='WCPEC-9'?['wcpec-9.png','9th World Conference on Photovoltaic Energy Conversion (WCPEC-9)',357,357]:acronym==='PVSEC-35'?['pvsec-35.png','35th International Photovoltaic Science and Engineering Conference (PVSEC-35)',692,182]:acronym==='ISOS 15'?['isos-15.png','International Summit on Organic & Hybrid Photovoltaics Stability (ISOS-15)',2170,725]:null;
-  const prefix=/\/(publications|patents|news)\//.test(location.pathname)?'../':'';
+  const prefix=siteRootUrl.href;
   const artwork=logo?`<img class="conference-logo" src="${prefix}assets/images/institutions/${logo[0]}" alt="${logo[1]}" width="${logo[2]}" height="${logo[3]}" loading="lazy" decoding="async"/>`:'';
   const dates=[c.startDate,c.endDate!==c.startDate?c.endDate:''].filter(Boolean).join(' – ');
   const fields=[['Conference dates',dates],['Location',c.location],['Presentation',c.presentationType],['Presentation date',c.presentationDate],['Presentation code',c.presentationCode],['Status',c.acceptanceStatus],['Abstract no.',c.abstractNumber],['Presenting author',c.presentingAuthor]].filter(([,value])=>value);
@@ -485,7 +508,7 @@ function publicationCard(p){
   const labels=[p.publicationTypeShortLabel,p.categoryLabel,...(p.subtopics||[])].filter(Boolean);
   const anchor=publicationAnchor(p);
   const shareUrl=publicationShareUrl(anchor);
-  const detailAction=`<a class="action publication-detail-link" href="${esc(shareUrl)}">Publication details →</a>`;
+  const detailAction=`<a class="action publication-detail-link" href="${esc(detailListLink(shareUrl))}">Publication details →</a>`;
   const shareText=`${p.title}\n${p.journal||''}${p.year?`, ${p.year}`:''}${p.doi?`\nDOI: ${p.doi}`:''}`;
   const emailUrl=`mailto:?subject=${encodeURIComponent(p.title||'Publication')}&body=${encodeURIComponent(`${shareText}\n\n${shareUrl}`)}`;
   const linkedinUrl=`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`;
@@ -494,7 +517,7 @@ function publicationCard(p){
   const shareMenuId=`share-menu-${anchor}`;
   const share=`<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="${esc(shareMenuId)}" data-share-title="${esc(p.title)}" data-share-text="${esc(shareText)}" data-share-url="${esc(shareUrl)}">${SHARE_ICON}<span>Share</span></button><span class="share-menu" id="${esc(shareMenuId)}" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="${esc(shareUrl)}">Copy link</button><a role="menuitem" href="${esc(emailUrl)}">Email</a><a role="menuitem" href="${esc(linkedinUrl)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a role="menuitem" href="${esc(xUrl)}" target="_blank" rel="noopener noreferrer">X (Twitter) ↗</a><a role="menuitem" href="${esc(facebookUrl)}" target="_blank" rel="noopener noreferrer">Facebook ↗</a></span></span>`;
   const doiAction=p.doiUrl?`<a class="action" href="${esc(p.doiUrl)}" target="_blank" rel="noopener">DOI ↗</a>`:'';
-  return `<article class="collection-card publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(shareUrl)}">${esc(p.title)}</a></h4><span class="date-badge">${esc(p.date)}</span></div><p class="authors">${authors}</p><p class="journal"><em>${esc(p.journal)}</em>${p.volume?`, ${esc(p.volume)}`:''}${p.issue?`(${esc(p.issue)})`:''}${p.pages?`, ${esc(p.pages)}`:''} (${p.year}).</p><div class="card-labels">${labels.map((label,index)=>`<span class="card-label${index===0?' publication-type-label':''}">${esc(label)}</span>`).join('')}</div>${conferenceInfo(p)}<div class="card-actions">${detailAction}${doiAction}${oaAction}${cited}${openalexAction}${openalexImpact}${crossrefAction}${readers}${share}</div></article>`;
+  return `<article class="collection-card publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(detailListLink(shareUrl))}">${esc(p.title)}</a></h4><span class="date-badge">${esc(p.date)}</span></div><p class="authors">${authors}</p><p class="journal"><em>${esc(p.journal)}</em>${p.volume?`, ${esc(p.volume)}`:''}${p.issue?`(${esc(p.issue)})`:''}${p.pages?`, ${esc(p.pages)}`:''} (${p.year}).</p><div class="card-labels">${labels.map((label,index)=>`<span class="card-label${index===0?' publication-type-label':''}">${esc(label)}</span>`).join('')}</div>${conferenceInfo(p)}<div class="card-actions">${detailAction}${doiAction}${oaAction}${cited}${openalexAction}${openalexImpact}${crossrefAction}${readers}${share}</div></article>`;
 }
 function patentSlug(p){return String(p.canonicalId||p.number||'patent').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function enrichPatents(rows,metadata={},families=[]){
@@ -546,7 +569,7 @@ function patentFamilySlug(group){
   return String(group[0]?.familyId||group[0]?.canonicalId||group[0]?.number||'patent-family').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 }
 function patentFamilyUrl(group,p=null){
-  if(group.length===1)return `patents/${patentSlug(group[0])}.html`;
+  if(isSinglePatentFamily(group))return `patents/${patentSlug(group[0])}.html`;
   return `patents/families-${patentFamilySlug(group)}.html${p?`#document-${patentSlug(p)}`:''}`;
 }
 function patentFamilyInventors(group){
@@ -580,11 +603,17 @@ function patentFamilyDocumentRow(p,family={}){
   const differentTitleZh=documentTitleZh&&documentTitleZh!==familyTitleZh?`<p class="patent-family-document-title" lang="zh-Hant">${esc(documentTitleZh)}</p>`:'';
   return `<article class="patent-family-document" id="patent-${esc(patentSlug(p))}"><div class="patent-family-document-heading"><div><h5><a href="${esc(detailUrl)}">${esc(p.number||p.canonicalId)}</a></h5>${differentTitle}${differentTitleZh}</div><span class="date-badge">${esc(p.date||formatDate(p.publicationDate||p.grantDate))}</span></div><div class="card-labels"><span class="card-label">${esc(p.jurisdiction)}</span><span class="card-label">${esc(stage)}</span>${p.patentType?`<span class="card-label">${esc(p.patentType)}</span>`:''}</div><div class="card-actions"><a class="action" href="${esc(p.url)}" target="_blank" rel="noopener">Patent record ↗</a></div></article>`;
 }
+function isSinglePatentFamily(group) {
+  return group.length===1 && (group[0].family?.documents?.length || 1)===1;
+}
+function patentDocumentDate(p) {
+  return String(p.sortDate || p.publicationDate || p.grantDate || p.year || '');
+}
 function patentFamilyPrimaryDate(group){
-  return group.map(p=>String(p.sortDate||p.publicationDate||p.grantDate||`${yearOf(p)}-12-31`)).filter(Boolean).sort()[0]||'';
+  return group.map(patentDocumentDate).filter(Boolean).sort()[0]||'';
 }
 function patentFamilyCard(group){
-  if(group.length===1)return patentCard(group[0]);
+  if(isSinglePatentFamily(group))return patentCard(group[0]);
   const family={...(group[0].family||{}),documentsResolved:group};
   const title=family.titleEn||group[0].titleEn;
   const titleZh=family.titleZh||group[0].titleZh;
@@ -592,7 +621,8 @@ function patentFamilyCard(group){
   const primaryYear=patentFamilyPrimaryDate(group).slice(0,4);
   const familyUrl=patentFamilyUrl(group);
   const assignees=patentFamilyAssignees(group);
-  return `<article class="collection-card patent-family-card" id="patent-family-${esc(patentFamilySlug(group))}"><div class="card-heading"><h4><a href="${esc(familyUrl)}">${esc(title)}</a></h4><span class="date-badge">${esc(primaryYear)}</span></div>${titleZh?`<div class="local-title" lang="zh-Hant">${esc(titleZh)}</div>`:''}<div class="card-labels"><span class="card-label">${group.length} documents</span>${jurisdictions.map(value=>`<span class="card-label">${esc(value)}</span>`).join('')}</div><div class="meta-row">Inventors: ${patentFamilyInventors(group)}</div>${assignees.length?`<div class="meta-row">${assignees.length===1?'Assignee':'Assignees'}: ${assignees.join('; ')}</div>`:''}<div class="card-actions"><a class="action" href="${esc(familyUrl)}">Patent family details →</a></div><details class="patent-family-documents"><summary>View ${group.length} family documents</summary><div class="patent-family-list">${group.map(p=>patentFamilyDocumentRow(p,family)).join('')}</div></details></article>`;
+  const documents = `${group.length} ${group.length===1?'document':'documents'}`;
+  return `<article class="collection-card patent-family-card" id="patent-family-${esc(patentFamilySlug(group))}"><div class="card-heading"><h4><a href="${esc(familyUrl)}">${esc(title)}</a></h4><span class="date-badge">${esc(primaryYear)}</span></div>${titleZh?`<div class="local-title" lang="zh-Hant">${esc(titleZh)}</div>`:''}<div class="card-labels"><span class="card-label">${documents}</span>${jurisdictions.map(value=>`<span class="card-label">${esc(value)}</span>`).join('')}</div><div class="meta-row">Inventors: ${patentFamilyInventors(group)}</div>${assignees.length?`<div class="meta-row">${assignees.length===1?'Assignee':'Assignees'}: ${assignees.join('; ')}</div>`:''}<div class="card-actions"><a class="action" href="${esc(familyUrl)}">Patent family details →</a></div><details class="patent-family-documents"><summary>View ${documents}</summary><div class="patent-family-list">${group.map(p=>patentFamilyDocumentRow(p,family)).join('')}</div></details></article>`;
 }
 /* GRB_PROJECT_FUNDING_START */
 function formatProjectFunding(p){
@@ -708,124 +738,282 @@ async function researchCharts(){
   $('#topicList').innerHTML=Object.entries(t).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([n,v])=>`<div class="topic-row"><span>${esc(n)}</span><span class="topic-track"><span class="topic-fill" style="display:block;width:${v/max*100}%"></span></span><strong>${v}</strong></div>`).join('');
 }
 
-async function initCollection(){
-  const root=$('[data-collection]');if(!root)return;
-  const name=root.dataset.collection;
-  const rawRows=await loadData(name);
-  let taxonomy={},rows=rawRows;
-  if(name==='publications'){
-    const [loadedTaxonomy,mendeley,unpaywall,crossref,openalex]=await Promise.all([loadData('publication_taxonomy').catch(()=>({})),loadData('mendeley_metrics').catch(()=>({})),loadData('unpaywall').catch(()=>({})),loadData('crossref_publication_metrics').catch(()=>({})),loadData('openalex_publication_metrics').catch(()=>({}))]);
-    taxonomy=loadedTaxonomy;
-    rows=enrichPublications(rawRows,taxonomy,mendeley,unpaywall,crossref,openalex);
-  }else if(name==='patents'){
-    const [metadata,families]=await Promise.all([loadData('patent_metadata').catch(()=>({})),loadData('patent_families').catch(()=>[])]);
-    rows=enrichPatents(rawRows,metadata,families);
-    const granted=rows.filter(p=>(p.documentStage||p.status||'').toLowerCase().startsWith('granted')).length;
-    const applications=rows.filter(p=>(p.documentStage||p.status||'').toLowerCase().includes('application')).length;
-    const familyCount=new Set(rows.map(p=>p.familyId).filter(Boolean)).size;
-    $('#patentDocumentTotal')?.replaceChildren(document.createTextNode(String(rows.length)));
-    $('#patentFamilyTotal')?.replaceChildren(document.createTextNode(String(familyCount)));
-    $('#patentGrantedTotal')?.replaceChildren(document.createTextNode(String(granted)));
-    $('#patentApplicationTotal')?.replaceChildren(document.createTextNode(String(applications)));
+const COLLECTION_FIELDS = {
+  q:'searchInput', journal:'journalFilter', theme:'topicFilter', series:'seriesFilter',
+  presentation:'presentationFilter', document:'documentFilter',
+  view:'patentViewFilter', jurisdiction:'jurisdictionFilter', type:'patentTypeFilter',
+  stage:'statusFilter', assignee:'assigneeFilter', agency:'agencyFilter', role:'roleFilter', sort:'sortFilter'
+};
+
+function fillChoices(el, choices, first) {
+  if (!el) return;
+  el.innerHTML = `<option value="">${esc(first)}</option>` + choices.map(([value, label]) =>
+    `<option value="${esc(value)}">${esc(label)}</option>`).join('');
+}
+
+function projectYears(record) {
+  const periodYears = String(record.period || '').match(/\b(?:19|20)\d{2}\b/g) || [];
+  const start = Number(record.startDate?.slice(0,4) || record.startYear || periodYears[0]);
+  const end = Number(record.endDate?.slice(0,4) || periodYears.at(-1) || start);
+  if (!start || start > end || end > 9999) return [];
+  return Array.from({length:end-start+1}, (_,i) => start+i);
+}
+
+const taipeiDate = new Intl.DateTimeFormat('sv-SE', {
+  timeZone:'Asia/Taipei', year:'numeric', month:'2-digit', day:'2-digit'
+});
+
+function projectStatus(record, today) {
+  const {startDate, endDate, status} = record;
+  if (status && !['Upcoming','Ongoing','Completed'].includes(status)) return status;
+  if (startDate && today < startDate) return 'Upcoming';
+  if (endDate && today > endDate) return 'Completed';
+  return startDate && endDate ? 'Ongoing' : status || '';
+}
+
+function projectRole(record) {
+  if (['共同主持人','共同計畫主持人'].includes(record.roleZh) || /^co[- ]?(?:principal investigator|pi)$/i.test(record.role)) return 'co-pi';
+  if (record.roleZh === '計畫主持人' || /^(?:principal investigator|pi)$/i.test(record.role)) return 'pi';
+  return '';
+}
+
+function projectFunding(record) {
+  const twd = record.fundingAmountTwd;
+  const hasTwd = twd != null && String(twd).trim() !== '';
+  const raw = hasTwd ? twd : record.fundingAmountK;
+  if (raw == null || typeof raw === 'boolean' || !String(raw).trim()) return null;
+  const value = Number(raw) * (hasTwd ? 1 : 1000);
+  return Number.isFinite(value) && value >= 0 ? value : null;
+}
+
+function collectionSearchText(record, name) {
+  let fields;
+  if (name === 'publications') {
+    const c = record.conference || {};
+    fields = [record.id, record.title, record.titleZh, record.titleEn, record.authors, record.authorships?.map(a=>[a.name,a.nameZh,a.sourceName]),
+      record.journal, record.doi, c.name, c.nameEn, c.nameZh, c.acronym, c.acronym?.replace(/[\s-]+/g,''), c.location, c.startDate, record.seriesName];
+  } else if (name === 'projects') {
+    fields = [record.titleEn,record.titleZh,record.number,record.keywordsEn,record.keywordsZh,record.agencyEn,record.agencyZh];
+  } else if (name === 'patents') {
+    fields = [record.titleEn,record.titleZh,record.family?.titleEn,record.family?.titleZh,record.number,record.canonicalId,
+      record.applicationNumber,record.aliases,record.inventors?.map(p=>[p.nameEn,p.nameZh]),record.inventorsEn,record.assigneeEn,record.assigneeZh];
+  } else return JSON.stringify(record).toLowerCase();
+  return fields.flat(Infinity).filter(Boolean).join(' ').normalize('NFKC').toLowerCase();
+}
+
+function renderCollectionRows(items, mode, card, date, listClass='') {
+  const list = rows => `<div class="collection-list ${listClass}">${rows.map(card).join('')}</div>`;
+  if (!mode.startsWith('date-')) return list(items);
+  const groups = new Map();
+  for (const row of items) {
+    const year = date(row).slice(0,4) || 'Year unavailable';
+    if (!groups.has(year)) groups.set(year, []);
+    groups.get(year).push(row);
   }
-  const search=$('#searchInput'),topic=$('#topicFilter'),publicationType=$('#publicationTypeFilter'),sort=$('#sortFilter'),count=$('#resultCount'),countUnit=$('#resultUnit'),container=$('#collectionContainer'),empty=$('#emptyState');
-  const jurisdiction=$('#jurisdictionFilter'),stage=$('#statusFilter'),assignee=$('#assigneeFilter'),view=$('#patentViewFilter');
-  const yearFilter = initYearFilter($('#yearFilter'), rows.map(yearOf), render);
-  if(topic){
-    if(name==='publications')fillPublicationThemeSelect(topic,taxonomy);
-    else fillSelect(topic,rows.map(x=>x.topic).filter(Boolean),'All themes','alpha');
+  return [...groups].map(([year,rows]) => `<section class="year-group"><div class="year-heading"><h3>${esc(year)}</h3><span>${rows.length} ${listClass ? (rows.length===1?'family':'families') : (rows.length===1?'record':'records')}</span></div>${list(rows)}</section>`).join('');
+}
+
+function compareCollectionRows(a,b,mode,title,date) {
+  const dateOrder = compareDates(date(a),date(b),mode);
+  const titleOrder = compareTitles(title(a),title(b),mode);
+  if (mode === 'funding-desc') return compareValues(projectFunding(a),projectFunding(b)) || dateOrder || titleOrder;
+  return mode.startsWith('title-') ? titleOrder || dateOrder : dateOrder || titleOrder;
+}
+
+async function initCollection() {
+  const root = $('[data-collection]');
+  if (!root) return;
+  const name = root.dataset.collection;
+  const category = root.dataset.publicationType;
+  const raw = await loadData(name);
+  let rows = raw, taxonomy = {}, series = [];
+  if (name === 'publications') {
+    const typed = raw.filter(p => (p.publicationType || 'international-journal') === category);
+    if (category === 'thesis') {
+      rows = enrichPublications(typed);
+    } else {
+      const sources = ['publication_taxonomy','mendeley_metrics','unpaywall','crossref_publication_metrics','openalex_publication_metrics'];
+      const data = await Promise.all(sources.map(source => loadData(source).catch(()=>({}))));
+      taxonomy = data[0];
+      rows = enrichPublications(typed, ...data);
+      if (category === 'conference') {
+        series = await loadData('conference_series');
+        const editions = new Map(series.flatMap(s => s.editions.map(edition=>[edition,s])));
+        for (const record of rows) {
+          const match = editions.get(record.conference?.acronym);
+          record.seriesId = match?.id;
+          record.seriesName = match ? `${match.name} (${match.acronym})` : '';
+        }
+      }
+    }
+  } else if (name === 'patents') {
+    const [metadata,families] = await Promise.all([loadData('patent_metadata').catch(()=>({})),loadData('patent_families').catch(()=>[])]);
+    rows = enrichPatents(raw,metadata,families);
   }
-  if(name==='publications')fillPublicationTypeSelect(publicationType,taxonomy);
-  if(name==='patents'){
-    fillSelect(jurisdiction,rows.map(x=>x.jurisdiction),'All jurisdictions','alpha');
-    fillSelect(stage,rows.map(x=>x.documentStage||x.status),'All stages','alpha');
-    fillSelect(assignee,rows.map(x=>x.assigneeEn||x.assigneeZh),'All assignees','alpha');
+  const controls = {};
+  for (const [key,id] of Object.entries(COLLECTION_FIELDS)) {
+    const el = $('#'+id);
+    if (el) controls[key === 'stage' && name === 'projects' ? 'status' : key] = el;
   }
-  const card={publications:publicationCard,patents:patentCard,projects:projectCard,awards:awardCard}[name];
-  function applyChartSelection(selectedYear,category){
-    yearFilter.setYear(selectedYear);
-    if(topic&&category)topic.value=`category:${category}`;
+  const value = key => controls[key]?.value || '';
+  const container = $('#collectionContainer'), count = $('#resultCount'), unit = $('#resultUnit'), empty = $('#emptyState');
+  const collectionDates = {publications:publicationDate, patents:patentDocumentDate, projects:p=>String(p.startDate || p.startYear || '')};
+  const date = collectionDates[name] || (p=>String(p.sortDate || p.date || p.year || ''));
+  const title = p => p.titleEn || p.titleZh || p.title || '';
+  const yearsOf = name === 'projects' ? projectYears : p => [Number(date(p).slice(0,4)) || yearOf(p)];
+  const filterYears = category === 'conference' ? p => [Number(publicationDate(p).slice(0,4))] : yearsOf;
+  const yearFilter = initYearFilter($('#yearFilter'),rows.flatMap(filterYears),changed);
+  const distinct = get => [...new Set(rows.map(get).filter(Boolean))];
+  if (name==='publications' && category!=='international-journal' && controls.sort) {
+    for (const option of Array.from(controls.sort.options || [])) {
+      if (PUBLICATION_METRIC_SORTS[option.value] && !rows.some(p=>publicationSortValue(p,option.value)!==null)) option.remove();
+    }
+  }
+  if (controls.theme) {
+    if (name === 'publications') fillPublicationThemeSelect(controls.theme,taxonomy);
+    else fillSelect(controls.theme,rows.map(p=>p.topic),'All themes','alpha');
+  }
+  if (controls.journal) {
+    const collator = new Intl.Collator(category === 'chinese-journal' ? 'zh-Hans-u-co-pinyin' : 'en', {sensitivity:'base'});
+    fillChoices(controls.journal,distinct(p=>p.journal).sort(collator.compare).map(j=>[j,j]),'All journals');
+  }
+  if (controls.series) {
+    const totals = new Map();
+    for (const p of rows) totals.set(p.seriesId,(totals.get(p.seriesId) || 0)+1);
+    const options = series.filter(s=>totals.has(s.id)).sort((a,b)=>a.name.localeCompare(b.name)).map(s=>
+      [s.id,`${s.name} (${s.acronym}) · ${totals.get(s.id)} ${totals.get(s.id)===1?'paper':'papers'}`]);
+    fillChoices(controls.series,options,'All conferences');
+    fillSelect(controls.presentation,distinct(p=>p.conference?.presentationType),'All presentation types','alpha');
+    const types = {'conference-abstract':'Conference abstract','conference-extended-abstract':'Conference extended abstract',
+      'conference-full-paper':'Full conference manuscript','proceedings-paper':'Proceedings paper','other':'Other'};
+    fillChoices(controls.document,distinct(p=>p.documentType).sort().map(type=>[type,types[type] || type]),'All document types');
+  }
+  if (name === 'patents') {
+    fillSelect(controls.jurisdiction,distinct(p=>p.jurisdiction),'All jurisdictions','alpha');
+    fillSelect(controls.stage,distinct(p=>p.documentStage || p.status),'All stages','alpha');
+    fillSelect(controls.assignee,distinct(p=>p.assigneeEn || p.assigneeZh),'All assignees','alpha');
+    fillChoices(controls.type,[['Invention patent','Invention patent'],['Utility model','Utility model']],'All patent types');
+    for (const [id,total] of Object.entries({patentDocumentTotal:rows.length,patentFamilyTotal:distinct(p=>p.familyId || p.canonicalId || p.number).length,
+      patentGrantedTotal:rows.filter(p=>p.documentStage==='Granted').length,patentApplicationTotal:rows.filter(p=>p.documentStage==='Published application').length})) {
+      const element=$('#'+id);
+      if (element) element.textContent=total;
+    }
+  }
+
+  let day = '';
+  function refreshProjects() {
+    day = taipeiDate.format(new Date());
+    rows = raw.map(p=>({...p, status:projectStatus(p,day), roleKey:projectRole(p)}));
+    const previous = value('status');
+    const statuses = [...new Set(['Ongoing','Completed',...distinct(p=>p.status)])];
+    fillChoices(controls.status,statuses.map(s=>[s,s]),'All statuses');
+    if (statuses.includes(previous)) controls.status.value=previous;
+  }
+  if (name === 'projects') {
+    refreshProjects();
+    fillSelect(controls.agency,distinct(p=>p.agencyEn || p.agencyZh),'All agencies','alpha');
+    fillChoices(controls.role,[['pi','Principal Investigator · 計畫主持人'],['co-pi','Co-Principal Investigator · 共同主持人']],'All roles');
+    let timer;
+    function checkDay() {
+      if (taipeiDate.format(new Date()) !== day) { refreshProjects(); changed(); }
+      window.clearTimeout(timer);
+      timer=window.setTimeout(checkDay, Date.parse(day+'T00:00:00+08:00')+86400000-Date.now()+100);
+    }
+    timer=window.setTimeout(checkDay,0);
+    document.addEventListener('visibilitychange',()=>{if (!document.hidden) checkDay();});
+    window.addEventListener('pageshow',checkDay);
+  }
+  const matches = (key,actual) => !value(key) || value(key)===actual;
+  const card = {publications:publicationCard,patents:patentCard,projects:projectCard,awards:awardCard}[name];
+  function render() {
+    const mode = value('sort') || 'date-desc';
+    const selected = new Set(yearFilter.selectedYears());
+    const terms = value('q').trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+    const list = rows.filter(p=>{
+      if (selected.size && !filterYears(p).some(y=>selected.has(y))) return false;
+      if (terms.length) {
+        const text=collectionSearchText(p,name);
+        if (!terms.every(t=>text.includes(t))) return false;
+      }
+      return matches('journal',p.journal) && matches('series',p.seriesId) &&
+        matches('presentation',p.conference?.presentationType) && matches('document',p.documentType) &&
+        (!value('theme') || (name==='publications'?publicationMatchesTheme(p,value('theme')):p.topic===value('theme'))) &&
+        matches('jurisdiction',p.jurisdiction) && matches('stage',p.documentStage || p.status) &&
+        matches('type',p.patentType) && matches('assignee',p.assigneeEn || p.assigneeZh) &&
+        matches('agency',p.agencyEn || p.agencyZh) && matches('role',p.roleKey) && matches('status',p.status);
+    });
+    empty.hidden=Boolean(list.length);
+    if (name==='patents' && value('view')==='families') {
+      const byFamily=new Map();
+      for (const p of list) {
+        const key=p.familyId || p.canonicalId || p.number;
+        if (!byFamily.has(key)) byFamily.set(key,[]);
+        byFamily.get(key).push(p);
+      }
+      const groups=[...byFamily.values()];
+      const familyTitle=g=>isSinglePatentFamily(g) ? title(g[0]) : g[0].family?.titleEn || title(g[0]);
+      groups.sort((a,b)=>compareCollectionRows(a,b,mode,familyTitle,patentFamilyPrimaryDate));
+      container.innerHTML=renderCollectionRows(groups,mode,patentFamilyCard,patentFamilyPrimaryDate,'patent-family-results');
+      count.textContent=groups.length;
+      if(unit) unit.textContent=groups.length===1?'family shown':'families shown';
+    } else {
+      list.sort((a,b)=>name==='publications'?comparePublications(a,b,mode):compareCollectionRows(a,b,mode,title,date));
+      const metric = name==='publications' && PUBLICATION_METRIC_SORTS[mode];
+      const note = metric ? `<p class="chart-note">Highest ${esc(metric.label)} first. Equal values use the newest year first. Records without this metric appear last.</p>` : '';
+      container.innerHTML=note+renderCollectionRows(list,mode,card,date);
+      count.textContent=list.length;
+      if(unit) unit.textContent=name==='patents'?'documents shown':'shown';
+    }
+  }
+  const shareFilters = name !== 'awards';
+  const defaultValue = key => key==='sort'?'date-desc':key==='view'?'families':'';
+  function restore() {
+    const params=new URL(window.location.href).searchParams;
+    for (const [key,el] of Object.entries(controls)) {
+      el.value=params.get(key) || defaultValue(key);
+      if (!el.value) el.value=defaultValue(key);
+    }
+    yearFilter.setYears(params.getAll('year'));
+  }
+  function changed() {
+    if (shareFilters) {
+      const url=new URL(window.location.href);
+      url.searchParams.delete('year');
+      for (const y of yearFilter.selectedYears()) url.searchParams.append('year',String(y));
+      for (const key of Object.keys(controls)) {
+        if (value(key) && value(key)!==defaultValue(key)) url.searchParams.set(key,value(key));
+        else url.searchParams.delete(key);
+      }
+      if (url.hash.startsWith('#pub-')) url.hash='';
+      window.history.replaceState({...window.history.state,collectionPosition:null},'',url);
+    }
     render();
+  }
+  function selectChart(year,categoryKey) {
+    yearFilter.setYear(year);
+    if (controls.theme && categoryKey) controls.theme.value='category:'+categoryKey;
+    changed();
     $('.filter-bar')?.scrollIntoView({behavior:'smooth',block:'center'});
   }
-  if(name==='publications')renderPublicationStackedChart($('#collectionYearChart'),rows.filter(record=>record.analytics?.coreJournalCount===true),applyChartSelection,taxonomy);
-  else singleChart($('#collectionYearChart'),rows,y=>applyChartSelection(y,''));
-  function render(){
-    const q=(search?.value||'').trim().toLowerCase();
-    const selectedYears = new Set(yearFilter.selectedYears());
-    let list=rows.filter(x=>{
-      const searchMatch=!q||JSON.stringify(x).toLowerCase().includes(q);
-      const yearMatch = !selectedYears.size || selectedYears.has(yearOf(x));
-      const topicMatch=!topic||!topic.value||(name==='publications'?publicationMatchesTheme(x,topic.value):x.topic===topic.value);
-      const publicationTypeMatch=!publicationType?.value||x.publicationType===publicationType.value;
-      const jurisdictionMatch=!jurisdiction?.value||x.jurisdiction===jurisdiction.value;
-      const stageMatch=!stage?.value||(x.documentStage||x.status)===stage.value;
-      const assigneeMatch=!assignee?.value||(x.assigneeEn||x.assigneeZh)===assignee.value;
-      return searchMatch&&yearMatch&&topicMatch&&publicationTypeMatch&&jurisdictionMatch&&stageMatch&&assigneeMatch;
-    });
-    const mode=sort?.value||'date-desc';
-    list.sort((a,b)=>name==='publications'?comparePublications(a,b,mode):mode==='date-asc'?String(a.sortDate||a.date).localeCompare(String(b.sortDate||b.date)):mode==='title-asc'?String(a.title||a.titleEn).localeCompare(String(b.title||b.titleEn)):String(b.sortDate||b.date).localeCompare(String(a.sortDate||a.date)));
-    if(empty)empty.hidden=!!list.length;
-    if(name==='patents'&&view?.value==='families'){
-      const groups=[...list.reduce((map,item)=>{
-        const key=item.familyId||item.canonicalId||item.number;
-        if(!map.has(key))map.set(key,[]);
-        map.get(key).push(item);
-        return map;
-      },new Map()).values()];
-      groups.sort((a,b)=>{
-        const dateA=patentFamilyPrimaryDate(a);
-        const dateB=patentFamilyPrimaryDate(b);
-        return mode==='date-asc'?String(dateA).localeCompare(String(dateB)):mode==='title-asc'?String(a[0].family?.titleEn||a[0].titleEn).localeCompare(String(b[0].family?.titleEn||b[0].titleEn)):String(dateB).localeCompare(String(dateA));
-      });
-      if(count)count.textContent=groups.length;
-      if(countUnit)countUnit.textContent='families shown';
-      const familyYears=groups.reduce((byYear,group)=>{
-        const primaryYear=patentFamilyPrimaryDate(group).slice(0,4)||'Unknown';
-        (byYear[primaryYear]??=[]).push(group);
-        return byYear;
-      },{});
-      const yearOrder=Object.keys(familyYears).sort((a,b)=>mode==='date-asc'?a.localeCompare(b):b.localeCompare(a));
-      container.innerHTML=yearOrder.map(primaryYear=>`<section class="year-group"><div class="year-heading"><h3>${esc(primaryYear)}</h3><span>${familyYears[primaryYear].length} famil${familyYears[primaryYear].length===1?'y':'ies'}</span></div><div class="collection-list patent-family-results">${familyYears[primaryYear].map(patentFamilyCard).join('')}</div></section>`).join('');
-      return;
-    }
-    if(count)count.textContent=list.length;
-    if(countUnit)countUnit.textContent=name==='patents'?'documents shown':'shown';
-    if(name==='publications'){
-      const metricSort=PUBLICATION_METRIC_SORTS[mode];
-      const configuredTypes=Array.isArray(taxonomy.publicationTypes)&&taxonomy.publicationTypes.length?taxonomy.publicationTypes:FALLBACK_PUBLICATION_TYPES;
-      const visibleTypes=configuredTypes
-        .filter(type=>list.some(record=>record.publicationType===type.value))
-        .sort((a,b)=>(a.order||99)-(b.order||99));
-      const navigation=visibleTypes.length>1?`<nav class="publication-section-nav" aria-label="Publication sections">${visibleTypes.map(type=>{const total=list.filter(record=>record.publicationType===type.value).length;return `<a href="#publication-section-${esc(type.value)}">${esc(type.shortLabel||type.label)} <span>${total}</span></a>`}).join('')}</nav>`:'';
-      const sections=visibleTypes.map(type=>{
-        const typed=list.filter(record=>record.publicationType===type.value);
-        const groups=typed.reduce((output,record)=>((output[yearOf(record)]??=[]).push(record),output),{});
-        const years=Object.keys(groups).sort((a,b)=>mode==='date-asc'?a-b:b-a);
-        const content=metricSort||mode==='title-asc'
-          ?`<p class="chart-note">${metricSort?`${esc(metricSort.label)}: highest first across years; ties use newest year first. Records without this metric appear last.`:'Title A–Z across all matching years.'}</p><div class="collection-list">${typed.map(card).join('')}</div>`
-          :years.map(value=>`<section class="year-group"><div class="year-heading"><h3>${value}</h3><span>${groups[value].length} record${groups[value].length===1?'':'s'}</span></div><div class="collection-list">${groups[value].map(card).join('')}</div></section>`).join('');
-        return `<section class="publication-type-section" id="publication-section-${esc(type.value)}"><div class="publication-section-heading"><div><span class="eyebrow">Publication type</span><h2>${esc(type.label)}</h2></div><strong>${typed.length}</strong></div>${content}</section>`;
-      }).join('');
-      container.innerHTML=navigation+sections;
-      requestAnimationFrame(focusHashPublication);
-      return;
-    }
-    const g=list.reduce((o,x)=>((o[yearOf(x)]??=[]).push(x),o),{});
-    container.innerHTML=Object.keys(g).sort((a,b)=>mode==='date-asc'?a-b:b-a).map(y=>`<section class="year-group"><div class="year-heading"><h3>${y}</h3><span>${g[y].length} record${g[y].length===1?'':'s'}</span></div><div class="collection-list">${g[y].map(card).join('')}</div></section>`).join('');
-    if(name==='publications')requestAnimationFrame(focusHashPublication);
-  }
-  [search,topic,publicationType,sort,jurisdiction,stage,assignee,view].filter(Boolean).forEach(e=>e.addEventListener(e===search?'input':'change',render));
+  const chart=$('#collectionYearChart');
+  if (category==='international-journal') renderPublicationStackedChart(chart,rows.filter(p=>p.analytics?.coreJournalCount===true),selectChart,taxonomy);
+  else if (name==='projects') {
+    const active={};
+    for (const p of rows) for (const year of projectYears(p)) active[year]=(active[year] || 0)+1;
+    renderBarChart(chart,[{key:'projects',label:'active projects',values:active}],selectChart);
+  } else if (chart) singleChart(chart,rows,selectChart);
+  for (const [key,el] of Object.entries(controls)) el.addEventListener(key==='q'?'input':'change',changed);
   $('#clearFilters')?.addEventListener('click',()=>{
     yearFilter.setYear(null);
-    for (const field of [search,topic,publicationType,jurisdiction,stage,assignee]) {
-      if (field) field.value='';
-    }
-    if(view)view.value='families';
-    if(sort)sort.value='date-desc';
-    render();
+    for (const [key,el] of Object.entries(controls)) el.value=defaultValue(key);
+    changed();
   });
+  if (shareFilters) {
+    restore();
+    window.addEventListener('popstate',()=>{restore(); render(); restorePublicationPosition();});
+  }
   render();
+  if (name==='publications') restorePublicationPosition();
 }
 
 async function copyText(value){
@@ -910,11 +1098,105 @@ function focusHashPublication(){
   window.setTimeout(()=>target.classList.remove('shared-target'),5000);
 }
 
+const PUBLICATION_QUERY_KEYS = ['q','year','journal','theme','series','presentation','document','sort'];
+
+function copyPublicationFilters(target, source) {
+  for (const key of PUBLICATION_QUERY_KEYS) {
+    for (const value of source.searchParams.getAll(key)) target.searchParams.append(key,value);
+  }
+  return target;
+}
+
+function detailListLink(canonical) {
+  return copyPublicationFilters(new URL(canonical),new URL(window.location.href)).href;
+}
+
+function restorePublicationPosition() {
+  const saved=window.history.state?.collectionPosition;
+  if (!saved || saved.url!==window.location.href) {
+    requestAnimationFrame(focusHashPublication);
+    return;
+  }
+  requestAnimationFrame(()=>{
+    const card=document.getElementById(saved.id);
+    const y=card ? window.scrollY+card.getBoundingClientRect().top-saved.offset : saved.y;
+    window.scrollTo({top:y,behavior:'instant'});
+  });
+}
+
+function publicationReturnNavigation() {
+  const bookmarks=$('#publication-bookmarks');
+  if (bookmarks) {
+    const records=JSON.parse(bookmarks.textContent);
+    const follow=()=>{
+      const hash=location.hash.slice(1);
+      const params=new URL(location.href).searchParams;
+      const key=Object.hasOwn(records,hash) ? records[hash] : params.get('type') || params.get('publicationType');
+      const section=hash.startsWith('publication-section-') ? hash : 'publication-section-'+(key || '');
+      const link=document.getElementById(section);
+      if (!link?.matches('.publication-directory a')) return;
+      const target=copyPublicationFilters(new URL(link.href),new URL(location.href));
+      if (Object.hasOwn(records,hash)) target.hash=hash;
+      location.replace(target.href);
+    };
+    follow();
+    window.addEventListener('hashchange',follow);
+  }
+  const container=$('[data-publication-type] #collectionContainer');
+  if (container) container.addEventListener('click', event=>{
+    const link=event.target.closest('a[href]'), card=link?.closest('article[id]');
+    if (!card || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const url=new URL(link.href);
+    if (url.origin!==location.origin || !url.pathname.endsWith('/publications/'+card.id.slice(4)+'.html')) return;
+    const position={url:location.href,id:card.id,offset:card.getBoundingClientRect().top,y:window.scrollY};
+    window.history.replaceState({...window.history.state,collectionPosition:position},'');
+    try { sessionStorage.setItem('publication-list-visit',JSON.stringify({from:location.href.split('#')[0],to:link.href})); } catch {}
+  });
+  const back=$('a.publication-return');
+  if (!back) return;
+  const target=copyPublicationFilters(new URL(back.href),new URL(location.href));
+  back.href=target.href;
+  // Only traverse history when this tab actually arrived from the matching list.
+  let from=window.history.state?.publicationFrom;
+  try {
+    const visit=JSON.parse(sessionStorage.getItem('publication-list-visit') || 'null');
+    if (visit?.to===location.href && visit.from===document.referrer.split('#')[0]) {
+      from=visit.from;
+      sessionStorage.removeItem('publication-list-visit');
+    }
+  } catch {}
+  if (from && new URL(from).origin===target.origin && new URL(from).pathname===target.pathname && window.history.length>1) {
+    window.history.replaceState({...window.history.state,publicationFrom:from},'');
+    back.addEventListener('click',event=>{
+      if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey){
+        event.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+}
+
 function navigationInteractions(){
-  const toggle=$('.nav-toggle'),nav=$('.site-nav');
-  toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open)});
-  $$('.site-nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}});
+  const toggle=$('.nav-toggle'),nav=$('.site-nav'),menu=$('.publication-menu');
+  toggle?.addEventListener('click',()=>{
+    const open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',String(open));
+    if (!open && menu) menu.open=false;
+  });
+  $$('.site-nav a').forEach(a=>a.addEventListener('click',()=>{
+    nav.classList.remove('open');
+    toggle?.setAttribute('aria-expanded','false');
+    if (menu) menu.open=false;
+  }));
+  if (menu) {
+    document.addEventListener('click',event=>{if (!menu.contains(event.target)) menu.open=false;});
+    menu.addEventListener('focusout',event=>{if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open=false;});
+  }
+  document.addEventListener('keydown',event=>{
+    if(event.key!=='Escape') return;
+    if(menu?.open){menu.open=false;menu.querySelector('summary').focus();}
+    else if(nav?.classList.contains('open')){nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false');toggle?.focus();}
+  });
 }
 
 let resolvePublicationCollection;
@@ -923,6 +1205,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   try {
   setNavigation();
   navigationInteractions();
+  publicationReturnNavigation();
   publicationInteractions();
   initMeta();
   initOutputCounts().catch(console.error);

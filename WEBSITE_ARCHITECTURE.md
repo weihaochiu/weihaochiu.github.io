@@ -33,7 +33,8 @@ flowchart TD
 | `index.html` | `/`、`/index.html` | 首頁、個人簡介、主要統計、精選研究與入口 | `assets/css/styles.css`、`assets/js/app.js`、多個 `data/*.json` |
 | `about.html` | `/about.html` | About、Experience、Education、Awards 等整合內容 | `app.js`、`awards.json` |
 | `research.html` | `/research.html` | 研究主題、研究領域與代表成果 | `research.css`、`research.js`、`research_areas.json`、`publications.json` |
-| `publications.html` | `/publications.html` | 全部論文、研究主題與年份篩選、引用來源、OA PDF、分享 | `app.js`、`publications.json`、taxonomy、Scholar、OpenAlex、Crossref、Mendeley、Unpaywall JSON |
+| `publications.html` | `/publications.html` | 出版品分類入口、舊分類與單篇書籤轉址 | `build_seo.py` 產生分類連結與舊錨點對照 |
+| `publications/<category>/index.html` | `/publications/international-journals/`、`chinese-journals/`、`conferences/`、`theses/`（同層） | 各分類的靜態清單、專屬篩選與排序 | `collection_pages.py`、`app.js`、`publications.json`、`conference_series.json`、taxonomy 與各引用來源 |
 | `publications/*.html` | `/publications/<DOI-slug>.html` | 每篇論文的 SEO 友善個別頁；顯示基本資料、內容欄位與外部按鈕 | 由 `build_seo.py` 依資料 JSON 產生；載入 `../assets/js/app.js` |
 | `patents.html` | `/patents.html` | 專利列表、年份統計與外部專利連結 | `app.js`、`patents.json` |
 | `projects.html` | `/projects.html` | 計畫列表、角色、期間與外部資料連結 | `app.js`、`projects.json` |
@@ -77,9 +78,13 @@ flowchart TD
 | `assets/js/openalex-publications.js` | 將每篇論文對應 OpenAlex work、citation count 與連結；需避免與 HTML/server-generated 按鈕重複渲染。 |
 | `assets/js/international-collaboration-insights.js` | 只讀取每篇已保存的 `internationalCollaboration` 判定，產生摘要、年度趨勢、合作國家／機構、影響力比較及可下載逐篇查核表。 |
 
-Publications sorting is handled by `PUBLICATION_METRIC_SORTS`, `publicationSortValue` and `comparePublications` in `app.js`. Google Scholar reads `publications.json.citationCount`; OpenAlex citations/FWCI, Crossref citations and Mendeley readers use their separately enriched verified records. All modes preserve publication-type sections and section navigation. Metric modes and Title A–Z render a list across all filtered years within each type, preserving numeric or alphabetical order instead of rebuilding year groups. Equal metrics use newest publication year first; missing values follow verified zero values. Only date views add year subgroups. The filters use three columns on desktop, two on tablet and one on mobile so source-specific sort labels remain readable. `build_seo.py` preserves these source-HTML controls and applies `PUBLICATION_LIST_ASSET_VERSION` to the list page's CSS/JS URLs; individual-page versions remain independently managed. `tests/publication_sort.test.js`, invoked by `tests/test_publication_sort.py`, checks numeric/source/tie/missing-value rules and the actual `initCollection` render/filter/reset path, including Title A–Z and type separation.
+`scripts/site_navigation.py` defines category paths, labels and the shared desktop/mobile navigation for the SEO, news and patent generators. `scripts/collection_pages.py` builds the category index HTML and filter controls. `build_seo.py` writes a canonical, static list with citation metadata for each category, the category directory and legacy bookmark map, individual detail links and discovery files. The three generators share the list/detail asset version.
 
-在 Publications 頁，`initYearFilter` 依目前載入的成果資料填入年份複選框。列表每次重新顯示時讀取勾選的年份集合，再套用搜尋、類型、主題及排序。年度圖表點選與 Reset 共用同一個年份控制項。
+`initCollection` scopes publication data to the page’s type before populating filters. Google Scholar reads `publications.json.citationCount`. OpenAlex citations and FWCI, Crossref citations and Mendeley readers use their own verified records. `comparePublications` ranks values across years and breaks ties by newest year. Zero precedes missing data. Only chronological views render year groups. Journal choices use locale-aware collation. `data/conference_series.json` maps exact recorded edition names to stable series IDs, display names and acronyms. The conference year comes from `conference.startDate`.
+
+Checkbox years use repeated `year` query parameters. List links pass the active filters to detail pages. The list history entry stores the clicked record and its viewport offset. A matching same-tab return restores that entry. A direct visit uses the category link and record anchor. Theses render directly without filter controls.
+
+Patent filters apply to enriched document rows before family grouping. Family dates come from matching members. Projects use their full active-year interval and the Asia/Taipei calendar date for status, with recorded status as fallback. Cards and filters share the status calculation and date rollover. Funding comparisons use current-period NT dollars. Regression tests cover sorting, filters, date boundaries and generated pages.
 
 ### 4.3 圖片與 PWA 資源
 

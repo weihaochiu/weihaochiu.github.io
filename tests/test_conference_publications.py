@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.validate_publications import publication_slug
+from scripts.site_navigation import ASSET_VERSION
 
 ROOT = Path(__file__).resolve().parents[1]
 IDENTIFIERS = (
@@ -37,7 +38,7 @@ class ConferencePublicationTests(unittest.TestCase):
                                   ('fpg-2025-c3n4-graphite-felt', 20)]:
             row = self.records[identity]
             self.assertEqual(row['conference']['nameEn'], f'{ordinal}th Formosa Plastics Group Applied Technology Seminar')
-            for path in [ROOT / 'publications.html', ROOT / 'publications' / (identity + '.html')]:
+            for path in [ROOT / 'publications/conferences/index.html', ROOT / 'publications' / (identity + '.html')]:
                 html = path.read_text(encoding='utf-8')
                 self.assertIn(row['conference']['nameEn'], html)
                 self.assertIn(row['conference']['nameZh'], html)
@@ -110,14 +111,12 @@ class ConferencePublicationTests(unittest.TestCase):
                 self.assertLessEqual(date.fromisoformat(presentation_date), date.fromisoformat(conference['endDate']))
                 self.assertEqual(row['date'], '2026-11-15')
                 self.assertEqual(conference['urlType'], 'official-program')
-                for path in [ROOT / 'publications.html', ROOT / 'publications' / (row['id'] + '.html')]:
+                for path in [ROOT / 'publications/conferences/index.html', ROOT / 'publications' / (row['id'] + '.html')]:
                     markup = unescape(path.read_text(encoding='utf-8'))
                     self.assertIn('<strong>Presentation date:</strong> ' + presentation_date, markup)
                     self.assertIn('<strong>Presentation code:</strong> ' + code, markup)
                     self.assertIn('href="' + conference['url'] + '"', markup)
-                    script_version = ('publication-years-20261201' if path.name == 'publications.html'
-                                      else 'conference-presentations-20261201')
-                    self.assertIn('app.js?v=' + script_version, markup)
+                    self.assertIn('app.js?v=' + ASSET_VERSION, markup)
         self.assertEqual(self.records['wcpec-9-2026-green-solvents']['conference']['abstractNumber'], '')
         own_poster = self.records['wcpec-9-2026-pvdf-hfp-space-reliability']['conference']
         self.assertEqual(own_poster['abstractNumber'], 'PP0017')

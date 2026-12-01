@@ -78,6 +78,42 @@
 .year-filter-options label:hover, .year-filter-options label:focus-within, .year-filter-all:hover { background: #edf2f6; }
 .year-filter-all { width: 100%; color: var(--brand); border: 0; background: transparent; font: inherit; }
 
+/* Publication navigation and collection filters */
+.publication-menu { position: relative; }
+.publication-menu summary {
+  display: flex; align-items: center; gap: .4rem; cursor: pointer; list-style: none;
+  padding: 24px 0 20px; border-bottom: 3px solid transparent;
+  font-size: .84rem; font-weight: 650; color: #52616e;
+}
+.publication-menu summary::-webkit-details-marker { display: none; }
+.publication-menu summary::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.publication-menu[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.publication-menu[open] summary, .publication-menu.is-current summary, .publication-menu summary:hover { color: var(--brand); border-color: var(--brand); }
+.publication-menu-links { position: absolute; inset: 100% 0 auto auto; width: max-content; max-width: min(22rem, 90vw); z-index: 40; background: white; border: 1px solid var(--line); border-radius: 6px; box-shadow: var(--shadow); padding: .3rem; }
+.site-nav .publication-menu-links a { display: block; padding: .65rem .8rem; border: 0; border-radius: 4px; }
+.publication-menu-links a:hover, .publication-menu-links a:focus-visible, .publication-menu-links a[aria-current] { background: #edf2f6; }
+.publication-directory { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 20rem),1fr)); gap: 1rem; }
+.publication-directory a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.3rem; background: white; border: 1px solid var(--line); border-radius: 8px; color: var(--brand); font-weight: 650; text-decoration: none; }
+.publication-directory a:hover { border-color: var(--brand); }
+.category-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.filter-bar.collection-filters { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.collection-filters .search-field { grid-column: 1 / -1; }
+.collection-filters .select-field:has(#seriesFilter) { grid-column: span 2; }
+.collection-filters .select-field, .collection-filters select, .collection-filters .search-field { min-width: 0; }
+.collection-filters .search-field input { padding: 0 12px; }
+@media (max-width: 900px) {
+  .filter-bar.collection-filters { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 580px) {
+  .filter-bar.collection-filters { grid-template-columns: minmax(0,1fr); }
+  .collection-filters .select-field:has(#seriesFilter) { grid-column: 1; }
+}
+@media (max-width: 760px) {
+  .publication-menu summary { padding: 10px; border: 0; }
+  .publication-menu-links { position: static; width: auto; max-width: 100%; box-shadow: none; padding: .1rem; }
+  .site-nav.open { max-height: calc(100dvh - 62px); overflow-y: auto; align-items: start; }
+  .site-nav.open:has(.publication-menu[open]) { grid-template-columns: 1fr; }
+}
 /* Publication open-access and sharing actions */
 .card-actions{align-items:center}
 .action-button{appearance:none;border:0;background:transparent;padding:0;font:inherit;cursor:pointer}

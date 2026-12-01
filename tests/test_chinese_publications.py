@@ -22,7 +22,7 @@ class ChinesePublicationTests(unittest.TestCase):
             page = (ROOT / 'publications' / (identity + '.html')).read_text(encoding='utf-8')
             self.assertIn(row['publicationUrl'].replace('&', '&amp;'), page)
             self.assertNotIn('Google Scholar citation', page)
-            listing = (ROOT / 'publications.html').read_text(encoding='utf-8')
+            listing = (ROOT / 'publications/chinese-journals/index.html').read_text(encoding='utf-8')
             card = re.search(r'<article\b[^>]*id="pub-' + identity + r'".*?</article>', listing, re.S)
             self.assertIsNotNone(card)
             self.assertNotIn('Google Scholar citation', card.group())

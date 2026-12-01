@@ -11,6 +11,10 @@
 - [Patents](https://weihaochiu.github.io/patents.html)
 - [Projects](https://weihaochiu.github.io/projects.html)
 - [News](https://weihaochiu.github.io/news.html)
+- [International Journal Publications](https://weihaochiu.github.io/publications/international-journals/)
+- [Chinese Journal Publications](https://weihaochiu.github.io/publications/chinese-journals/)
+- [Conference Publications](https://weihaochiu.github.io/publications/conferences/)
+- [Theses & Dissertations](https://weihaochiu.github.io/publications/theses/)
 
 ## Contact
 

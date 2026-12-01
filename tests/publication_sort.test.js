@@ -8,13 +8,16 @@ const root=path.resolve(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'assets/js/app.js'),'utf8');
 const modes=['citations-desc','openalex-citations-desc','crossref-citations-desc','fwci-desc','mendeley-readers-desc'];
 
-function loadApp(elements={},datasets={}){
+function loadApp(elements={},datasets={},href='https://example.test/publications/international-journals/'){
+  const location=new URL(href);
+  const history={state:null,replaceState(state,unused,url){this.state=state;if(url)location.href=url;}};
   const context=vm.createContext({
     URL,console,
-    window:{location:{href:'https://example.test/publications.html',pathname:'/publications.html'}},
-    location:{pathname:'/publications.html'},
+    window:{location,history,addEventListener(){},setTimeout(){},clearTimeout(){}},
+    location,
     document:{
-      baseURI:'https://example.test/publications.html',currentScript:null,readyState:'loading',
+      baseURI:href,currentScript:{src:'https://example.test/assets/js/app.js'},readyState:'loading',
+      createElement(){return {};},head:{appendChild(){}},
       addEventListener(){},querySelector:selector=>elements[selector]||null,querySelectorAll:()=>[]
     },
     requestAnimationFrame(){},
@@ -109,6 +112,7 @@ test('existing date and title sort directions remain available',()=>{
   assert.deepEqual(orderedIds(context,records,'date-desc'),['Zebra','Alpha']);
   assert.deepEqual(orderedIds(context,records,'date-asc'),['Alpha','Zebra']);
   assert.deepEqual(orderedIds(context,records,'title-asc'),['Alpha','Zebra']);
+  assert.deepEqual(orderedIds(context,records,'title-desc'),['Zebra','Alpha']);
 });
 
 function element(value=''){
@@ -135,7 +139,7 @@ function yearDropdown(){
   return {control,summary,boxes,toggle,showAll:()=>all.listeners.click()};
 }
 
-async function collectionFixture(){
+async function collectionFixture(category='international-journal',query=''){
   const records=[
     publication('new-low',2026,metricValues(1)),
     publication('old-high',2010,metricValues(100),'conference'),
@@ -148,45 +152,52 @@ async function collectionFixture(){
   records[2].title='Middle';
   records[3].title='Zebra conference';
   records[4].title='Aardvark';
-  const elements={'[data-collection]':{dataset:{collection:'publications'}}};
-  for(const id of ['searchInput','topicFilter','publicationTypeFilter','sortFilter','resultCount','collectionContainer','emptyState','clearFilters'])elements[`#${id}`]=element();
+  for(const row of records){
+    if(row.publicationType==='conference')row.conference={startDate:row.year+'-02-10'};
+    else row.journal=row.id==='old-tie'?'Applied Energy':'Solar Energy';
+  }
+  const elements={'[data-collection]':{dataset:{collection:'publications',publicationType:category}}};
+  const special=category==='conference'?['seriesFilter']:['journalFilter','topicFilter'];
+  for(const id of [...special,'searchInput','sortFilter','resultCount','collectionContainer','emptyState','clearFilters'])elements[`#${id}`]=element();
   const years=yearDropdown();
   elements['#yearFilter']=years.control;
   elements['#sortFilter'].value='date-desc';
-  const datasets={publications:records,publication_taxonomy:{}};
+  const datasets={publications:records,publication_taxonomy:{},conference_series:[]};
   for(const [name,key] of [['openalex_publication_metrics','openalex'],['crossref_publication_metrics','crossref'],['mendeley_metrics','mendeley']]){
     datasets[name]={records:Object.fromEntries(records.map(row=>[row.id,row[key]]))};
   }
-  const context=loadApp(elements,datasets);
+  const directory=category==='conference'?'conferences':'international-journals';
+  const context=loadApp(elements,datasets,'https://example.test/publications/'+directory+'/'+query);
   await context.initCollection();
   const change=(id,value)=>{const el=elements[`#${id}`];el.value=value;el.listeners[id==='searchInput'?'input':'change']()};
   const html=()=>elements['#collectionContainer'].innerHTML;
   const ids=()=>[...html().matchAll(/<article[^>]* id="pub-([^"]+)"/g)].map(match=>match[1]);
-  return {elements,change,html,ids,years};
+  return {elements,change,html,ids,years,location:context.window.location};
 }
 
-test('metric rendering ranks across years within separate publication-type sections',async()=>{
+test('metric rendering ranks across years within each separate category page',async()=>{
   const fixture=await collectionFixture();
+  const conference=await collectionFixture('conference');
   assert.match(fixture.html(),/class="year-group"/);
   for(const mode of modes){
     fixture.change('sortFilter',mode);
-    assert.deepEqual(fixture.ids(),['new-tie','old-tie','new-low','old-high','conference-low'],mode);
+    assert.deepEqual(fixture.ids(),['new-tie','old-tie','new-low'],mode);
+    conference.change('sortFilter',mode);
+    assert.deepEqual(conference.ids(),['old-high','conference-low'],mode);
     assert.doesNotMatch(fixture.html(),/class="year-group"/);
-    assert.match(fixture.html(),/publication-section-nav/);
-    const sections=[...fixture.html().matchAll(/<section class="publication-type-section" id="publication-section-([^"]+)">(.*?)<\/section>/gs)];
-    assert.deepEqual(sections.map(match=>match[1]),['international-journal','conference']);
-    assert.doesNotMatch(sections[0][2],/id="pub-(old-high|conference-low)"/);
-    assert.doesNotMatch(sections[1][2],/id="pub-(new-tie|old-tie|new-low)"/);
+    assert.match(fixture.html(),/Equal values use the newest year first/);
   }
   fixture.elements['#clearFilters'].listeners.click();
   assert.equal(fixture.elements['#sortFilter'].value,'date-desc');
   assert.match(fixture.html(),/class="year-group"/);
 });
 
-test('type, year, search and theme filters still apply before metric sorting',async()=>{
+test('journal, year, search and theme filters apply before metric sorting',async()=>{
   const fixture=await collectionFixture();
   fixture.change('sortFilter','citations-desc');
-  fixture.change('publicationTypeFilter','international-journal');
+  fixture.change('journalFilter','Solar Energy');
+  assert.deepEqual(fixture.ids(),['new-tie','new-low']);
+  fixture.change('journalFilter','');
   assert.deepEqual(fixture.ids(),['new-tie','old-tie','new-low']);
   fixture.years.toggle(2026);
   assert.deepEqual(fixture.ids(),['new-low']);
@@ -200,21 +211,20 @@ test('type, year, search and theme filters still apply before metric sorting',as
   assert.equal(fixture.elements['#resultCount'].textContent,0);
 });
 
-test('Title A–Z ranks across years while preserving publication-type sections',async()=>{
+test('both title directions rank across years within the selected category',async()=>{
   const fixture=await collectionFixture();
   fixture.change('sortFilter','title-asc');
-  assert.deepEqual(fixture.ids(),['old-tie','new-tie','new-low','old-high','conference-low']);
-  assert.doesNotMatch(fixture.html(),/class="year-group"/);
-  assert.match(fixture.html(),/publication-section-nav/);
-  fixture.change('publicationTypeFilter','international-journal');
   assert.deepEqual(fixture.ids(),['old-tie','new-tie','new-low']);
+  assert.doesNotMatch(fixture.html(),/class="year-group"/);
+  fixture.change('sortFilter','title-desc');
+  assert.deepEqual(fixture.ids(),['new-low','new-tie','old-tie']);
   fixture.years.toggle(2026);
   assert.deepEqual(fixture.ids(),['new-low']);
 });
 
 test('the year menu combines nonconsecutive years and clears them independently of type and sort',async()=>{
   const {years,change,ids,elements}=await collectionFixture();
-  assert.deepEqual([...years.boxes.keys()],['2026','2025','2012','2010']);
+  assert.deepEqual([...years.boxes.keys()],['2026','2025','2012']);
   assert.equal(years.summary.textContent,'All years');
   change('sortFilter','citations-desc');
   years.control.open=true;
@@ -222,9 +232,7 @@ test('the year menu combines nonconsecutive years and clears them independently 
   years.toggle(2012);
   assert.equal(years.control.open,true);
   assert.equal(years.summary.textContent,'2026, 2012');
-  assert.deepEqual(ids(),['old-tie','new-low','conference-low']);
-  assert.equal(elements['#resultCount'].textContent,3);
-  change('publicationTypeFilter','international-journal');
+  assert.equal(elements['#resultCount'].textContent,2);
   assert.deepEqual(ids(),['old-tie','new-low']);
   years.toggle(2025);
   assert.equal(years.summary.textContent,'3 years selected');
@@ -236,14 +244,10 @@ test('the year menu combines nonconsecutive years and clears them independently 
   assert.equal(years.control.open,false);
   assert.equal(years.summary.textContent,'All years');
   assert.deepEqual(ids(),['new-tie','old-tie','new-low']);
-  years.toggle(2010);
-  assert.equal(elements['#emptyState'].hidden,false);
-  years.toggle(2010);
-  assert.deepEqual(ids(),['new-tie','old-tie','new-low']);
   years.toggle(2012);
   elements['#clearFilters'].listeners.click();
   assert.equal(years.summary.textContent,'All years');
-  assert.equal(ids().length,5);
+  assert.equal(ids().length,3);
   assert.equal(elements['#sortFilter'].value,'date-desc');
 });
 
@@ -264,7 +268,7 @@ test('collections with a native single-year selector still filter, accept chart 
 });
 
 test('the published filters expose the year menu and label every metric source',()=>{
-  const html=fs.readFileSync(path.join(root,'publications.html'),'utf8');
+  const html=fs.readFileSync(path.join(root,'publications/international-journals/index.html'),'utf8');
   const yearMenu=html.match(/<details[^>]*id="yearFilter"[^>]*>(.*?)<\/details>/s)?.[1];
   assert.ok(yearMenu);
   assert.match(yearMenu,/<summary[^>]*>All years<\/summary>/);
@@ -274,4 +278,95 @@ test('the published filters expose the year menu and label every metric source',
   assert.ok(select);
   for(const label of ['Most cited (Google Scholar)','Most cited (OpenAlex)','Most cited (Crossref)','Highest FWCI (OpenAlex)','Most Mendeley readers'])assert.ok(select.includes(label),label);
   for(const mode of modes)assert.ok(select.includes(`value="${mode}"`),mode);
+});
+
+const readData=name=>JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8'));
+
+async function realCollection(name,category,fields,query=''){
+  const dataset={collection:name,publicationType:category};
+  const elements={'[data-collection]':{dataset}};
+  for(const id of ['searchInput','sortFilter','collectionContainer','resultCount','resultUnit','emptyState','clearFilters',...fields]){
+    elements['#'+id]=element();
+  }
+  elements['#yearFilter']=yearDropdown().control;
+  const sources=name==='publications'
+    ? [name,'conference_series','publication_taxonomy','openalex_publication_metrics','crossref_publication_metrics','mendeley_metrics','unpaywall']
+    : name==='patents'?[name,'patent_families','patent_metadata']:[name];
+  const data=Object.fromEntries(sources.map(source=>[source,readData(source)]));
+  const url='https://example.test/'+(name==='publications'?'publications/conferences/':name+'.html')+query;
+  const context=loadApp(elements,data,url);
+  await context.initCollection();
+  return {elements,context, count:()=>elements['#resultCount'].textContent, html:()=>elements['#collectionContainer'].innerHTML,
+    select(id,value){const control=elements['#'+id];control.value=value;control.listeners[id==='searchInput'?'input':'change']();}};
+}
+
+test('conference series URLs restore reviewed editions, multiple years and sort',async()=>{
+  const page=await realCollection('publications','conference',['seriesFilter','presentationFilter','documentFilter'],
+    '?series=sdse&year=2024&year=2025&sort=title-desc');
+  assert.equal(page.count(),3);
+  assert.match(page.elements['#seriesFilter'].innerHTML,/International Conference on Smart Devices and Sustainable Energy \(SDSE\) · 8 papers/);
+  assert.match(page.html(),/sdse-2024-/);
+  assert.match(page.html(),/sdse-2025-/);
+  assert.doesNotMatch(page.html(),/class="year-group"|id="pub-sdse-2026-/);
+  const href=page.html().match(/<h4><a href="([^"]+)"/)[1].replaceAll('&amp;','&');
+  assert.deepEqual(new URL(href).searchParams.getAll('year'),['2024','2025']);
+  page.elements['#clearFilters'].listeners.click();
+  page.select('seriesFilter','sdse');
+  assert.equal(page.count(),8);
+  page.select('searchInput','SDSE2025');
+  assert.equal(page.count(),2);
+  page.select('searchInput','');
+  page.select('seriesFilter','pvsec');
+  assert.doesNotMatch(page.html(),/id="pub-eu-pvsec-/);
+  page.select('seriesFilter','eu-pvsec');
+  assert.match(page.html(),/id="pub-eu-pvsec-/);
+  page.elements['#clearFilters'].listeners.click();
+  page.select('searchInput','TwIChE 2021');
+  assert.match(page.html(),/id="pub-twiche-2021-/);
+  assert.match(page.html(),/<h3>2022<\/h3>/);
+});
+
+test('patent type applies to documents before family grouping and stage intersection',async()=>{
+  const page=await realCollection('patents',null,['patentViewFilter','jurisdictionFilter','patentTypeFilter','statusFilter','assigneeFilter']);
+  assert.equal(page.count(),9);
+  for(const kind of ['Invention patent','Utility model']){
+    page.select('patentTypeFilter',kind);
+    assert.equal(page.count(),4);
+    if (kind==='Invention patent') assert.match(page.html(),/patents\/families-/);
+    page.select('patentViewFilter','documents');
+    assert.equal(page.count(),6);
+    page.select('statusFilter','Published application');
+    assert.equal(page.count(),0);
+    page.select('statusFilter','');
+    page.select('patentViewFilter','families');
+  }
+  page.elements['#clearFilters'].listeners.click();
+  page.select('statusFilter','Published application');
+  page.select('patentViewFilter','documents');
+  assert.equal(page.count(),4);
+  page.select('patentViewFilter','families');
+  page.select('sortFilter','title-desc');
+  assert.doesNotMatch(page.html(),/class="year-group"/);
+});
+
+test('project status uses inclusive Taipei dates and shares active years without duplicate rows',async()=>{
+  const page=await realCollection('projects',null,['agencyFilter','roleFilter','statusFilter'],'?year=2026&year=2027');
+  const grb=readData('projects').find(p=>p.number==='NSTC115-2221-E182-052');
+  for(const [day,status] of [['2026-07-31','Upcoming'],['2026-08-01','Ongoing'],['2026-12-01','Ongoing'],
+                              ['2027-07-31','Ongoing'],['2027-08-01','Completed']]){
+    assert.equal(page.context.projectStatus(grb,day),status);
+  }
+  assert.deepEqual(Array.from(page.context.projectYears(grb)),[2026,2027]);
+  assert.equal(page.count(),2);
+  page.select('roleFilter','co-pi');
+  assert.equal(page.count(),0);
+  page.select('roleFilter','pi');
+  assert.equal(page.count(),2);
+  const compare=(a,b)=>page.context.compareCollectionRows(a,b,'funding-desc',p=>p.title||'',p=>p.date||'');
+  assert.ok(compare({fundingAmountTwd:0},{fundingAmountTwd:null})<0);
+  assert.ok(compare({fundingAmountK:2},{fundingAmountTwd:1500})<0);
+  page.elements['#clearFilters'].listeners.click();
+  assert.equal(page.count(),4);
+  page.select('sortFilter','funding-desc');
+  assert.doesNotMatch(page.html(),/class="year-group"/);
 });

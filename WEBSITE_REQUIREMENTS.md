@@ -32,13 +32,22 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 
 ## Publication metric sorting — 1 December 2026
 
-- Publications offers separate descending sorts for Google Scholar citations, OpenAlex citations, Crossref citations, OpenAlex FWCI and Mendeley readers. Each option and result note identifies its metric source.
-- All sort modes preserve the separate International Journal, Chinese Journal, Conference, Other, Unclassified and Theses & Dissertations sections and their navigation. Never mix publication types into one ranked list.
-- Metric sorts and Title A–Z rank matching records across years within each publication-type section; the selected search, year, theme and publication-type filters still apply. Only date-based views add year subgroups.
+- Publications in the main navigation opens four category pages: International Journal Publications, Chinese Journal Publications, Conference Publications and Theses & Dissertations. Show a separate Other or Unclassified category when it has records. Each category ranks only its own records.
+- Both journal pages offer a journal-name dropdown in alphabetical order (English or Chinese pinyin), research themes, search and year selection. International journals offer separate descending sorts for Google Scholar citations, OpenAlex citations, Crossref citations, OpenAlex FWCI and Mendeley readers. Other searchable categories offer the sources with available values. Each metric option and result note identifies its source.
+- Metric sorts and both title directions rank across the selected years. Only date-based views add year subgroups. Theses & Dissertations lists the two degree records directly.
+- The conference dropdown shows each reviewed series once as its full name, acronym in parentheses, and total number of records across editions. Search accepts the original edition, full name, acronym and location. Use the actual event start date for the year. Keep undated records in the unfiltered list. Presentation format and document type are independent filters. Preserve separate series such as PVSEC and EU PVSEC.
 - The Publications Year dropdown offers checkboxes for all recorded years, newest first. Checking any number of years immediately shows records from any of those years together with the other active filters. Clearing the last year, choosing Show all years, or resetting the filters restores the full year range. Selecting a chart segment sets its single year and theme.
 - The selected metric is the primary descending sort key. Only equal values use publication year descending, then publication date and title for deterministic ordering.
 - Use the existing source-specific JSON without substituting another provider's count. External metrics require a verified record; citation/FWCI analytics flags and research-analytics exclusions remain authoritative. Missing or invalid values sort after valid values, including genuine zero values; do not invent missing metrics.
-- The SEO generator preserves the sort controls and versions the Publications page's JavaScript and CSS together so deployments load the current sorting behavior.
+- Filtered lists have shareable URLs. A publication detail retains the category, search, selected years, other filters and sort. Both browser Back and Return to publications restore the originating list position. A direct visit to a detail returns to its category and record. Old category and record bookmarks on `publications.html` continue to work.
+- Each category has a canonical URL, crawlable static cards, citation metadata, structured data and an entry in the sitemap. Stable individual detail URLs continue to identify each record.
+
+## Patent and project collections
+
+- Patents supports family and document views, year checkboxes, jurisdiction, Invention patent / Utility model, document stage, assignee and text search. Apply all filters to the same document before counting or grouping families. An application without a confirmed patent type appears under All patent types. Families use the earliest matching document date. Both views offer newest, oldest and both title directions.
+- Projects supports search, active-year checkboxes, funding agency, status and role. A project matches any selected year in its period and appears once. Always offer Ongoing, Completed, Principal Investigator (計畫主持人) and Co-Principal Investigator (共同主持人), including zero-result roles. Offer Upcoming when a future project exists.
+- Use the current calendar date in Asia/Taipei for project status. The start and end dates are inclusive. Recalculate after local midnight or on returning to the page. Use the recorded status when the dates cannot determine the result. The card and status filter use the same value.
+- Projects offers start date in either direction, Title A–Z / Z–A across years and highest current-period funding in NT dollars. Genuine zero funding ranks above an unknown amount. Patent and project URLs preserve filters, view and sort.
 
 ## Publication Open Access and sharing — 15 July 2026
 
@@ -50,8 +59,7 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 - OA links open in a new tab and must not attempt a forced cross-origin download.
 - Each publication has a compact `Share` action rather than a permanently expanded social-media list.
 - Use the native Web Share interface when supported; otherwise provide Copy link, Email, LinkedIn, X (Twitter), and Facebook.
-- Shared links must target a stable DOI-derived publication anchor on `publications.html`.
-- Opening a shared publication URL must scroll to and temporarily highlight the target record.
+- The publication Share action uses the canonical single-publication URL. Legacy shared list anchors resolve to the matching category, scroll to the record and highlight it.
 - Unpaywall data are stored separately in `data/unpaywall.json`; verified publication records in `data/publications.json` remain unchanged.
 
 <!-- PUBLICATION_AUTHORSHIP_REQUIREMENTS_START -->

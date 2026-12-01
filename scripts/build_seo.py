@@ -7,12 +7,12 @@ from urllib.parse import quote
 
 from publication_scope import is_research_publication
 from build_news import main as build_news
+from collection_pages import index_page, landing_body, list_body, update_filter_bar
+from site_navigation import PUBLICATION_SECTIONS, navigation, section_path, sections_for
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = 'https://weihaochiu.github.io'
 TODAY = date.today().isoformat()
-CONFERENCE_PRESENTATION_SCRIPT_VERSION = 'conference-presentations-20261201'
-PUBLICATION_LIST_ASSET_VERSION = 'publication-years-20261201'
 EMAIL_LINKS = '<a href="mailto:weihao.chiu@gmail.com">Personal Email</a><a href="mailto:d000019005@cgu.edu.tw">CGU Email</a>'
 GA_TAG = '''<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G82XWMCJDE"></script>
@@ -190,17 +190,6 @@ def citation_meta(p):
   out += [f'<meta name="{n}" content="{esc(v)}"/>' for n,v in fields if v not in ('',None)]
   return '\n'.join(out)
 
-def clean_publications_head(text):
-  """Remove generated/legacy publication metadata before rebuilding it."""
-  text = re.sub(
-      re.escape(CITATION_META_START) + r'.*?' + re.escape(CITATION_META_END),
-      '', text, flags=re.S)
-  # Clean metadata produced by older builds before the marker block existed.
-  text = re.sub(r'\s*<meta\s+name=["\']citation_[^"\']+["\'][^>]*?/?>', '', text, flags=re.I)
-  # OpenAlex is rendered by app.js; loading this legacy enhancer duplicates it.
-  text = re.sub(r'\s*<script\s+src=["\']assets/js/openalex-publications\.js["\']\s*></script>', '', text, flags=re.I)
-  return text
-
 def replace_person_schema(text):
   block='<script type="application/ld+json" id="person-schema">'+json.dumps(PERSON,ensure_ascii=False,separators=(',',':'))+'</script>'
   pat=re.compile(r'<script type="application/ld\+json"(?:\s+id="person-schema")?>.*?</script>',re.S)
@@ -232,8 +221,8 @@ def conference_info_html(p, prefix=''):
   if c.get('url'):lines.append('<p><a href="'+esc(c['url'])+'" target="_blank" rel="noopener noreferrer">' +esc(url_label)+' ↗</a></p>')
   return '<div class="conference-meta">'+artwork+''.join(lines)+'</div>'
 
-def static_card(p, openalex_record=None):
-  doi=p.get('doi',''); slug=publication_slug(p); local='publications/'+slug+'.html'
+def static_card(p, openalex_record=None, prefix=''):
+  doi=p.get('doi',''); slug=publication_slug(p); local=prefix+'publications/'+slug+'.html'
   authors=publication_authors_html(p)
   if is_thesis(p):
     labels_html='<span class="card-label publication-type-label">'+esc(publication_type_label(p))+'</span>'
@@ -253,33 +242,49 @@ def static_card(p, openalex_record=None):
   doi_html='<a class="action" href="'+esc(p.get('doiUrl'))+'" target="_blank" rel="noopener">DOI ↗</a>' if p.get('doiUrl') else ''
   scholar_html='' if p.get('analytics',{}).get('citationMetrics') is False or p.get('citationCount') in (None,'') else '<span class="action">'+str(n)+' Google Scholar citation'+('s' if n!=1 else '')+'</span>'
   identifier=doi or p.get('id','')
-  return '<article class="collection-card publication-card seo-static-card" id="pub-'+slug+'" itemscope itemtype="https://schema.org/ScholarlyArticle"><meta itemprop="identifier" content="'+esc(identifier)+'"/><div class="card-heading"><h4 itemprop="headline"><a href="'+esc(local)+'">'+esc(p.get('title'))+'</a></h4><span class="date-badge" itemprop="datePublished">'+esc(p.get('date'))+'</span></div><p class="authors publication-authors" itemprop="author">'+authors+'</p>'+publication_affiliations_html(p,details=False)+'<p class="journal" itemprop="isPartOf">'+journal+'</p>'+conference_info_html(p)+'<div class="card-labels">'+labels_html+'</div><div class="card-actions">'+doi_html+'<a class="action" href="'+esc(local)+'">Publication details →</a>'+scholar_html+impact_html+'</div></article>'
+  return '<article class="collection-card publication-card seo-static-card" id="pub-'+slug+'" itemscope itemtype="https://schema.org/ScholarlyArticle"><meta itemprop="identifier" content="'+esc(identifier)+'"/><div class="card-heading"><h4 itemprop="headline"><a href="'+esc(local)+'">'+esc(p.get('title'))+'</a></h4><span class="date-badge" itemprop="datePublished">'+esc(p.get('date'))+'</span></div><p class="authors publication-authors" itemprop="author">'+authors+'</p>'+publication_affiliations_html(p,details=False)+'<p class="journal" itemprop="isPartOf">'+journal+'</p>'+conference_info_html(p,prefix)+'<div class="card-labels">'+labels_html+'</div><div class="card-actions">'+doi_html+'<a class="action" href="'+esc(local)+'">Publication details →</a>'+scholar_html+impact_html+'</div></article>'
 
-def static_publication_sections(pubs,openalex_records):
-  types=[
-    ('international-journal','International Journal Publications'),
-    ('chinese-journal','Chinese Journal Publications'),
-    ('conference','Conference Publications'),
-    ('other','Other Scholarly Outputs'),
-    ('unclassified','Unclassified Outputs'),
-    ('thesis','Theses & Dissertations'),
-  ]
-  visible=[(key,label,[p for p in pubs if publication_type(p)==key]) for key,label in types]
-  visible=[entry for entry in visible if entry[2]]
-  nav=''
-  if len(visible)>1:
-    nav='<nav class="publication-section-nav" aria-label="Publication sections">'+''.join('<a href="#publication-section-'+esc(key)+'">'+esc(label)+' <span>'+str(len(rows))+'</span></a>' for key,label,rows in visible)+'</nav>'
-  sections=[]
-  for key,label,rows in visible:
-    by_year={}
-    for p in rows: by_year.setdefault(str(p.get('year') or 'Unknown'),[]).append(p)
-    year_blocks=[]
-    for year in sorted(by_year,key=lambda value:(value!='Unknown',int(value) if value.isdigit() else 0),reverse=True):
-      year_rows=by_year[year]
-      cards='\n'.join(static_card(p,openalex_records.get(normalize_doi(p.get('doi')),{})) for p in year_rows)
-      year_blocks.append('<section class="year-group"><div class="year-heading"><h3>'+esc(year)+'</h3><span>'+str(len(year_rows))+' record'+('' if len(year_rows)==1 else 's')+'</span></div><div class="collection-list">'+cards+'</div></section>')
-    sections.append('<section class="publication-type-section" id="publication-section-'+esc(key)+'"><div class="publication-section-heading"><div><span class="eyebrow">Publication type</span><h2>'+esc(label)+'</h2></div><strong>'+str(len(rows))+'</strong></div>'+''.join(year_blocks)+'</section>')
-  return nav+''.join(sections)
+def build_collection_indexes(pubs, openalex_records, sections):
+  groups = {key: [p for p in pubs if publication_type(p) == key] for key in sections}
+  for key in PUBLICATION_SECTIONS.keys() - groups.keys():
+    stale = ROOT / section_path(key) / 'index.html'
+    if stale.is_file() and '<!-- Generated publication collection index -->' in stale.read_text(encoding='utf-8'):
+      stale.unlink()
+  shell = (ROOT/'about.html').read_text(encoding='utf-8')
+  paths = []
+  for key, records in groups.items():
+    path = section_path(key)
+    title = PUBLICATION_SECTIONS[key][1]
+    by_year = {}
+    def display_date(p):
+      if key == 'conference':
+        return (p.get('conference') or {}).get('startDate') or ''
+      return str(p.get('sortDate') or p.get('date') or p.get('year') or '')
+    for p in sorted(records, key=display_date, reverse=True):
+      by_year.setdefault(display_date(p)[:4] or 'Year unavailable', []).append(p)
+    blocks = []
+    for year, items in by_year.items():
+      cards = '\n'.join(static_card(p, openalex_records.get(normalize_doi(p.get('doi')), {}), '../../') for p in items)
+      blocks.append(f'<section class="year-group"><div class="year-heading"><h3>{esc(year)}</h3><span>{len(items)} '
+                    f'{"record" if len(items) == 1 else "records"}</span></div><div class="collection-list">{cards}</div></section>')
+    body = list_body(key, records, ''.join(blocks))
+    graph = {'@context':'https://schema.org','@graph':[PERSON] + [
+      article_schema(p, SITE_URL+'/publications/'+publication_slug(p)+'.html') for p in records]}
+    metadata = (CITATION_META_START+'\n'+'\n'.join(citation_meta(p) for p in records)+'\n'+CITATION_META_END+
+                '\n<script type="application/ld+json" id="publications-schema">'+json.dumps(graph, ensure_ascii=False).replace('<', r'\u003c')+'</script>')
+    directory = ROOT/path
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory/'index.html').write_text(index_page(title, path, title+' of Wei-Hao Chiu.', body, metadata, shell,
+                                                  GA_TAG, SITE_URL, sections), encoding='utf-8')
+    paths.append(path)
+  graph = {'@context':'https://schema.org','@type':'CollectionPage','name':'Publications','url':SITE_URL+'/publications.html',
+           'hasPart':[{'@type':'CollectionPage','url':SITE_URL+'/'+section_path(k),'name':PUBLICATION_SECTIONS[k][1]} for k in groups]}
+  metadata = '<script type="application/ld+json">'+json.dumps(graph, ensure_ascii=False)+'</script>'
+  (ROOT/'publications.html').write_text(index_page('Publications','publications.html',
+      'Browse journal publications, conference publications and theses by Wei-Hao Chiu.',
+      landing_body(groups, publication_slug), metadata, shell, GA_TAG, SITE_URL, sections), encoding='utf-8')
+  return paths
+
 
 def openalex_impact_actions(record):
   actions=[]
@@ -477,7 +482,7 @@ def thesis_page(p):
     repository='<section class="publication-detail-section"><h2>Links</h2><div class="card-actions publication-detail-actions"><a class="action" href="'+esc(p.get('repositoryUrl'))+'" target="_blank" rel="noopener noreferrer">Institutional Repository ↗</a></div></section>'
   email_url='mailto:?subject='+quote(raw_title)+'&body='+quote(url)
   share='<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" data-share-title="'+title+'" data-share-text="'+title+'" data-share-url="'+esc(url)+'">Share</button><span class="share-menu" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="'+esc(url)+'">Copy link</button><a role="menuitem" href="'+esc(email_url)+'">Email</a><a role="menuitem" href="https://www.linkedin.com/sharing/share-offsite/?url='+quote(url,safe='')+'" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></span>'
-  return '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{year}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail thesis-detail" itemscope itemtype="https://schema.org/CreativeWork"><p class="kicker">{degree}</p><h1 itemprop="headline">{title}</h1><p class="thesis-detail-title-zh" lang="zh-Hant">{title_zh}</p>{sections}{repository}<div class="card-actions publication-detail-actions">{share}</div><a class="action publication-return" href="../publications.html#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),title=title,title_zh=title_zh,desc=desc,url=url,site=SITE_URL,year=esc(p.get('year')),degree=esc(degree_label),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),sections=sections,repository=repository,share=share,slug=slug,emails=EMAIL_LINKS)
+  return '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{year}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail thesis-detail" itemscope itemtype="https://schema.org/CreativeWork"><p class="kicker">{degree}</p><h1 itemprop="headline">{title}</h1><p class="thesis-detail-title-zh" lang="zh-Hant">{title_zh}</p>{sections}{repository}<div class="card-actions publication-detail-actions">{share}</div><a class="action publication-return" href="{category}/#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),title=title,title_zh=title_zh,desc=desc,url=url,site=SITE_URL,year=esc(p.get('year')),degree=esc(degree_label),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),sections=sections,repository=repository,share=share,category=PUBLICATION_SECTIONS[publication_type(p)][0],slug=slug,emails=EMAIL_LINKS)
 
 def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_record=None, mendeley_record=None, history_record=None):
   if is_thesis(p):
@@ -547,12 +552,8 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
   actions.append('<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" data-share-title="'+title+'" data-share-text="'+title+'" data-share-url="'+esc(url)+'">Share</button><span class="share-menu" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="'+esc(url)+'">Copy link</button><a role="menuitem" href="'+esc(email_url)+'">Email</a><a role="menuitem" href="https://www.linkedin.com/sharing/share-offsite/?url='+quote(url, safe='')+'" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></span>')
   actions_html = '<div class="card-actions publication-detail-actions">'+''.join(actions)+'</div>'
   citation_sections=citation_history_html(p,openalex_record,history_record)+citing_articles_html(openalex_record,history_record)
-  page = '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{date}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail" itemscope itemtype="https://schema.org/ScholarlyArticle"><p class="kicker">{publication_type}</p><h1 itemprop="headline">{title}</h1><p class="authors publication-authors" itemprop="author">{authors}</p>{author_info}<p class="journal"><em>{journal}</em>{vol}{pages} ({year}).</p><p><strong>Research topic:</strong> {topic}</p>{details}{actions}{citation_sections}<a class="action publication-return" href="../publications.html#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),publication_type=esc(publication_type_label(p)),title=title,desc=desc,url=url,site=SITE_URL,date=esc(p.get('date')),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),authors=authors,author_info=author_info,journal=esc(p.get('journal')),vol=vol,pages=pages,year=esc(p.get('year')),topic=esc(p.get('topic')),details=details,actions=actions_html,citation_sections=citation_sections,slug=slug,emails=EMAIL_LINKS)
+  page = '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{date}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail" itemscope itemtype="https://schema.org/ScholarlyArticle"><p class="kicker">{publication_type}</p><h1 itemprop="headline">{title}</h1><p class="authors publication-authors" itemprop="author">{authors}</p>{author_info}<p class="journal"><em>{journal}</em>{vol}{pages} ({year}).</p><p><strong>Research topic:</strong> {topic}</p>{details}{actions}{citation_sections}<a class="action publication-return" href="{category}/#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),publication_type=esc(publication_type_label(p)),title=title,desc=desc,url=url,site=SITE_URL,date=esc(p.get('date')),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),authors=authors,author_info=author_info,journal=esc(p.get('journal')),vol=vol,pages=pages,year=esc(p.get('year')),topic=esc(p.get('topic')),details=details,actions=actions_html,citation_sections=citation_sections,category=PUBLICATION_SECTIONS[publication_type(p)][0],slug=slug,emails=EMAIL_LINKS)
 
-  if p.get('conference'):
-    page=page.replace('../assets/css/styles.css','../assets/css/styles.css?v=conferences-20261023').replace('../assets/js/app.js?v=nav-news-20261023','../assets/js/app.js?v=conference-links-20261023')
-  script_version=CONFERENCE_PRESENTATION_SCRIPT_VERSION if (p.get('conference') or {}).get('acronym')=='WCPEC-9' else 'publication-attention-20261023-5'
-  page=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v='+script_version, page)
   return page
 
 def main():
@@ -582,29 +583,15 @@ def main():
   unpaywall_records=json.loads(unpaywall_path.read_text(encoding='utf-8')).get('records',{}) if unpaywall_path.exists() else {}
   mendeley_path=ROOT/'data/mendeley_metrics.json'
   mendeley_records=json.loads(mendeley_path.read_text(encoding='utf-8')).get('records',{}) if mendeley_path.exists() else {}
+  sections = sections_for(pubs)
   for path in ROOT.glob('*.html'):
-    text=path.read_text(encoding='utf-8'); text=replace_person_schema(text); text=replace_emails(text); path.write_text(text,encoding='utf-8')
-  pubpath=ROOT/'publications.html'; text=clean_publications_head(pubpath.read_text(encoding='utf-8'))
-  text=text.replace('Peer-reviewed journal publications of Wei-Hao Chiu with research-theme filtering, legal open-access links and per-publication sharing.','International and Chinese journal publications, conference publications and other scholarly outputs of Wei-Hao Chiu, with clearly separated core bibliometric scope.')
-  text=text.replace('International and Chinese journal publications, conference publications and other scholarly outputs of Wei-Hao Chiu, with clearly separated core bibliometric scope.','Research publications plus separately presented theses and dissertations of Wei-Hao Chiu, with thesis records excluded from all publication research analytics.')
-  if 'id="publicationTypeFilter"' not in text:
-    text=text.replace('<div class="select-field"><span>Sort</span><select id="sortFilter">','<div class="select-field"><span>Type</span><select aria-label="Filter by publication type" id="publicationTypeFilter"></select></div><div class="select-field"><span>Sort</span><select id="sortFilter">',1)
-  static_content='<!-- SEO_STATIC_PUBLICATIONS_START -->\n'+static_publication_sections(pubs,openalex_records)+'\n<!-- SEO_STATIC_PUBLICATIONS_END -->'
-  marker_pattern=r'<!-- SEO_STATIC_PUBLICATIONS_START -->.*?<!-- SEO_STATIC_PUBLICATIONS_END -->'
-  if re.search(marker_pattern,text,flags=re.S):
-    text=re.sub(marker_pattern,static_content,text,count=1,flags=re.S)
-  else:
-    text=re.sub(r'(<div id="collectionContainer"[^>]*>).*?(</div>)',r'\1\n'+static_content+r'\n\2',text,count=1,flags=re.S)
-  text=re.sub(r'(<div id="collectionContainer")[^>]*>',r'\1 data-static-publications="'+str(len(pubs))+'">',text,count=1)
-  graph={'@context':'https://schema.org','@graph':[PERSON]+[article_schema(p,SITE_URL+'/publications/'+publication_slug(p)+'.html') for p in pubs]}
-  schema='<script type="application/ld+json" id="publications-schema">'+json.dumps(graph,ensure_ascii=False,separators=(',',':'))+'</script>'
-  text=re.sub(r'<script type="application/ld\+json" id="publications-schema">.*?</script>','',text,flags=re.S)
-  text=re.sub(r'\s*</head>', '\n</head>', text, count=1)
-  citation_block = CITATION_META_START+'\n'+'\n'.join(citation_meta(p) for p in pubs)+'\n'+CITATION_META_END
-  text=text.replace('</head>',citation_block+'\n'+schema+'\n</head>',1)
-  text=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v='+PUBLICATION_LIST_ASSET_VERSION, text)
-  text=re.sub(r'(assets/css/styles\.css)(?:\?[^"\s]*)?', r'\1?v='+PUBLICATION_LIST_ASSET_VERSION, text)
-  pubpath.write_text(text,encoding='utf-8')
+    if path.name == 'publications.html':
+      continue
+    text = navigation(replace_emails(replace_person_schema(path.read_text(encoding='utf-8'))), '', sections)
+    if path.stem in ('projects','patents'):
+      text = update_filter_bar(text, path.stem)
+    path.write_text(text, encoding='utf-8')
+  collection_paths = build_collection_indexes(pubs, openalex_records, sections)
   pdir=ROOT/'publications'; pdir.mkdir(exist_ok=True)
   for name in before_files:
     if name not in expected_files:
@@ -618,16 +605,14 @@ def main():
     history_record=openalex_history_records.get(normalize_doi(p.get('doi')),{})
     if history_record and not history_record.get('lastSuccessfulUpdate'):
       history_record={**history_record,'lastSuccessfulUpdate':openalex_history_payload.get('lastSuccessfulUpdate')}
-    (pdir/(publication_slug(p)+'.html')).write_text(publication_page(p,record,oa_record,cr_record,md_record,history_record),encoding='utf-8')
-  app=ROOT/'assets/js/app.js'; js=app.read_text(encoding='utf-8')
-  js=re.sub(r'function publicationShareUrl\(anchor\)\{.*?\n\}', "function publicationShareUrl(anchor){\n  const slug=String(anchor||'').replace(/^pub-/,'');\n  return new URL(`publications/${slug}.html`,window.location.href).toString();\n}", js, count=1, flags=re.S)
-  app.write_text(js,encoding='utf-8')
+    (pdir/(publication_slug(p)+'.html')).write_text(navigation(publication_page(p,record,oa_record,cr_record,md_record,history_record), '../', sections),encoding='utf-8')
   (ROOT/'robots.txt').write_text(robots_text(),encoding='utf-8')
-  urls=['','about.html','research.html','publications.html','patents.html','projects.html','news.html','llms.txt']+['publications/'+publication_slug(p)+'.html' for p in pubs]+patent_urls+news_urls
+  urls=['','about.html','research.html','publications.html','patents.html','projects.html','news.html','llms.txt']+collection_paths+['publications/'+publication_slug(p)+'.html' for p in pubs]+patent_urls+news_urls
   urls=list(dict.fromkeys(urls))
   rows='\n'.join('  <url><loc>'+SITE_URL+'/'+esc(u)+'</loc><lastmod>'+TODAY+'</lastmod></url>' for u in urls)
   sitemap_path.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+rows+'\n</urlset>\n',encoding='utf-8')
   lines=['# Wei-Hao Chiu Academic Website','', '> Official academic website of Wei-Hao Chiu, Ph.D., Associate Researcher at Chang Gung University.','','## Main Pages','',f'- [Home]({SITE_URL}/)',f'- [About]({SITE_URL}/about.html)',f'- [Research]({SITE_URL}/research.html)',f'- [Publications]({SITE_URL}/publications.html)',f'- [Patents]({SITE_URL}/patents.html)',f'- [Projects]({SITE_URL}/projects.html)',f'- [News]({SITE_URL}/news.html)','','## Contact','','- Personal email: weihao.chiu@gmail.com','- Chang Gung University email: d000019005@cgu.edu.tw','','## Research Expertise','']
+  lines[lines.index('## Contact')-1:lines.index('## Contact')-1] = [f'- [{PUBLICATION_SECTIONS[k][1]}]({SITE_URL}/{section_path(k)})' for k in sections]
   lines += ['- '+x for x in PERSON['knowsAbout']]; lines += ['','## Scholarly Outputs','']
   for key,label in [('international-journal','International Journal Publications'),('chinese-journal','Chinese Journal Publications'),('conference','Conference Publications'),('other','Other Scholarly Outputs'),('unclassified','Unclassified Outputs'),('thesis','Theses & Dissertations')]:
     rows=[p for p in pubs if publication_type(p)==key]

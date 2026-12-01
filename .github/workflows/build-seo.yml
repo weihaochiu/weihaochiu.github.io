@@ -19,7 +19,10 @@ on:
       - "data/mendeley_metrics.json"
       - "data/unpaywall.json"
       - "data/publication_taxonomy.json"
+      - "data/conference_series.json"
       - "scripts/build_seo.py"
+      - "scripts/collection_pages.py"
+      - "scripts/site_navigation.py"
       - "scripts/build_patent_pages.py"
       - "scripts/patent_common.py"
       - "scripts/sync_publication_authors.py"
@@ -33,6 +36,7 @@ on:
       - "assets/js/international-collaboration-insights.js"
       - "publication-insights-4d8c7a.html"
       - "patents.html"
+      - "projects.html"
       - ".github/workflows/build-seo.yml"
 
 permissions:
@@ -80,11 +84,14 @@ jobs:
           import json
           import re
           from pathlib import Path
+          from scripts.site_navigation import section_path, sections_for
 
           root = Path('.')
           publications = json.loads((root / 'data/publications.json').read_text(encoding='utf-8'))
           expected = len(publications)
-          page = (root / 'publications.html').read_text(encoding='utf-8')
+          sections = sections_for(publications)
+          indexes = {key: (root / section_path(key) / 'index.html').read_text(encoding='utf-8') for key in sections}
+          page = '\n'.join(indexes.values())
           titles = len(re.findall(r'<meta\s+name=["\']citation_title["\']', page, flags=re.I))
           detail_pages = len(list((root / 'publications').glob('*.html')))
           detail_pages_with_author_triggers = sum(
@@ -107,18 +114,21 @@ jobs:
               )
           if legacy_scripts:
               errors.append(f'legacy OpenAlex scripts: expected 0, found {legacy_scripts}')
-          if (marker_starts, marker_ends) != (1, 1):
-              errors.append(f'citation marker pairs: expected 1/1, found {marker_starts}/{marker_ends}')
+          if (marker_starts, marker_ends) != (len(sections), len(sections)):
+              errors.append(f'citation marker pairs: expected one per category, found {marker_starts}/{marker_ends}')
           static_marker_starts = page.count('<!-- SEO_STATIC_PUBLICATIONS_START -->')
           static_marker_ends = page.count('<!-- SEO_STATIC_PUBLICATIONS_END -->')
-          if (static_marker_starts, static_marker_ends) != (1, 1):
+          if (static_marker_starts, static_marker_ends) != (len(sections), len(sections)):
               errors.append(
-                  f'static publication marker pairs: expected 1/1, '
+                  f'static publication marker pairs: expected one per category, '
                   f'found {static_marker_starts}/{static_marker_ends}'
               )
           for publication in publications:
               source = publication.get('id') or publication.get('doi') or publication.get('title') or 'publication'
               slug = re.sub(r'[^a-z0-9]+', '-', str(source).lower()).strip('-') or 'publication'
+              category = publication.get('publicationType') or 'international-journal'
+              if indexes[category].count(f'id="pub-{slug}"') != 1:
+                  errors.append(f'{source}: missing or duplicate card on {category} index')
               if not (root / 'publications' / f'{slug}.html').exists():
                   errors.append(f'missing detail page for publication id {source}')
           if 'PUBLICATION_AUTHORSHIP_INSIGHTS_START' not in insights:

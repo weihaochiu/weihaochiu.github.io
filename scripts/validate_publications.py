@@ -8,6 +8,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
+try:
+    from .site_navigation import section_path, sections_for
+except ImportError:
+    from site_navigation import section_path, sections_for
+
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLICATIONS_PATH = ROOT / "data" / "publications.json"
@@ -15,7 +20,7 @@ TAXONOMY_PATH = ROOT / "data" / "publication_taxonomy.json"
 RESEARCH_PUBLICATION_TYPES = frozenset(
     {"international-journal", "chinese-journal", "conference"}
 )
-SUPPORTED_GENERATED_TYPES = RESEARCH_PUBLICATION_TYPES | {"thesis"}
+SUPPORTED_GENERATED_TYPES = RESEARCH_PUBLICATION_TYPES | {"thesis", "other", "unclassified"}
 AFFILIATION_FIELDS = (
     "department",
     "institution",
@@ -285,6 +290,21 @@ def validate_generated_pages(
     publications: list[dict[str, Any]], root: Path = ROOT
 ) -> list[str]:
     errors: list[str] = []
+    hub = (root / "publications.html").read_text(encoding="utf-8")
+    for kind in sections_for(publications):
+        path = section_path(kind)
+        index = root / path / "index.html"
+        if f'href="{path}"' not in hub or not index.is_file():
+            errors.append(f"{kind}: missing category index or directory link")
+            continue
+        markup = index.read_text(encoding="utf-8")
+        expected_ids = sorted("pub-" + publication_slug(p) for p in publications if p.get("publicationType") == kind)
+        if sorted(re.findall(r'<article\b[^>]*\bid="(pub-[^"]+)"', markup)) != expected_ids:
+            errors.append(f"{kind}: category cards must exactly match the source records")
+        if markup.count('name="citation_title"') != len(expected_ids):
+            errors.append(f"{kind}: incorrect category citation metadata count")
+        if kind == "thesis" and 'id="searchInput"' in markup:
+            errors.append("Theses must display without search controls")
     detail_pages = list((root / "publications").glob("*.html"))
     if len(detail_pages) != len(publications):
         errors.append(
@@ -306,9 +326,11 @@ def validate_generated_pages(
                 f"{identifier}: missing generated detail page ({page.as_posix()})"
             )
             continue
-        page_errors = validate_generated_publication(
-            publication, page.read_text(encoding="utf-8")
-        )
+        detail = page.read_text(encoding="utf-8")
+        backlink = section_path(publication_type).split("/", 1)[1] + "#pub-" + publication_slug(publication)
+        if f'class="action publication-return" href="{backlink}"' not in detail:
+            errors.append(f"{identifier}: incorrect return link to the category and record")
+        page_errors = validate_generated_publication(publication, detail)
         errors.extend(f"{identifier}: {error}" for error in page_errors)
 
     insights_path = root / "publication-insights-4d8c7a.html"
@@ -332,6 +354,19 @@ def main() -> None:
     allowed_types = {row.get("value") for row in type_rows if isinstance(row, dict)}
     allowed_document_types = set(taxonomy.get("documentTypes") or [])
     errors: list[str] = []
+    series = json.loads((ROOT / "data/conference_series.json").read_text(encoding="utf-8"))
+    series_ids, editions = set(), set()
+    for row in series:
+        key = row.get("id", "")
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) or key in series_ids:
+            errors.append(f"Invalid or duplicate conference series ID: {key!r}")
+        series_ids.add(key)
+        if not all(row.get(field) for field in ("name", "acronym", "editions")):
+            errors.append(f"{key}: a series needs a display name, acronym and reviewed editions")
+        for edition in row.get("editions", []):
+            if not edition or edition in editions:
+                errors.append(f"{key}: empty or duplicate conference edition {edition!r}")
+            editions.add(edition)
     seen_ids: set[str] = set()
     seen_dois: set[str] = set()
     collaboration_statuses = {"international", "domestic", "foreign-only", "needs-review"}

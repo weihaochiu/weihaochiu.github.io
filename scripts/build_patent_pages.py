@@ -9,6 +9,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from site_navigation import navigation, sections_for
 from patent_common import merge_automatic_metadata, normalize_identifier
 
 
@@ -516,6 +517,7 @@ def update_llms(
 
 
 def main() -> None:
+    sections_nav = sections_for(load(ROOT / "data/publications.json", []))
     patents = load(ROOT / "data/patents.json", [])
     families = load(ROOT / "data/patent_families.json", [])
     metadata = load(ROOT / "data/patent_metadata.json", {})
@@ -594,7 +596,12 @@ def main() -> None:
     page = replace_marked(page, SCHEMA_START, SCHEMA_END, schema_block, "</head>")
     if SCHEMA_END + "\n</head>" not in page:
         page = page.replace(SCHEMA_END, SCHEMA_END + "\n</head>", 1)
-    page_path.write_text(page, encoding="utf-8")
+    totals = {"patentDocumentTotal": len(patents), "patentFamilyTotal": len(groups),
+              "patentGrantedTotal": sum(p.get("documentStage") == "Granted" for p in patents),
+              "patentApplicationTotal": sum(p.get("documentStage") == "Published application" for p in patents)}
+    for ident, total in totals.items():
+        page = re.sub(rf'(<strong id="{ident}">)\d+', lambda m: m[1] + str(total), page)
+    page_path.write_text(navigation(page, "", sections_nav), encoding="utf-8")
 
     detail_dir = ROOT / "patents"
     family_dir = detail_dir
@@ -608,13 +615,13 @@ def main() -> None:
         if len(family_records) == 1:
             record = family_records[0]
             (detail_dir / f"{slug(record)}.html").write_text(
-                detail_page(record, authors),
+                navigation(detail_page(record, authors), "../", sections_nav),
                 encoding="utf-8",
             )
             continue
         family_id = family_slug(family, family_records)
         (family_dir / f"families-{family_id}.html").write_text(
-            family_detail_page(family, family_records, authors),
+            navigation(family_detail_page(family, family_records, authors), "../", sections_nav),
             encoding="utf-8",
         )
         for record in family_records:

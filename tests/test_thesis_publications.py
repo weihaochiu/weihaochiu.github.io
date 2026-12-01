@@ -35,6 +35,7 @@ class ThesisPublicationTests(unittest.TestCase):
         paths = [
             *ROOT.glob("*.html"),
             *(ROOT / "publications").glob("*.html"),
+            *(ROOT / "publications").glob("*/index.html"),
             ROOT / "assets" / "js" / "app.js",
             ROOT / "data" / "site_meta.json",
             ROOT / "llms.txt",
@@ -130,7 +131,7 @@ class ThesisPublicationTests(unittest.TestCase):
         self.assertEqual(first, self.seo_output_snapshot())
 
     def test_publications_page_and_discovery_files_include_theses(self):
-        publications_page = (ROOT / "publications.html").read_text(encoding="utf-8")
+        publications_page = (ROOT / "publications/theses/index.html").read_text(encoding="utf-8")
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
         self.assertIn("Theses &amp; Dissertations", publications_page)
