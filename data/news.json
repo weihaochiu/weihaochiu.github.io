@@ -84,5 +84,34 @@
         "url": "https://www.cgu.edu.tw/cset/Subject/Detail/4726?nodeId=3489"
       }
     ]
+  },
+  {
+    "id": "wcpec-9-2026-poster-presentations",
+    "sortDate": "2026-11-20",
+    "dateLabel": "15–20 November 2026 · Conference dates",
+    "title": "Sharing Two Poster Contributions at WCPEC-9 in Daejeon",
+    "summary": "Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu attended WCPEC-9 in Daejeon, South Korea, sharing two poster contributions on green-solvent processing and the reliability of perovskite solar cells for space applications.",
+    "paragraphs": [
+      "Prof. Kun-Mu Lee and Dr. Wei-Hao Chiu attended the 9th World Conference on Photovoltaic Energy Conversion (WCPEC-9), held at the Daejeon Convention Center in Daejeon, South Korea, on 15–20 November 2026. The team shared two poster contributions co-authored by Dr. Chiu.",
+      "On 16 November, “Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells” (poster 3-1-AP-02) addressed green-solvent control of solubility and crystallization in wide-bandgap perovskite solar cells.",
+      "On 17 November, Dr. Chiu presented “Performance and Stability of PVDF-HFP-Modified Perovskite Solar Cells under Space-Relevant Coupled Vacuum, Illumination, and Thermal Stress” (poster 3-2-BP-02; abstract PP0017). This work examines device performance and stability under coupled environmental stresses relevant to space applications, with a focus on improving perovskite solar cell reliability."
+    ],
+    "image": {
+      "src": "assets/images/news/wcpec-9-2026-poster.webp",
+      "full": "assets/images/news/wcpec-9-2026-poster-full.jpg",
+      "width": 720,
+      "height": 959,
+      "alt": "Two participants standing beside poster 3-2-BP-02 (PP0017) at WCPEC-9.",
+      "caption": "Poster presentation at WCPEC-9 in Daejeon, South Korea · 17 November 2026 · Poster 3-2-BP-02 (PP0017). Click the photograph to view it full size.",
+      "thumbnail": "assets/images/news/wcpec-9-2026-poster-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 373
+    },
+    "sources": [
+      {
+        "label": "WCPEC-9 official technical program · posters on pp. 179 and 208; author index on p. 445",
+        "url": "https://www.pvsec.org/_userdata/Technical_program/Technical_program_WCPEC-9.pdf"
+      }
+    ]
   }
 ]

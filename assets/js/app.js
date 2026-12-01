@@ -344,7 +344,7 @@ function conferenceInfo(p){
   const prefix=/\/(publications|patents|news)\//.test(location.pathname)?'../':'';
   const artwork=logo?`<img class="conference-logo" src="${prefix}assets/images/institutions/${logo[0]}" alt="${logo[1]}" width="${logo[2]}" height="${logo[3]}" loading="lazy" decoding="async"/>`:'';
   const dates=[c.startDate,c.endDate!==c.startDate?c.endDate:''].filter(Boolean).join(' – ');
-  const fields=[['Conference dates',dates],['Location',c.location],['Presentation',c.presentationType],['Status',c.acceptanceStatus],['Abstract no.',c.abstractNumber],['Presenting author',c.presentingAuthor]].filter(([,value])=>value);
+  const fields=[['Conference dates',dates],['Location',c.location],['Presentation',c.presentationType],['Presentation date',c.presentationDate],['Presentation code',c.presentationCode],['Status',c.acceptanceStatus],['Abstract no.',c.abstractNumber],['Presenting author',c.presentingAuthor]].filter(([,value])=>value);
   const url=normalizeExternalUrl(c.url);
   const urlLabel=({'organizer-page':'Official organizer page','official-program':'Official conference program (PDF)'})[c.urlType]||'Conference website';
   const names=[['nameEn','en','Conference'],['nameZh','zh-Hant','會議名稱']].filter(([key])=>c[key]).map(([key,lang,label])=>`<p lang="${lang}"><strong>${label}:</strong> ${esc(c[key])}</p>`).join('');

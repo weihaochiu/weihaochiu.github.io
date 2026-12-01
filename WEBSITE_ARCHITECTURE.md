@@ -3,7 +3,7 @@
 > Repository：<https://github.com/weihaochiu/weihaochiu.github.io>  
 > 正式網站：<https://weihaochiu.github.io/>  
 > 預設分支：`main`  
-> 本文件盤點日期：2026-10-23
+> 本文件盤點日期：2026-12-01
 > 本文件用途：作為網站的單一架構索引。每次修改網站、資料格式、自動化流程、外部連結或分析功能時，必須同步更新本文件，並完成第 12 節的回歸檢查，避免原有功能遺失。
 
 ## 1. 網站定位與技術架構
@@ -440,6 +440,13 @@ flowchart TD
 ## CSET news sources — 23 October 2026
 
 - News entries optionally store `sources` (HTTPS `url` and `label`); `build_news.py` renders clickable citations on full stories only. The 2023 Innotech story adds a 2023 annual archive through the existing SEO build.
+
+## WCPEC-9 news and conference posters — 1 December 2026
+
+- `data/news.json` adds `wcpec-9-2026-poster-presentations`, covering both WCPEC-9 posters co-authored by Wei-Hao Chiu: `3-1-AP-02` on 16 November and `3-2-BP-02` on 17 November. The official technical program verifies the titles and dates on printed pages 179 and 208, with both codes listed under his name in the author index on page 445. The user-provided photograph also verifies `PP0017` for the latter poster.
+- The existing SEO/news generator produces `news/wcpec-9-2026-poster-presentations.html`, includes it in the homepage's latest three summaries and the 2026/latest archives, and adds its URL to the sitemap. Three metadata-free `assets/images/news/wcpec-9-2026-poster*` assets provide an uncropped thumbnail, display WebP and full-resolution JPEG. The private supplied agenda is not published; the story links to the public official program. Publication records, author order and scholarly/award counts retain their existing sources.
+- The two existing, protected WCPEC-9 records in `data/publications.json` additionally store optional `conference.presentationDate` (ISO date) and `presentationCode`, distinct from the conference period and `abstractNumber`. Shared `conferenceInfo()` and `conference_info_html()` display these fields in browser cards, the static Publications list and the two generated detail pages. Only verified details are populated: both are posters in the official program; the supplied photograph confirms Wei-Hao Chiu's own presentation and abstract `PP0017`. Original manuscript authorship/content, bibliographic dates and all analytics flags are preserved; the latest collection contains 95 outputs, including 49 conferences after the independent SSDM 2010 addition.
+- WCPEC-9 conference buttons now link to the appropriate physical page of the archived official program (`urlType: official-program`), as recorded in `CONFERENCE_LINK_AUDIT.md`. The Publications list and both WCPEC-9 detail pages version their app script as `conference-presentations-20261201` so browser rendering retains the new fields with cached assets. Other detail-page script URLs and workflows are unchanged.
 
 ## Experience and Education logos — 23 October 2026
 

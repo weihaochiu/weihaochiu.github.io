@@ -75,9 +75,12 @@ class ConferencePublicationTests(unittest.TestCase):
         self.assertEqual((lma['acceptanceStatus'], lma['presentationType'], lma['abstractNumber']),
                          ('Accepted', 'Poster', '00145'))
         self.assertEqual(lma['presentingAuthor'], 'Wei-Hao Chiu')
+        known_statuses = {'sdse-2026-preheating-lma': 'Accepted',
+                          'wcpec-9-2026-green-solvents': 'Accepted',
+                          'wcpec-9-2026-pvdf-hfp-space-reliability': 'Presented'}
         for identity in IDENTIFIERS:
-            if identity != 'sdse-2026-preheating-lma':
-                self.assertEqual(self.records[identity]['conference']['acceptanceStatus'], '')
+            self.assertEqual(self.records[identity]['conference']['acceptanceStatus'],
+                             known_statuses.get(identity, ''))
         first = self.records['twiche-2023-csi-two-step']
         second = self.records['iedms-2023-csi-two-step']
         self.assertEqual(first['title'], second['title'])
@@ -88,6 +91,35 @@ class ConferencePublicationTests(unittest.TestCase):
         chinese_page = (ROOT / 'publications/fpg-2023-laser-crystallization.html').read_text(encoding='utf-8')
         self.assertIn('長庚大學化工與材料學系', chinese_page)
         self.assertEqual(self.records['sdse-2023-pentafulvalene-htm']['authors'][-1], 'Yan-Duo Lin')
+
+    def test_wcpec_posters_keep_event_dates_separate_and_render_verified_details(self):
+        from datetime import date
+        from html import unescape
+        expected = {'wcpec-9-2026-green-solvents': ('2026-11-16', '3-1-AP-02'),
+                    'wcpec-9-2026-pvdf-hfp-space-reliability': ('2026-11-17', '3-2-BP-02')}
+        wcpec = [row for row in self.rows if (row.get('conference') or {}).get('acronym') == 'WCPEC-9']
+        self.assertEqual({row['id'] for row in wcpec}, set(expected))
+        for row in wcpec:
+            with self.subTest(identity=row['id']):
+                conference = row['conference']
+                presentation_date, code = expected[row['id']]
+                self.assertEqual(conference['presentationType'], 'Poster')
+                self.assertEqual(conference['presentationDate'], presentation_date)
+                self.assertEqual(conference['presentationCode'], code)
+                self.assertLessEqual(date.fromisoformat(conference['startDate']), date.fromisoformat(presentation_date))
+                self.assertLessEqual(date.fromisoformat(presentation_date), date.fromisoformat(conference['endDate']))
+                self.assertEqual(row['date'], '2026-11-15')
+                self.assertEqual(conference['urlType'], 'official-program')
+                for path in [ROOT / 'publications.html', ROOT / 'publications' / (row['id'] + '.html')]:
+                    markup = unescape(path.read_text(encoding='utf-8'))
+                    self.assertIn('<strong>Presentation date:</strong> ' + presentation_date, markup)
+                    self.assertIn('<strong>Presentation code:</strong> ' + code, markup)
+                    self.assertIn('href="' + conference['url'] + '"', markup)
+                    self.assertIn('app.js?v=conference-presentations-20261201', markup)
+        self.assertEqual(self.records['wcpec-9-2026-green-solvents']['conference']['abstractNumber'], '')
+        own_poster = self.records['wcpec-9-2026-pvdf-hfp-space-reliability']['conference']
+        self.assertEqual(own_poster['abstractNumber'], 'PP0017')
+        self.assertEqual(own_poster['presentingAuthor'], 'Wei-Hao Chiu')
 
 
     def test_audited_conference_links_use_official_destinations_and_honest_labels(self):

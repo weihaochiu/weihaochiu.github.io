@@ -11,6 +11,7 @@ from build_news import main as build_news
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = 'https://weihaochiu.github.io'
 TODAY = date.today().isoformat()
+CONFERENCE_PRESENTATION_SCRIPT_VERSION = 'conference-presentations-20261201'
 EMAIL_LINKS = '<a href="mailto:weihao.chiu@gmail.com">Personal Email</a><a href="mailto:d000019005@cgu.edu.tw">CGU Email</a>'
 GA_TAG = '''<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G82XWMCJDE"></script>
@@ -223,7 +224,7 @@ def conference_info_html(p, prefix=''):
     if c.get(key): lines.append('<p lang="'+lang+'"><strong>'+title+':</strong> '+esc(c[key])+'</p>')
   if dates: lines.append('<p><strong>Conference dates:</strong> '+esc(dates)+'</p>')
   if c.get('location'): lines.append('<p>'+esc(c['location'])+'</p>')
-  for key,label in [('presentationType','Presentation'),('acceptanceStatus','Status'),('abstractNumber','Abstract no.'),('presentingAuthor','Presenting author')]:
+  for key,label in [('presentationType','Presentation'),('presentationDate','Presentation date'),('presentationCode','Presentation code'),('acceptanceStatus','Status'),('abstractNumber','Abstract no.'),('presentingAuthor','Presenting author')]:
     if c.get(key):lines.append('<p><strong>'+label+':</strong> '+esc(c[key])+'</p>')
   if c.get('websiteNote'):lines.append('<p>'+esc(c['websiteNote'])+'</p>')
   url_label={'organizer-page':'Official organizer page','official-program':'Official conference program (PDF)'}.get(c.get('urlType'),'Conference website')
@@ -546,7 +547,8 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
 
   if p.get('conference'):
     page=page.replace('../assets/css/styles.css','../assets/css/styles.css?v=conferences-20261023').replace('../assets/js/app.js?v=nav-news-20261023','../assets/js/app.js?v=conference-links-20261023')
-  page=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v=publication-attention-20261023-5', page)
+  script_version=CONFERENCE_PRESENTATION_SCRIPT_VERSION if (p.get('conference') or {}).get('acronym')=='WCPEC-9' else 'publication-attention-20261023-5'
+  page=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v='+script_version, page)
   return page
 
 def main():
@@ -596,7 +598,7 @@ def main():
   text=re.sub(r'\s*</head>', '\n</head>', text, count=1)
   citation_block = CITATION_META_START+'\n'+'\n'.join(citation_meta(p) for p in pubs)+'\n'+CITATION_META_END
   text=text.replace('</head>',citation_block+'\n'+schema+'\n</head>',1)
-  text=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v=publication-attention-20261023-5', text)
+  text=re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?', r'\1?v='+CONFERENCE_PRESENTATION_SCRIPT_VERSION, text)
   pubpath.write_text(text,encoding='utf-8')
   pdir=ROOT/'publications'; pdir.mkdir(exist_ok=True)
   for name in before_files:

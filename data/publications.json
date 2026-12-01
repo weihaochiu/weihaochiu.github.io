@@ -21582,12 +21582,14 @@
       "startDate": "2026-11-15",
       "endDate": "2026-11-20",
       "location": "Daejeon, South Korea",
-      "url": "https://www.pvsec.org/conference/future-conference.html",
+      "url": "https://www.pvsec.org/_userdata/Technical_program/Technical_program_WCPEC-9.pdf#page=90",
       "documentType": "conference-abstract",
-      "presentationType": "",
-      "acceptanceStatus": "",
+      "presentationType": "Poster",
+      "acceptanceStatus": "Accepted",
       "abstractNumber": "",
-      "urlType": "organizer-page"
+      "urlType": "official-program",
+      "presentationDate": "2026-11-16",
+      "presentationCode": "3-1-AP-02"
     },
     "analytics": {
       "coreJournalCount": false,
@@ -21868,12 +21870,15 @@
       "startDate": "2026-11-15",
       "endDate": "2026-11-20",
       "location": "Daejeon, South Korea",
-      "url": "https://www.pvsec.org/conference/future-conference.html",
+      "url": "https://www.pvsec.org/_userdata/Technical_program/Technical_program_WCPEC-9.pdf#page=105",
       "documentType": "conference-abstract",
-      "presentationType": "",
-      "acceptanceStatus": "",
-      "abstractNumber": "",
-      "urlType": "organizer-page"
+      "presentationType": "Poster",
+      "acceptanceStatus": "Presented",
+      "abstractNumber": "PP0017",
+      "urlType": "official-program",
+      "presentationDate": "2026-11-17",
+      "presentationCode": "3-2-BP-02",
+      "presentingAuthor": "Wei-Hao Chiu"
     },
     "analytics": {
       "coreJournalCount": false,
