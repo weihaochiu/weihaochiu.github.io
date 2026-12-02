@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:24:55Z",
+  "generatedAt": "2026-12-02T22:44:41Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 182,
-    "activeUsers": 97,
-    "sessions": 107,
-    "engagementRate": 0.2523364485981308
+    "pageViews": 217,
+    "activeUsers": 105,
+    "sessions": 117,
+    "engagementRate": 0.26495726495726496
   },
   "monthlyTrend": [
     {
@@ -39,34 +39,64 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 83,
-      "activeUsers": 11
+      "pageViews": 121,
+      "activeUsers": 20
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 67,
-      "activeUsers": 63
+      "pageViews": 74,
+      "activeUsers": 71
     },
     {
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
-      "pageViews": 22,
-      "activeUsers": 8
+      "pageViews": 25,
+      "activeUsers": 9
+    },
+    {
+      "title": "International Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/international-journals/",
+      "pageViews": 12,
+      "activeUsers": 2
     },
     {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
-      "pageViews": 8,
+      "pageViews": 11,
       "activeUsers": 5
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
+      "pageViews": 7,
+      "activeUsers": 7
+    },
+    {
+      "title": "News | Wei-Hao Chiu",
+      "path": "/news.html",
+      "pageViews": 7,
+      "activeUsers": 4
+    },
+    {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
       "pageViews": 6,
-      "activeUsers": 6
+      "activeUsers": 1
+    },
+    {
+      "title": "Research | Wei-Hao Chiu",
+      "path": "/research.html",
+      "pageViews": 6,
+      "activeUsers": 5
+    },
+    {
+      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
+      "path": "/index.html",
+      "pageViews": 6,
+      "activeUsers": 4
     },
     {
       "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
@@ -81,34 +111,10 @@
       "activeUsers": 3
     },
     {
-      "title": "News | Wei-Hao Chiu",
-      "path": "/news.html",
-      "pageViews": 5,
-      "activeUsers": 3
-    },
-    {
-      "title": "Research | Wei-Hao Chiu",
-      "path": "/research.html",
-      "pageViews": 5,
-      "activeUsers": 5
-    },
-    {
-      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
-      "path": "/index.html",
-      "pageViews": 5,
-      "activeUsers": 4
-    },
-    {
       "title": "Congratulations to the SDSE 2026 Poster Award Team! | Wei-Hao Chiu",
       "path": "/news/sdse-2026-poster-award.html",
       "pageViews": 4,
       "activeUsers": 4
-    },
-    {
-      "title": "International Journal Publications | Wei-Hao Chiu",
-      "path": "/publications/international-journals/",
-      "pageViews": 4,
-      "activeUsers": 1
     },
     {
       "title": "Performance and Stability of PVDF-HFP-Modified Perovskite Solar Cells under Space-Relevant Coupled Vacuum, Illumination, and Thermal Stress | Wei-Hao Chiu",
@@ -127,29 +133,18 @@
       "path": "/news/wcpec-9-2026-poster-presentations.html",
       "pageViews": 4,
       "activeUsers": 3
-    },
-    {
-      "title": "Two posters at WCPEC-9 in Daejeon | Wei-Hao Chiu",
-      "path": "/news/wcpec-9-2026-poster-presentations.html",
-      "pageViews": 4,
-      "activeUsers": 2
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 99,
-      "activeUsers": 91
+      "sessions": 109,
+      "activeUsers": 98
     },
     {
       "channel": "Organic Search",
       "sessions": 6,
-      "activeUsers": 4
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": 5,
-      "activeUsers": 3
+      "activeUsers": 5
     },
     {
       "channel": "AI Assistant",
@@ -166,26 +161,20 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 99,
-      "activeUsers": 91
+      "sessions": 109,
+      "activeUsers": 98
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 5,
+      "source": "bing",
+      "medium": "organic",
+      "sessions": 3,
       "activeUsers": 3
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 3,
-      "activeUsers": 1
-    },
-    {
-      "source": "bing",
-      "medium": "organic",
       "sessions": 2,
-      "activeUsers": 2
+      "activeUsers": 1
     },
     {
       "source": "cgu.edu.tw",
@@ -209,13 +198,13 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 29,
-      "pageViews": 30
+      "activeUsers": 34,
+      "pageViews": 36
     },
     {
       "country": "Taiwan",
-      "activeUsers": 15,
-      "pageViews": 96
+      "activeUsers": 14,
+      "pageViews": 121
     },
     {
       "country": "China",
@@ -248,17 +237,17 @@
       "pageViews": 4
     },
     {
+      "country": "Hong Kong",
+      "activeUsers": 3,
+      "pageViews": 3
+    },
+    {
       "country": "Mexico",
       "activeUsers": 3,
       "pageViews": 3
     },
     {
       "country": "Bangladesh",
-      "activeUsers": 2,
-      "pageViews": 2
-    },
-    {
-      "country": "Hong Kong",
       "activeUsers": 2,
       "pageViews": 2
     },
@@ -286,7 +275,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 92
+      "activeUsers": 100
     },
     {
       "device": "mobile",
@@ -300,7 +289,7 @@
     },
     {
       "eventName": "patent_click",
-      "eventCount": 4
+      "eventCount": 6
     }
   ]
 }
