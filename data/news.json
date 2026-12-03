@@ -122,5 +122,120 @@
         "url": "https://www.pvsec.org/_userdata/Technical_program/Technical_program_WCPEC-9.pdf"
       }
     ]
+  },
+  {
+    "id": "nstc-2025-energy-research-meeting",
+    "sortDate": "2025-12-05",
+    "dateLabel": "5 December 2025 · Event date",
+    "title": "At the NSTC energy research meeting in Hsinchu",
+    "summary": "I joined Profs. Kun-Mu Lee and Yu-Ching Huang and our FMRG colleagues at National Yang Ming Chiao Tung University for the 2025 NSTC energy research results meeting.",
+    "paragraphs": [
+      "I joined Profs. Kun-Mu Lee and Yu-Ching Huang and our Frontier Materials Research Group (FMRG) colleagues at National Yang Ming Chiao Tung University in Hsinchu on 5 December 2025 for the NSTC energy research results meeting (國科會工程處114年度能源學門成果發表會).",
+      "Congratulations to 陳彥璋 and his advisor, Prof. Ming-Chung Wu, on the undergraduate research recognition reported at the meeting (114年度能源學門－大專生傑出創作獎)."
+    ],
+    "sources": [
+      {
+        "label": "FMRG participation report and photographs · 5 December 2025",
+        "url": "https://www.frontiergroup.tw/photo-2025"
+      }
+    ],
+    "image": {
+      "src": "assets/images/news/nstc-2025-energy-group.webp",
+      "full": "assets/images/news/nstc-2025-energy-group-full.jpg",
+      "width": 1000,
+      "height": 750,
+      "alt": "Four participants at the Chang Gung University research booth during the 2025 NSTC energy research meeting.",
+      "caption": "At the Chang Gung University research booth, National Yang Ming Chiao Tung University, Hsinchu · 5 December 2025. Photo: FMRG.",
+      "thumbnail": "assets/images/news/nstc-2025-energy-group-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 210
+    },
+    "additionalImages": [
+      {
+        "src": "assets/images/news/nstc-2025-energy-booth.webp",
+        "full": "assets/images/news/nstc-2025-energy-booth-full.jpg",
+        "width": 1000,
+        "height": 750,
+        "alt": "Five participants standing in front of the Chang Gung University research booth.",
+        "caption": "Participants at the 2025 NSTC energy research results meeting in Hsinchu. Photo: FMRG."
+      }
+    ]
+  },
+  {
+    "id": "chemcomm-2023-inside-front-cover",
+    "sortDate": "2023-12-14",
+    "dateLabel": "14 December 2023 · FMRG announcement date",
+    "title": "ChemComm inside front cover for our perovskite study",
+    "summary": "Our study of fluorinated cyclopentadithiophene-based hole-transport materials for perovskite solar cells was selected for the inside front cover of Chemical Communications.",
+    "paragraphs": [
+      "Our paper, “Fluorination on cyclopentadithiophene-based hole-transport material for high-performance perovskite solar cells,” was selected for the inside front cover of Chemical Communications. Congratulations to our collaborators!",
+      "The corresponding authors are Kun-Mu Lee, Hsiao-Chi Hsieh, Shih-I Lu and Yan-Duo Lin.",
+      "FMRG announced the cover selection on 14 December 2023."
+    ],
+    "relatedPublications": [
+      "10.1039/d3cc04699k"
+    ],
+    "sources": [
+      {
+        "label": "FMRG cover-selection announcement · 14 December 2023",
+        "url": "https://www.frontiergroup.tw/news"
+      },
+      {
+        "label": "FMRG publication list identifying the article and its inside front cover selection",
+        "url": "https://www.frontiergroup.tw/prof-lee-2023"
+      }
+    ],
+    "image": {
+      "src": "assets/images/news/chemcomm-2023-inside-front-cover.webp",
+      "full": "assets/images/news/chemcomm-2023-inside-front-cover-full.jpg",
+      "width": 764,
+      "height": 1000,
+      "alt": "ChemComm inside front cover artwork with molecular structures and a photovoltaic panel.",
+      "caption": "Inside front cover of Chemical Communications, announced by FMRG on 14 December 2023. Cover artwork: Royal Society of Chemistry; image source: FMRG.",
+      "thumbnail": "assets/images/news/chemcomm-2023-inside-front-cover-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 367
+    }
+  },
+  {
+    "id": "sdse-2024-fmrg-participation",
+    "sortDate": "2024-10-18",
+    "dateLabel": "16–18 October 2024 · Conference dates",
+    "title": "With FMRG at SDSE 2024",
+    "summary": "I joined the FMRG team at Ming Chi University of Technology for SDSE 2024, where we shared our recent research on photovoltaic materials.",
+    "paragraphs": [
+      "I joined Profs. Ming-Chung Wu, Kun-Mu Lee and Yu-Ching Huang and our Frontier Materials Research Group (FMRG) colleagues at the 2nd International Conference on Smart Devices and Sustainable Energy (SDSE 2024), held at Ming Chi University of Technology in New Taipei City from 16 to 18 October 2024.",
+      "Our contributions included a study of rapid laser annealing of Cu-doped NiOx for perovskite solar cells."
+    ],
+    "relatedPublications": [
+      "sdse-2024-laser-cu-niox"
+    ],
+    "sources": [
+      {
+        "label": "FMRG participation report and photographs · 16–18 October 2024",
+        "url": "https://www.frontiergroup.tw/photo-2024"
+      }
+    ],
+    "image": {
+      "src": "assets/images/news/sdse-2024-group.webp",
+      "full": "assets/images/news/sdse-2024-group-full.jpg",
+      "width": 1000,
+      "height": 563,
+      "alt": "Participants beside the SDSE 2024 banner outside the conference venue.",
+      "caption": "At SDSE 2024, Ming Chi University of Technology. Conference dates: 16–18 October 2024. Photo: FMRG.",
+      "thumbnail": "assets/images/news/sdse-2024-group-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 158
+    },
+    "additionalImages": [
+      {
+        "src": "assets/images/news/sdse-2024-conference.webp",
+        "full": "assets/images/news/sdse-2024-conference-full.jpg",
+        "width": 1000,
+        "height": 563,
+        "alt": "SDSE 2024 conference group photograph with a sustainable energy banner.",
+        "caption": "Conference group photograph at SDSE 2024. Photo: FMRG."
+      }
+    ]
   }
 ]
