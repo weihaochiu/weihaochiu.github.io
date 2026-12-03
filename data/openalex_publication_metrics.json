@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-01T19:26:42Z",
+  "lastSuccessfulUpdate": "2026-12-03T00:36:48Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -57,7 +57,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
     },
     "10.1016/j.jpowsour.2025.239216": {
       "status": "verified",
@@ -105,8 +105,8 @@
       "openAlexId": "W4411847970",
       "url": "https://openalex.org/W4411847970",
       "citationCount": 8,
-      "fwci": 0.3192,
-      "citationPercentile": 0.26818906,
+      "fwci": 0.3233,
+      "citationPercentile": 0.27159905,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
@@ -131,11 +131,11 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3348,
-      "citationPercentile": 0.42289265,
+      "fwci": 0.3354,
+      "citationPercentile": 0.42256516,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
+      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
     },
     "10.1002/advs.202410666": {
       "status": "verified",
@@ -270,15 +270,15 @@
     "10.1016/j.cej.2022.139926": {
       "status": "verified",
       "doi": "10.1016/j.cej.2022.139926",
-      "title": "Facile Synthesis of Spiro-Core-Based Hole-Transporting Material for High-Performance and Stable Perovskite Solar Cells",
+      "title": "Facile synthesis of spiro-core-based hole-transporting material for high-performance and stable perovskite solar cells",
       "openAlexId": "W4308038509",
       "url": "https://openalex.org/W4308038509",
       "citationCount": 36,
-      "fwci": 1.8374,
-      "citationPercentile": 0.8507214,
+      "fwci": 1.847,
+      "citationPercentile": 0.85140698,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
     },
     "10.3390/nano12152651": {
       "status": "verified",
@@ -482,11 +482,11 @@
       "openAlexId": "W2055166593",
       "url": "https://openalex.org/W2055166593",
       "citationCount": 292,
-      "fwci": 11.3918,
-      "citationPercentile": 0.98977983,
-      "isTop1Percent": false,
+      "fwci": 11.5616,
+      "citationPercentile": 0.99014698,
+      "isTop1Percent": true,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
     },
     "10.1016/j.optcom.2004.10.003": {
       "status": "verified",
@@ -495,8 +495,8 @@
       "openAlexId": "W2022329244",
       "url": "https://openalex.org/W2022329244",
       "citationCount": 7,
-      "fwci": 0.2751,
-      "citationPercentile": 0.58562549,
+      "fwci": 0.2754,
+      "citationPercentile": 0.58561322,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-11-16T12:05:36.265796"
