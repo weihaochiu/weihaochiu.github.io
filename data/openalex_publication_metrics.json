@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-03T00:36:48Z",
+  "lastSuccessfulUpdate": "2026-12-04T03:16:15Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -131,11 +131,11 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3354,
-      "citationPercentile": 0.42256516,
+      "fwci": 0.3342,
+      "citationPercentile": 0.42171049,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
+      "openAlexUpdatedDate": "2026-12-03T09:09:56.398399"
     },
     "10.1002/advs.202410666": {
       "status": "verified",
@@ -235,11 +235,11 @@
       "openAlexId": "W4386592311",
       "url": "https://openalex.org/W4386592311",
       "citationCount": 1,
-      "fwci": 0.0662,
-      "citationPercentile": 0.21393475,
+      "fwci": 0.0664,
+      "citationPercentile": 0.21334372,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-20T13:11:24.684918"
+      "openAlexUpdatedDate": "2026-12-03T09:09:56.398399"
     },
     "10.1016/j.orgel.2023.106847": {
       "status": "verified",
@@ -325,12 +325,12 @@
       "title": "Microstructure and Biological Properties of Electrospun In Situ Polymerization of Polycaprolactone-Graft-Polyacrylic Acid Nanofibers and Its Composite Nanofiber Dressings",
       "openAlexId": "W4200568401",
       "url": "https://openalex.org/W4200568401",
-      "citationCount": 19,
-      "fwci": 0.9239,
-      "citationPercentile": 0.63203845,
+      "citationCount": 20,
+      "fwci": 0.9897,
+      "citationPercentile": 0.65460672,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
+      "openAlexUpdatedDate": "2026-12-03T09:09:56.398399"
     },
     "10.3390/nano11082125": {
       "status": "verified",
