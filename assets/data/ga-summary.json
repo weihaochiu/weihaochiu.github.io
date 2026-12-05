@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T02:00:11Z",
+  "generatedAt": "2026-12-05T09:06:54Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
@@ -9,7 +9,7 @@
     "pageViews": 269,
     "activeUsers": 117,
     "sessions": 133,
-    "engagementRate": 0.2631578947368421
+    "engagementRate": 0.2706766917293233
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 176,
-      "activeUsers": 33
+      "pageViews": 181,
+      "activeUsers": 38
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 79,
-      "activeUsers": 77
+      "pageViews": 82,
+      "activeUsers": 80
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -75,16 +75,16 @@
       "activeUsers": 5
     },
     {
+      "title": "About | Wei-Hao Chiu",
+      "path": "/about.html",
+      "pageViews": 9,
+      "activeUsers": 8
+    },
+    {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
       "path": "/publications/10-1002-advs-77623.html",
       "pageViews": 9,
       "activeUsers": 9
-    },
-    {
-      "title": "About | Wei-Hao Chiu",
-      "path": "/about.html",
-      "pageViews": 8,
-      "activeUsers": 7
     },
     {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
@@ -99,6 +99,12 @@
       "activeUsers": 2
     },
     {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
+      "pageViews": 7,
+      "activeUsers": 2
+    },
+    {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/index.html",
       "pageViews": 7,
@@ -109,12 +115,6 @@
       "path": "/news/sdse-2024-fmrg-participation.html",
       "pageViews": 7,
       "activeUsers": 2
-    },
-    {
-      "title": "Conference Publications | Wei-Hao Chiu",
-      "path": "/publications/conferences/",
-      "pageViews": 6,
-      "activeUsers": 1
     },
     {
       "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
@@ -187,8 +187,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 42,
-      "pageViews": 44
+      "activeUsers": 37,
+      "pageViews": 39
     },
     {
       "country": "Taiwan",
@@ -197,13 +197,13 @@
     },
     {
       "country": "China",
-      "activeUsers": 7,
-      "pageViews": 7
+      "activeUsers": 9,
+      "pageViews": 9
     },
     {
       "country": "Brazil",
-      "activeUsers": 6,
-      "pageViews": 6
+      "activeUsers": 7,
+      "pageViews": 7
     },
     {
       "country": "India",
@@ -236,7 +236,17 @@
       "pageViews": 3
     },
     {
+      "country": "Thailand",
+      "activeUsers": 3,
+      "pageViews": 3
+    },
+    {
       "country": "Bangladesh",
+      "activeUsers": 2,
+      "pageViews": 2
+    },
+    {
+      "country": "Colombia",
       "activeUsers": 2,
       "pageViews": 2
     },
@@ -247,16 +257,6 @@
     },
     {
       "country": "Spain",
-      "activeUsers": 2,
-      "pageViews": 2
-    },
-    {
-      "country": "Thailand",
-      "activeUsers": 2,
-      "pageViews": 2
-    },
-    {
-      "country": "Türkiye",
       "activeUsers": 2,
       "pageViews": 2
     }
