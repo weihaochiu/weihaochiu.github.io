@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:06:54Z",
+  "generatedAt": "2026-12-06T08:53:14Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 269,
-    "activeUsers": 117,
-    "sessions": 133,
-    "engagementRate": 0.2706766917293233
+    "pageViews": 273,
+    "activeUsers": 121,
+    "sessions": 137,
+    "engagementRate": 0.26277372262773724
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 181,
-      "activeUsers": 38
+      "pageViews": 186,
+      "activeUsers": 43
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 82,
-      "activeUsers": 80
+      "pageViews": 86,
+      "activeUsers": 84
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -71,8 +71,8 @@
     {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
-      "pageViews": 11,
-      "activeUsers": 5
+      "pageViews": 10,
+      "activeUsers": 4
     },
     {
       "title": "About | Wei-Hao Chiu",
@@ -138,13 +138,13 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 126,
-      "activeUsers": 110
+      "sessions": 131,
+      "activeUsers": 115
     },
     {
       "channel": "Organic Search",
-      "sessions": 6,
-      "activeUsers": 6
+      "sessions": 5,
+      "activeUsers": 5
     },
     {
       "channel": "AI Assistant",
@@ -156,8 +156,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 126,
-      "activeUsers": 110
+      "sessions": 131,
+      "activeUsers": 115
     },
     {
       "source": "bing",
@@ -176,34 +176,28 @@
       "medium": "referral",
       "sessions": 1,
       "activeUsers": 1
-    },
-    {
-      "source": "google",
-      "medium": "organic",
-      "sessions": 1,
-      "activeUsers": 1
     }
   ],
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 37,
-      "pageViews": 39
+      "activeUsers": 38,
+      "pageViews": 40
     },
     {
       "country": "Taiwan",
-      "activeUsers": 14,
-      "pageViews": 162
+      "activeUsers": 13,
+      "pageViews": 161
     },
     {
       "country": "China",
-      "activeUsers": 9,
-      "pageViews": 9
+      "activeUsers": 10,
+      "pageViews": 10
     },
     {
       "country": "Brazil",
-      "activeUsers": 7,
-      "pageViews": 7
+      "activeUsers": 9,
+      "pageViews": 9
     },
     {
       "country": "India",
@@ -264,7 +258,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 112
+      "activeUsers": 116
     },
     {
       "device": "mobile",
