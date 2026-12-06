@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-05T10:50:15Z",
+  "lastSuccessfulUpdate": "2026-12-06T10:29:42Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -18,7 +18,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.cej.2026.177494": {
       "status": "verified",
@@ -31,7 +31,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.mtener.2026.102359": {
       "status": "verified",
@@ -44,7 +44,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.solener.2026.114430": {
       "status": "verified",
@@ -57,7 +57,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-02T15:51:56.393564"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.jpowsour.2025.239216": {
       "status": "verified",
@@ -66,11 +66,11 @@
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
       "citationCount": 6,
-      "fwci": 5.9596,
-      "citationPercentile": 0.9591487,
+      "fwci": 5.9058,
+      "citationPercentile": 0.95871607,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-11-30T10:53:49.223530"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.solmat.2025.114015": {
       "status": "verified",
@@ -79,11 +79,11 @@
       "openAlexId": "W4415443362",
       "url": "https://openalex.org/W4415443362",
       "citationCount": 13,
-      "fwci": 2.1763,
-      "citationPercentile": 0.8755061,
+      "fwci": 2.1508,
+      "citationPercentile": 0.87363902,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1002/asia.70245": {
       "status": "verified",
@@ -96,7 +96,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.seppur.2025.134157": {
       "status": "verified",
@@ -104,12 +104,12 @@
       "title": "MOF- & COF-integrated composite separators/membranes: innovations for sustainable and high-performance redox flow batteries",
       "openAlexId": "W4411847970",
       "url": "https://openalex.org/W4411847970",
-      "citationCount": 8,
-      "fwci": 0.3233,
-      "citationPercentile": 0.27159905,
+      "citationCount": 9,
+      "fwci": 0.3595,
+      "citationPercentile": 0.30493916,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-01T09:48:08.866793"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1002/solr.202500538": {
       "status": "verified",
@@ -118,8 +118,8 @@
       "openAlexId": "W4415028078",
       "url": "https://openalex.org/W4415028078",
       "citationCount": 2,
-      "fwci": 0.3348,
-      "citationPercentile": 0.42289265,
+      "fwci": 0.3309,
+      "citationPercentile": 0.41873617,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
@@ -131,11 +131,11 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3342,
-      "citationPercentile": 0.42171049,
+      "fwci": 0.3309,
+      "citationPercentile": 0.41873617,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-03T09:09:56.398399"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1002/advs.202410666": {
       "status": "verified",
@@ -157,11 +157,11 @@
       "openAlexId": "W4402883453",
       "url": "https://openalex.org/W4402883453",
       "citationCount": 13,
-      "fwci": 1.1337,
-      "citationPercentile": 0.74106041,
+      "fwci": 1.1285,
+      "citationPercentile": 0.73962606,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-26T09:34:50.682384"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.cej.2024.153974": {
       "status": "verified",
@@ -170,11 +170,11 @@
       "openAlexId": "W4400613411",
       "url": "https://openalex.org/W4400613411",
       "citationCount": 16,
-      "fwci": 1.3953,
-      "citationPercentile": 0.7922332,
+      "fwci": 1.3889,
+      "citationPercentile": 0.79105325,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.jece.2023.111741": {
       "status": "verified",
@@ -183,11 +183,11 @@
       "openAlexId": "W4389856655",
       "url": "https://openalex.org/W4389856655",
       "citationCount": 3,
-      "fwci": 0.2374,
-      "citationPercentile": 0.31976113,
+      "fwci": 0.2363,
+      "citationPercentile": 0.31782694,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1002/solr.202300988": {
       "status": "verified",
@@ -221,12 +221,12 @@
       "title": "Ladder-type dihydronaphtho[1,2,3,4-rst]pentaphene as building block to construct hole-transporting materials for perovskite solar cells",
       "openAlexId": "W4385773304",
       "url": "https://openalex.org/W4385773304",
-      "citationCount": 11,
-      "fwci": 0.7287,
-      "citationPercentile": 0.62698506,
+      "citationCount": 10,
+      "fwci": 0.6612,
+      "citationPercentile": 0.59891737,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-26T09:34:50.682384"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1002/asia.202300681": {
       "status": "verified",
@@ -287,11 +287,11 @@
       "openAlexId": "W4289524742",
       "url": "https://openalex.org/W4289524742",
       "citationCount": 12,
-      "fwci": 0.7218,
-      "citationPercentile": 0.61860867,
+      "fwci": 0.7242,
+      "citationPercentile": 0.61892981,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.3390/polym14081580": {
       "status": "verified",
@@ -300,11 +300,11 @@
       "openAlexId": "W4224023899",
       "url": "https://openalex.org/W4224023899",
       "citationCount": 4,
-      "fwci": 0.1969,
-      "citationPercentile": 0.31545309,
+      "fwci": 0.1975,
+      "citationPercentile": 0.3154167,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.cej.2021.131609": {
       "status": "verified",
@@ -326,11 +326,11 @@
       "openAlexId": "W4200568401",
       "url": "https://openalex.org/W4200568401",
       "citationCount": 20,
-      "fwci": 0.9897,
-      "citationPercentile": 0.65460672,
+      "fwci": 0.9889,
+      "citationPercentile": 0.65432208,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-03T09:09:56.398399"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.3390/nano11082125": {
       "status": "verified",
@@ -339,11 +339,11 @@
       "openAlexId": "W3195032786",
       "url": "https://openalex.org/W3195032786",
       "citationCount": 13,
-      "fwci": 0.337,
-      "citationPercentile": 0.42177561,
+      "fwci": 0.3382,
+      "citationPercentile": 0.42179545,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.3390/nano11061607": {
       "status": "verified",
@@ -352,11 +352,11 @@
       "openAlexId": "W3174093177",
       "url": "https://openalex.org/W3174093177",
       "citationCount": 9,
-      "fwci": 0.4877,
-      "citationPercentile": 0.52841446,
+      "fwci": 0.4895,
+      "citationPercentile": 0.5288066,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-22T12:46:00.618207"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.1016/j.jpowsour.2012.12.094": {
       "status": "verified",
@@ -533,7 +533,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
+      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
     },
     "10.7567/ssdm.2010.p-14-13": {
       "status": "verified",
