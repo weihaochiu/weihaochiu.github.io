@@ -2,14 +2,14 @@
   "schemaVersion": 3,
   "source": "OpenAlex Works API",
   "status": "partial",
-  "lastSuccessfulUpdate": "2026-11-30T14:51:19.937681Z",
-  "workCount": 40,
+  "lastSuccessfulUpdate": "2026-12-07T14:36:01.989425Z",
+  "workCount": 41,
   "missingPublicationYearCount": 0,
-  "totalCitationsFromPublicationMetrics": 1099,
-  "rawTotalCitationsFromHistory": 1082,
-  "totalCitationsIncludedInAnnualChart": 1077,
-  "rawValidationDifference": -17,
-  "unassignedCitationCount": 17,
+  "totalCitationsFromPublicationMetrics": 1102,
+  "rawTotalCitationsFromHistory": 1087,
+  "totalCitationsIncludedInAnnualChart": 1082,
+  "rawValidationDifference": -15,
+  "unassignedCitationCount": 15,
   "excludedInvalidCitationCount": 5,
   "excludedInvalidCitations": [
     {
@@ -33,7 +33,7 @@
     {
       "citedWorkId": "W4308038509",
       "doi": "10.1016/j.cej.2022.139926",
-      "title": "Facile Synthesis of Spiro-Core-Based Hole-Transporting Material for High-Performance and Stable Perovskite Solar Cells",
+      "title": "Facile synthesis of spiro-core-based hole-transporting material for high-performance and stable perovskite solar cells",
       "reason": "citation_year_before_cited_publication_year",
       "citationYear": 2022,
       "publicationYear": 2023,
@@ -88,7 +88,7 @@
     },
     {
       "year": 2016,
-      "citations": 53
+      "citations": 54
     },
     {
       "year": 2017,
@@ -112,7 +112,7 @@
     },
     {
       "year": 2022,
-      "citations": 43
+      "citations": 45
     },
     {
       "year": 2023,
@@ -120,7 +120,7 @@
     },
     {
       "year": 2024,
-      "citations": 77
+      "citations": 78
     },
     {
       "year": 2025,
@@ -128,7 +128,7 @@
     },
     {
       "year": 2026,
-      "citations": 98
+      "citations": 99
     }
   ],
   "works": {
@@ -387,7 +387,7 @@
           "volume": "94",
           "issue": "",
           "pages": "106854",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W3004759766",
@@ -430,7 +430,7 @@
           "volume": "125",
           "issue": "12",
           "pages": "836",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2892146334",
@@ -668,7 +668,7 @@
           "volume": "59",
           "issue": "",
           "pages": "1-40",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1500987077",
@@ -931,7 +931,7 @@
           "volume": "2",
           "issue": "2",
           "pages": "174-189",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1593460485",
@@ -1172,7 +1172,7 @@
           "publicationDate": "2008-07-09",
           "volume": "47",
           "issue": "20",
-          "pages": "3651",
+          "pages": "3651-3657",
           "type": "article"
         },
         {
@@ -1358,7 +1358,7 @@
           "volume": "186",
           "issue": "",
           "pages": "108317",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W3176488796",
@@ -1468,7 +1468,7 @@
           "volume": "21",
           "issue": "6",
           "pages": "631-651",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2564402879",
@@ -1485,7 +1485,7 @@
           "volume": "70",
           "issue": "",
           "pages": "920-935",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2560462132",
@@ -1764,7 +1764,7 @@
           "volume": "55",
           "issue": "",
           "pages": "100586",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W3127298791",
@@ -1928,7 +1928,7 @@
           "volume": "20",
           "issue": "5",
           "pages": "267-283",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2575085660",
@@ -2132,7 +2132,7 @@
             "Maria Zaharescu",
             "Mihai Anastasescu",
             "Madalina Nicolescu",
-            "M. Stoica",
+            "Mariana Stoica",
             "Hermine Stroescu",
             "M. Gärtner",
             "Octavian Buiu",
@@ -2588,7 +2588,7 @@
         },
         {
           "year": 2024,
-          "citations": 1
+          "citations": 2
         },
         {
           "year": 2025,
@@ -2646,20 +2646,20 @@
         },
         {
           "year": 2024,
-          "citations": 1
+          "citations": 2
         },
         {
           "year": 2025,
           "citations": 2
         }
       ],
-      "historyTotal": 79,
-      "rawHistoryTotal": 79,
+      "historyTotal": 80,
+      "rawHistoryTotal": 80,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
-      "unassignedCitationCount": 3,
-      "citingWorkCount": 79,
-      "citingArticlesWithDoiCount": 75,
+      "unassignedCitationCount": 2,
+      "citingWorkCount": 80,
+      "citingArticlesWithDoiCount": 76,
       "citingArticlesWithDoi": [
         {
           "openAlexId": "W4412012900",
@@ -2700,6 +2700,23 @@
           "issue": "6",
           "pages": "1245-1254",
           "type": "article"
+        },
+        {
+          "openAlexId": "W4390682278",
+          "doi": "10.1016/b978-0-323-93940-9.00121-3",
+          "doiUrl": "https://doi.org/10.1016/b978-0-323-93940-9.00121-3",
+          "title": "Flexible Polymer Dye-Sensitized Solar Cells",
+          "authors": [
+            "Duraisamy Kumaresan",
+            "Geetha Nagarajan"
+          ],
+          "journal": "Elsevier eBooks",
+          "publicationYear": 2024,
+          "publicationDate": "2024-01-01",
+          "volume": "",
+          "issue": "",
+          "pages": "881-902",
+          "type": "reference-entry"
         },
         {
           "openAlexId": "W4318189584",
@@ -2956,7 +2973,7 @@
           "doiUrl": "https://doi.org/10.1088/2058-8585/ab02c4",
           "title": "Optimizing room temperature binder free TiO 2 paste for high efficiency flexible polymer dye sensitized solar cells",
           "authors": [
-            "D Kishore Kumar",
+            "D. Kishore Kumar",
             "Min-Hung Hsu",
             "Aruna Ivaturi",
             "Baixin Chen",
@@ -3337,7 +3354,7 @@
           "volume": "59",
           "issue": "",
           "pages": "1-40",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1682474411",
@@ -3724,7 +3741,7 @@
           "publicationDate": "2014-01-01",
           "volume": "4",
           "issue": "15",
-          "pages": "7805",
+          "pages": "7805-7810",
           "type": "article"
         },
         {
@@ -3944,7 +3961,7 @@
           "publicationDate": "2013-01-01",
           "volume": "3",
           "issue": "15",
-          "pages": "4976",
+          "pages": "4976-4984",
           "type": "article"
         },
         {
@@ -3984,7 +4001,7 @@
           "volume": "2",
           "issue": "2",
           "pages": "174-189",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2022978331",
@@ -4137,7 +4154,7 @@
           "publicationDate": "2012-01-01",
           "volume": "2",
           "issue": "18",
-          "pages": "7074",
+          "pages": "7074-7080",
           "type": "article"
         },
         {
@@ -4216,7 +4233,7 @@
         },
         {
           "year": 2016,
-          "citations": 20
+          "citations": 21
         },
         {
           "year": 2017,
@@ -4294,7 +4311,7 @@
         },
         {
           "year": 2016,
-          "citations": 20
+          "citations": 21
         },
         {
           "year": 2017,
@@ -4337,8 +4354,8 @@
           "citations": 2
         }
       ],
-      "historyTotal": 284,
-      "rawHistoryTotal": 285,
+      "historyTotal": 285,
+      "rawHistoryTotal": 286,
       "excludedInvalidCitationCount": 1,
       "excludedInvalidCitations": [
         {
@@ -4348,9 +4365,9 @@
           "citations": 1
         }
       ],
-      "unassignedCitationCount": 7,
-      "citingWorkCount": 285,
-      "citingArticlesWithDoiCount": 273,
+      "unassignedCitationCount": 6,
+      "citingWorkCount": 286,
+      "citingArticlesWithDoiCount": 274,
       "citingArticlesWithDoi": [
         {
           "openAlexId": "W7213267293",
@@ -4515,7 +4532,7 @@
           "volume": "515",
           "issue": "",
           "pages": "215942",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4396223017",
@@ -4723,7 +4740,7 @@
           "openAlexId": "W4284993053",
           "doi": "10.1016/j.optmat.2022.112691",
           "doiUrl": "https://doi.org/10.1016/j.optmat.2022.112691",
-          "title": "Fabrication and Photoanode Performance of Zno Nanoflowers in Zno-Based Dye-Sensitized Solar Cells",
+          "title": "Fabrication and photoanode performance of ZnO nanoflowers in ZnO-based dye-sensitized solar cells",
           "authors": [
             "Mustafa Biçer",
             "Muharrem Gökçen",
@@ -4926,7 +4943,7 @@
           "volume": "134",
           "issue": "",
           "pages": "110249",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W3026777518",
@@ -5303,7 +5320,7 @@
           "volume": "44",
           "issue": "3",
           "pages": "239-263",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2892211468",
@@ -5835,6 +5852,26 @@
           "type": "article"
         },
         {
+          "openAlexId": "W2520444745",
+          "doi": "10.1002/9781119951438.eibc2455",
+          "doiUrl": "https://doi.org/10.1002/9781119951438.eibc2455",
+          "title": "Anisotropic 3D Colloidal Quantum Nanostructures",
+          "authors": [
+            "Joseph Edward Govan",
+            "Igor G. Spiridonov",
+            "Федоров Анатолий Валентинович",
+            "Alexander V. Baranov",
+            "Yurii K. Gun’ko"
+          ],
+          "journal": "Wiley eBooks",
+          "publicationYear": 2016,
+          "publicationDate": "2016-06-15",
+          "volume": "",
+          "issue": "",
+          "pages": "1-24",
+          "type": "reference-entry"
+        },
+        {
           "openAlexId": "W2408828443",
           "doi": "10.1021/acssuschemeng.6b00444",
           "doiUrl": "https://doi.org/10.1021/acssuschemeng.6b00444",
@@ -5980,7 +6017,7 @@
           "volume": "59",
           "issue": "",
           "pages": "726-737",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2230087322",
@@ -7132,7 +7169,7 @@
           "volume": "31",
           "issue": "",
           "pages": "149-157",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2019968336",
@@ -7151,7 +7188,7 @@
           "publicationDate": "2013-11-28",
           "volume": "4",
           "issue": "15",
-          "pages": "7454",
+          "pages": "7454-7460",
           "type": "article"
         },
         {
@@ -7210,7 +7247,7 @@
           "publicationDate": "2013-10-07",
           "volume": "5",
           "issue": "19",
-          "pages": "9001",
+          "pages": "9001-9009",
           "type": "article"
         },
         {
@@ -7258,7 +7295,7 @@
             "T Wang",
             "Jian Kong",
             "Y Zhou",
-            "Q Yu",
+            "Qin-Kun Yu",
             "Yuning Ye"
           ],
           "journal": "Advances in Applied Ceramics Structural Functional and Bioceramics",
@@ -7380,7 +7417,7 @@
           "volume": "2",
           "issue": "6",
           "pages": "1354-1372",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1988166538",
@@ -7397,7 +7434,7 @@
           "publicationDate": "2013-06-28",
           "volume": "15",
           "issue": "24",
-          "pages": "9516",
+          "pages": "9516-9522",
           "type": "article"
         },
         {
@@ -7437,7 +7474,7 @@
           "volume": "23",
           "issue": "3",
           "pages": "273-285",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2094069238",
@@ -7558,7 +7595,7 @@
           "publicationDate": "2013-04-21",
           "volume": "5",
           "issue": "8",
-          "pages": "3481",
+          "pages": "3481-3485",
           "type": "article"
         },
         {
@@ -7776,7 +7813,7 @@
           "publicationDate": "2013-01-01",
           "volume": "3",
           "issue": "25",
-          "pages": "9994",
+          "pages": "9994-10000",
           "type": "article"
         },
         {
@@ -7793,7 +7830,7 @@
           "publicationDate": "2013-01-01",
           "volume": "3",
           "issue": "22",
-          "pages": "8480",
+          "pages": "8480-8488",
           "type": "article"
         },
         {
@@ -7827,7 +7864,7 @@
           "publicationDate": "2013-01-01",
           "volume": "1",
           "issue": "15",
-          "pages": "4826",
+          "pages": "4826-4835",
           "type": "article"
         },
         {
@@ -7884,7 +7921,7 @@
           "publicationDate": "2013-01-01",
           "volume": "15",
           "issue": "27",
-          "pages": "5398",
+          "pages": "5398-5402",
           "type": "article"
         },
         {
@@ -7987,7 +8024,7 @@
           "publicationDate": "2012-12-20",
           "volume": "3",
           "issue": "9",
-          "pages": "2910",
+          "pages": "2910-2916",
           "type": "article"
         },
         {
@@ -8022,7 +8059,7 @@
           "publicationDate": "2012-12-06",
           "volume": "15",
           "issue": "6",
-          "pages": "2109",
+          "pages": "2109-2116",
           "type": "article"
         },
         {
@@ -8169,7 +8206,7 @@
           "publicationDate": "2012-09-07",
           "volume": "4",
           "issue": "17",
-          "pages": "5454",
+          "pages": "5454-5460",
           "type": "article"
         },
         {
@@ -8187,7 +8224,7 @@
           "volume": "7",
           "issue": "4",
           "pages": "327-343",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2158908369",
@@ -8321,7 +8358,7 @@
           "publicationDate": "2012-04-28",
           "volume": "4",
           "issue": "9",
-          "pages": "2783",
+          "pages": "2783-2796",
           "type": "article"
         },
         {
@@ -8607,7 +8644,7 @@
           "volume": "1",
           "issue": "1",
           "pages": "57-72",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1988458875",
@@ -8683,7 +8720,7 @@
           "volume": "57",
           "issue": "4",
           "pages": "724-803",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2123375145",
@@ -9021,7 +9058,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "8",
-          "pages": "2971",
+          "pages": "2971-2979",
           "type": "article"
         },
         {
@@ -9042,7 +9079,7 @@
           "publicationDate": "2011-01-01",
           "volume": "13",
           "issue": "15",
-          "pages": "4861",
+          "pages": "4861-4865",
           "type": "article"
         },
         {
@@ -9062,7 +9099,7 @@
           "publicationDate": "2011-01-01",
           "volume": "21",
           "issue": "24",
-          "pages": "8709",
+          "pages": "8709-8714",
           "type": "article"
         },
         {
@@ -9097,7 +9134,7 @@
           "publicationDate": "2011-01-01",
           "volume": "21",
           "issue": "9",
-          "pages": "2871",
+          "pages": "2871-2876",
           "type": "article"
         },
         {
@@ -9114,7 +9151,7 @@
           "publicationDate": "2011-01-01",
           "volume": "21",
           "issue": "25",
-          "pages": "9255",
+          "pages": "9255-9262",
           "type": "article"
         },
         {
@@ -9135,7 +9172,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "9",
-          "pages": "3400",
+          "pages": "3400-3407",
           "type": "article"
         },
         {
@@ -9273,7 +9310,7 @@
           "publicationDate": "2010-09-01",
           "volume": "2",
           "issue": "9",
-          "pages": "1674",
+          "pages": "1674-1683",
           "type": "article"
         },
         {
@@ -9472,7 +9509,7 @@
           "publicationDate": "2010-01-01",
           "volume": "3",
           "issue": "4",
-          "pages": "442",
+          "pages": "442-447",
           "type": "article"
         },
         {
@@ -9725,7 +9762,7 @@
           "publicationDate": "2009-01-01",
           "volume": "2",
           "issue": "6",
-          "pages": "694",
+          "pages": "694-698",
           "type": "article"
         },
         {
@@ -9976,7 +10013,7 @@
           "volume": "652",
           "issue": "",
           "pages": "237641",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4410231158",
@@ -9996,7 +10033,7 @@
           "volume": "54",
           "issue": "7",
           "pages": "4981-5004",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4408490299",
@@ -10014,7 +10051,7 @@
           "volume": "212",
           "issue": "",
           "pages": "113352",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4407051654",
@@ -10095,7 +10132,7 @@
           "volume": "159",
           "issue": "",
           "pages": "112196",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4210854590",
@@ -10386,7 +10423,7 @@
           "volume": "174",
           "issue": "",
           "pages": "1097-1125",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2889712830",
@@ -10746,7 +10783,7 @@
           "volume": "66",
           "issue": "",
           "pages": "207-227",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2024542623",
@@ -11035,7 +11072,7 @@
           "title": "Conducting polymer/in-situ generated platinum nanoparticle nanocomposite electrodes for low-cost dye-sensitized solar cells",
           "authors": [
             "Sung‐Ho Woo",
-            "Sang-Ju Lee",
+            "Jaebaek Lee",
             "Dae‐Hwan Kim",
             "Hwajeong Kim",
             "Youngkyoo Kim"
@@ -11087,7 +11124,7 @@
           "publicationDate": "2013-09-07",
           "volume": "5",
           "issue": "17",
-          "pages": "7838",
+          "pages": "7838-7843",
           "type": "article"
         },
         {
@@ -11440,7 +11477,7 @@
           "publicationDate": "2012-01-01",
           "volume": "5",
           "issue": "8",
-          "pages": "8377",
+          "pages": "8377-8383",
           "type": "article"
         },
         {
@@ -11463,7 +11500,7 @@
           "publicationDate": "2012-01-01",
           "volume": "5",
           "issue": "3",
-          "pages": "6089",
+          "pages": "6089-6097",
           "type": "article"
         },
         {
@@ -11643,7 +11680,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "12",
-          "pages": "4921",
+          "pages": "4921-4924",
           "type": "article"
         },
         {
@@ -11724,7 +11761,7 @@
           "publicationDate": "2010-08-07",
           "volume": "46",
           "issue": "29",
-          "pages": "5367",
+          "pages": "5367-5369",
           "type": "article"
         }
       ]
@@ -12524,7 +12561,7 @@
           "doiUrl": "https://doi.org/10.1149/2.020404jes",
           "title": "Morphology Control of Pt Counter Electrodes Using a Pt Precursor Solution with H2PtCl6·xH2O for Highly Efficient Dye-Sensitized Solar Cells",
           "authors": [
-            "Than-Tung Duong",
+            "Thanh–Tung Duong",
             "Jin-Seok Choi",
             "Anh‐Tuan Le",
             "Soon‐Gil Yoon"
@@ -12778,7 +12815,7 @@
           "publicationDate": "2012-12-20",
           "volume": "3",
           "issue": "7",
-          "pages": "2216",
+          "pages": "2216-2218",
           "type": "article"
         },
         {
@@ -12892,7 +12929,7 @@
           "publicationDate": "2012-01-01",
           "volume": "22",
           "issue": "11",
-          "pages": "4681",
+          "pages": "4681-4686",
           "type": "article"
         },
         {
@@ -13168,7 +13205,7 @@
           "volume": "15",
           "issue": "7",
           "pages": "754",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4408358889",
@@ -13357,7 +13394,7 @@
           "volume": "21",
           "issue": "6",
           "pages": "631-651",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2755989563",
@@ -13395,7 +13432,7 @@
           "volume": "53",
           "issue": "2-4",
           "pages": "157-176",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2416800257",
@@ -13580,7 +13617,7 @@
           "volume": "10",
           "issue": "4",
           "pages": "3301-3318",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W1971022184",
@@ -13691,7 +13728,7 @@
           "volume": "31",
           "issue": "",
           "pages": "149-157",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2053348663",
@@ -14047,7 +14084,7 @@
           "volume": "15",
           "issue": "7",
           "pages": "754",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4376478768",
@@ -14249,7 +14286,7 @@
           "volume": "21",
           "issue": "6",
           "pages": "631-651",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2772227306",
@@ -14347,7 +14384,7 @@
           "volume": "53",
           "issue": "2-4",
           "pages": "157-176",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2773888568",
@@ -14797,7 +14834,7 @@
           "volume": "31",
           "issue": "",
           "pages": "149-157",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2056794111",
@@ -14864,7 +14901,7 @@
             "Nikte M. Gomez-Ortiz",
             "Jesús Idígoras",
             "Elena Guillén",
-            "A. Hernández",
+            "Adrián Hernández",
             "Ángela Sastre‐Santos",
             "Fernando Fernández‐Lázaro",
             "Juan A. Anta",
@@ -14953,7 +14990,7 @@
           "publicationDate": "2013-01-01",
           "volume": "3",
           "issue": "22",
-          "pages": "8480",
+          "pages": "8480-8488",
           "type": "article"
         },
         {
@@ -15188,7 +15225,7 @@
           "volume": "176",
           "issue": "15",
           "pages": "1142-1160",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2087265166",
@@ -15313,7 +15350,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "10",
-          "pages": "3861",
+          "pages": "3861-3877",
           "type": "article"
         },
         {
@@ -15335,7 +15372,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "9",
-          "pages": "3448",
+          "pages": "3448-3455",
           "type": "article"
         },
         {
@@ -15373,7 +15410,7 @@
           "publicationDate": "2011-01-01",
           "volume": "4",
           "issue": "9",
-          "pages": "3400",
+          "pages": "3400-3407",
           "type": "article"
         },
         {
@@ -15456,7 +15493,7 @@
           "publicationDate": "2010-09-01",
           "volume": "2",
           "issue": "9",
-          "pages": "1674",
+          "pages": "1674-1683",
           "type": "article"
         },
         {
@@ -15474,7 +15511,7 @@
           "publicationDate": "2010-08-28",
           "volume": "12",
           "issue": "32",
-          "pages": "9494",
+          "pages": "9494-9501",
           "type": "article"
         },
         {
@@ -15536,7 +15573,7 @@
           "publicationDate": "2010-01-01",
           "volume": "20",
           "issue": "42",
-          "pages": "9379",
+          "pages": "9379-9385",
           "type": "article"
         },
         {
@@ -15561,7 +15598,7 @@
           "publicationDate": "2010-01-01",
           "volume": "20",
           "issue": "34",
-          "pages": "7158",
+          "pages": "7158-7164",
           "type": "article"
         },
         {
@@ -15578,7 +15615,7 @@
           "publicationDate": "2010-01-01",
           "volume": "3",
           "issue": "4",
-          "pages": "442",
+          "pages": "442-447",
           "type": "article"
         },
         {
@@ -15784,7 +15821,7 @@
           "volume": "60",
           "issue": "",
           "pages": "1533-1549",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W2208716708",
@@ -15979,6 +16016,23 @@
       "citingArticlesWithDoiCount": 0,
       "citingArticlesWithDoi": []
     },
+    "W2464829769": {
+      "doi": "10.7567/ssdm.2010.p-14-13",
+      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions",
+      "publicationYear": 2010,
+      "currentCitationCount": 0,
+      "sourceUrl": "https://api.openalex.org/works?filter=cites:W2464829769",
+      "citationsByYear": [],
+      "rawCitationsByYear": [],
+      "historyTotal": 0,
+      "rawHistoryTotal": 0,
+      "excludedInvalidCitationCount": 0,
+      "excludedInvalidCitations": [],
+      "unassignedCitationCount": 0,
+      "citingWorkCount": 0,
+      "citingArticlesWithDoiCount": 0,
+      "citingArticlesWithDoi": []
+    },
     "W3174093177": {
       "doi": "10.3390/nano11061607",
       "title": "Reducing Defects in Organic-Lead Halide Perovskite Film by Delayed Thermal Annealing Combined with KI/I2 for Efficient Perovskite Solar Cells",
@@ -16043,7 +16097,7 @@
           "volume": "13",
           "issue": "",
           "pages": "100763",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7162631289",
@@ -16061,7 +16115,7 @@
           "volume": "18",
           "issue": "11",
           "pages": "5423",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4366597156",
@@ -16581,7 +16635,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -16663,7 +16717,7 @@
           "volume": "17",
           "issue": "5",
           "pages": "1820",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4407752064",
@@ -17417,7 +17471,7 @@
           "volume": "66",
           "issue": "1",
           "pages": "10-64",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4308970951",
@@ -17449,7 +17503,7 @@
           "openAlexId": "W4308038509",
           "doi": "10.1016/j.cej.2022.139926",
           "doiUrl": "https://doi.org/10.1016/j.cej.2022.139926",
-          "title": "Facile Synthesis of Spiro-Core-Based Hole-Transporting Material for High-Performance and Stable Perovskite Solar Cells",
+          "title": "Facile synthesis of spiro-core-based hole-transporting material for high-performance and stable perovskite solar cells",
           "authors": [
             "Kun‐Mu Lee",
             "Seid Yimer Abate",
@@ -17554,7 +17608,7 @@
           "volume": "50",
           "issue": "",
           "pages": "29-42",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4289524742",
@@ -17854,7 +17908,7 @@
           "volume": "55",
           "issue": "4",
           "pages": "3349-3368",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4413286252",
@@ -17994,7 +18048,7 @@
           "volume": "12",
           "issue": "3",
           "pages": "570",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4293162756",
@@ -18023,12 +18077,12 @@
       "doi": "10.3390/polym13234246",
       "title": "Microstructure and Biological Properties of Electrospun In Situ Polymerization of Polycaprolactone-Graft-Polyacrylic Acid Nanofibers and Its Composite Nanofiber Dressings",
       "publicationYear": 2021,
-      "currentCitationCount": 18,
+      "currentCitationCount": 20,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4200568401",
       "citationsByYear": [
         {
           "year": 2022,
-          "citations": 4
+          "citations": 6
         },
         {
           "year": 2023,
@@ -18046,7 +18100,7 @@
       "rawCitationsByYear": [
         {
           "year": 2022,
-          "citations": 4
+          "citations": 6
         },
         {
           "year": 2023,
@@ -18061,12 +18115,12 @@
           "citations": 3
         }
       ],
-      "historyTotal": 18,
-      "rawHistoryTotal": 18,
+      "historyTotal": 20,
+      "rawHistoryTotal": 20,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 18,
+      "citingWorkCount": 20,
       "citingArticlesWithDoiCount": 17,
       "citingArticlesWithDoi": [
         {
@@ -18090,7 +18144,7 @@
           "volume": "50",
           "issue": "",
           "pages": "103172",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4415743468",
@@ -18178,7 +18232,7 @@
           "volume": "23",
           "issue": "",
           "pages": "1303-1326",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4403032018",
@@ -18199,7 +18253,7 @@
           "volume": "59",
           "issue": "39",
           "pages": "18316-18337",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4400918732",
@@ -18306,7 +18360,7 @@
           "volume": "3",
           "issue": "3",
           "pages": "569-613",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4376877457",
@@ -18898,7 +18952,7 @@
     },
     "W4308038509": {
       "doi": "10.1016/j.cej.2022.139926",
-      "title": "Facile Synthesis of Spiro-Core-Based Hole-Transporting Material for High-Performance and Stable Perovskite Solar Cells",
+      "title": "Facile synthesis of spiro-core-based hole-transporting material for high-performance and stable perovskite solar cells",
       "publicationYear": 2023,
       "currentCitationCount": 36,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4308038509",
@@ -19216,7 +19270,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -19295,7 +19349,7 @@
           "volume": "532",
           "issue": "",
           "pages": "216500",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4411979153",
@@ -19431,7 +19485,7 @@
           "doiUrl": "https://doi.org/10.1016/j.electacta.2024.145315",
           "title": "Fabrication of high-efficiency perovskite solar cells using benzodithiophene-based random copolymeric hole transport material",
           "authors": [
-            "Vijay Srinivasan Murugesan",
+            "Murugesan Vijay Srinivasan",
             "Michael Ruby Raj",
             "Hock Beng Lee",
             "Neetesh Kumar"
@@ -19463,7 +19517,7 @@
           "volume": "282",
           "issue": "",
           "pages": "112967",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4402751830",
@@ -19500,7 +19554,7 @@
           "volume": "278",
           "issue": "",
           "pages": "112791",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4396873298",
@@ -20413,7 +20467,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -20472,7 +20526,7 @@
           "volume": "532",
           "issue": "",
           "pages": "216500",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4407420463",
@@ -20808,8 +20862,8 @@
             "Baoyi Ren",
             "Runda Guo",
             "Lei Wang",
-            "Yousheng Wang",
-            "yaguang sun"
+            "孙亚光",
+            "Yousheng Wang"
           ],
           "journal": "Nanomaterials",
           "publicationYear": 2024,
@@ -21114,7 +21168,7 @@
       "doi": "10.1016/j.jpowsour.2023.233496",
       "title": "Ladder-type dihydronaphtho[1,2,3,4-rst]pentaphene as building block to construct hole-transporting materials for perovskite solar cells",
       "publicationYear": 2023,
-      "currentCitationCount": 11,
+      "currentCitationCount": 10,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4385773304",
       "citationsByYear": [
         {
@@ -21127,7 +21181,7 @@
         },
         {
           "year": 2026,
-          "citations": 5
+          "citations": 4
         }
       ],
       "rawCitationsByYear": [
@@ -21141,37 +21195,17 @@
         },
         {
           "year": 2026,
-          "citations": 5
+          "citations": 4
         }
       ],
-      "historyTotal": 11,
-      "rawHistoryTotal": 11,
+      "historyTotal": 10,
+      "rawHistoryTotal": 10,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 11,
-      "citingArticlesWithDoiCount": 11,
+      "citingWorkCount": 10,
+      "citingArticlesWithDoiCount": 10,
       "citingArticlesWithDoi": [
-        {
-          "openAlexId": "W7239791386",
-          "doi": "10.1016/j.optmat.2026.118727",
-          "doiUrl": "https://doi.org/10.1016/j.optmat.2026.118727",
-          "title": "Optimisation of Boron-Doped Silver Nanoperovskite Coatings to Enhance Solar Cell Performance",
-          "authors": [
-            "M. Vigneswari",
-            "V.C. Deivayanai",
-            "Ramireddy Rajeswari",
-            "Dharshana Singaraja",
-            "Akshaya Sri Venkatesan"
-          ],
-          "journal": "Optical Materials",
-          "publicationYear": 2026,
-          "publicationDate": "2026-11-01",
-          "volume": "",
-          "issue": "",
-          "pages": "118727",
-          "type": "article"
-        },
         {
           "openAlexId": "W7154220892",
           "doi": "10.1080/10667857.2026.2655799",
@@ -21421,7 +21455,7 @@
           "volume": "321",
           "issue": "",
           "pages": "118280",
-          "type": "article"
+          "type": "review"
         }
       ]
     },
@@ -21623,7 +21657,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -21662,7 +21696,7 @@
           "volume": "532",
           "issue": "",
           "pages": "216500",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4411244016",
@@ -22101,7 +22135,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -22239,7 +22273,7 @@
           "volume": "60",
           "issue": "",
           "pages": "102359",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7164754503",
@@ -22388,17 +22422,14 @@
           "authors": [
             "Y Zhang",
             "Mengqi Jin",
-            "Shuzhan Xiao",
-            "YiGe Zhao",
-            "DieFeng Bao",
-            "Kunyang Huang",
             "Zhan Zhou",
-            "JiaGeng Yuan",
-            "Zhitao Shen",
-            "Huilin Li",
+            "Kun Yang Huang",
+            "Jia Yuan",
+            "Zhi Tao Shen",
+            "Hui Lin Li",
             "Ying Liu",
             "Rong Liu",
-            "Fumin Li",
+            "Fu Min Li",
             "Chong Chen"
           ],
           "journal": "Materials Today Chemistry",
@@ -22646,7 +22677,7 @@
           "volume": "37",
           "issue": "12",
           "pages": "936",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7131813045",
@@ -22800,7 +22831,7 @@
           "volume": "1024",
           "issue": "",
           "pages": "180207",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W4409320507",
@@ -23211,7 +23242,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen‐Fu Hsu",
+            "Jen-Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -23358,7 +23389,7 @@
       "doi": "10.1016/j.seppur.2025.134157",
       "title": "MOF- & COF-integrated composite separators/membranes: innovations for sustainable and high-performance redox flow batteries",
       "publicationYear": 2025,
-      "currentCitationCount": 8,
+      "currentCitationCount": 9,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4411847970",
       "citationsByYear": [
         {
@@ -23367,7 +23398,7 @@
         },
         {
           "year": 2026,
-          "citations": 7
+          "citations": 8
         }
       ],
       "rawCitationsByYear": [
@@ -23377,17 +23408,34 @@
         },
         {
           "year": 2026,
-          "citations": 7
+          "citations": 8
         }
       ],
-      "historyTotal": 8,
-      "rawHistoryTotal": 8,
+      "historyTotal": 9,
+      "rawHistoryTotal": 9,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 8,
-      "citingArticlesWithDoiCount": 8,
+      "citingWorkCount": 9,
+      "citingArticlesWithDoiCount": 9,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7242643097",
+          "doi": "10.21203/rs.3.rs-11465080/v1",
+          "doiUrl": "https://doi.org/10.21203/rs.3.rs-11465080/v1",
+          "title": "Analysis of electrochemical performance for lithium-air flow battery with lithium peroxide deposition in discharging",
+          "authors": [
+            "wenshuai Cheng",
+            "wei Chen"
+          ],
+          "journal": "Research Square",
+          "publicationYear": 2026,
+          "publicationDate": "2026-12-04",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "preprint"
+        },
         {
           "openAlexId": "W7222468352",
           "doi": "10.1016/j.cej.2026.183177",
@@ -23478,7 +23526,7 @@
           "volume": "395",
           "issue": "",
           "pages": "137717",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7134940281",
@@ -23522,7 +23570,7 @@
           "volume": "670",
           "issue": "",
           "pages": "239489",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7118007754",
@@ -23804,7 +23852,7 @@
           "volume": "60",
           "issue": "",
           "pages": "102359",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7165377358",
@@ -23954,28 +24002,49 @@
       "doi": "10.1016/j.jpowsour.2025.239216",
       "title": "Heterogeneous graphite felt electrodes decorated with nanostructured graphitic carbon nitride for enhanced redox kinetics in vanadium redox flow batteries",
       "publicationYear": 2026,
-      "currentCitationCount": 6,
+      "currentCitationCount": 7,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W7118007754",
       "citationsByYear": [
         {
           "year": 2026,
-          "citations": 6
+          "citations": 7
         }
       ],
       "rawCitationsByYear": [
         {
           "year": 2026,
-          "citations": 6
+          "citations": 7
         }
       ],
-      "historyTotal": 6,
-      "rawHistoryTotal": 6,
+      "historyTotal": 7,
+      "rawHistoryTotal": 7,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 6,
-      "citingArticlesWithDoiCount": 6,
+      "citingWorkCount": 7,
+      "citingArticlesWithDoiCount": 7,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7244283054",
+          "doi": "10.1016/j.est.2026.126091",
+          "doiUrl": "https://doi.org/10.1016/j.est.2026.126091",
+          "title": "Unlocking the electrocatalytic effects of pyrochlore Bi2Sn2O7 nanoparticles for negative electrode of all‑vanadium redox flow batteries",
+          "authors": [
+            "Fariha Sajid",
+            "Anas Mehmood",
+            "Azra Yaqub",
+            "Syed Bilal Hasan Rizvi",
+            "Heung Yong Ha",
+            "Sheeraz Mehboob"
+          ],
+          "journal": "Journal of Energy Storage",
+          "publicationYear": 2026,
+          "publicationDate": "2026-12-05",
+          "volume": "187",
+          "issue": "",
+          "pages": "126091",
+          "type": "article"
+        },
         {
           "openAlexId": "W7222468352",
           "doi": "10.1016/j.cej.2026.183177",
@@ -24065,7 +24134,7 @@
           "volume": "6",
           "issue": "3",
           "pages": "100450",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7165137692",
@@ -24083,7 +24152,7 @@
           "volume": "61",
           "issue": "31",
           "pages": "22581-22614",
-          "type": "article"
+          "type": "review"
         },
         {
           "openAlexId": "W7164340275",
