@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-06T10:29:42Z",
+  "lastSuccessfulUpdate": "2026-12-07T11:41:17Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -65,12 +65,12 @@
       "title": "Heterogeneous graphite felt electrodes decorated with nanostructured graphitic carbon nitride for enhanced redox kinetics in vanadium redox flow batteries",
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
-      "citationCount": 6,
-      "fwci": 5.9058,
-      "citationPercentile": 0.95871607,
+      "citationCount": 7,
+      "fwci": 6.8657,
+      "citationPercentile": 0.9671136,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
+      "openAlexUpdatedDate": "2026-12-06T13:09:03.798945"
     },
     "10.1016/j.solmat.2025.114015": {
       "status": "verified",
@@ -546,7 +546,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-12-07T08:38:52.554165"
     }
   }
 }
