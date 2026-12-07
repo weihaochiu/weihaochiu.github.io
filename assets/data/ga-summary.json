@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:53:14Z",
+  "generatedAt": "2026-12-07T09:51:41Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 273,
-    "activeUsers": 121,
-    "sessions": 137,
-    "engagementRate": 0.26277372262773724
+    "pageViews": 281,
+    "activeUsers": 126,
+    "sessions": 143,
+    "engagementRate": 0.25874125874125875
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 186,
-      "activeUsers": 43
+      "pageViews": 194,
+      "activeUsers": 48
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 86,
-      "activeUsers": 84
+      "pageViews": 91,
+      "activeUsers": 88
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -57,28 +57,28 @@
       "activeUsers": 9
     },
     {
+      "title": "International Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/international-journals/",
+      "pageViews": 13,
+      "activeUsers": 3
+    },
+    {
       "title": "News | Wei-Hao Chiu",
       "path": "/news.html",
       "pageViews": 13,
       "activeUsers": 4
     },
     {
-      "title": "International Journal Publications | Wei-Hao Chiu",
-      "path": "/publications/international-journals/",
-      "pageViews": 12,
-      "activeUsers": 2
+      "title": "About | Wei-Hao Chiu",
+      "path": "/about.html",
+      "pageViews": 10,
+      "activeUsers": 9
     },
     {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
       "pageViews": 10,
       "activeUsers": 4
-    },
-    {
-      "title": "About | Wei-Hao Chiu",
-      "path": "/about.html",
-      "pageViews": 9,
-      "activeUsers": 8
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 131,
-      "activeUsers": 115
+      "sessions": 137,
+      "activeUsers": 120
     },
     {
       "channel": "Organic Search",
@@ -156,8 +156,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 131,
-      "activeUsers": 115
+      "sessions": 137,
+      "activeUsers": 120
     },
     {
       "source": "bing",
@@ -181,18 +181,18 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 38,
-      "pageViews": 40
+      "activeUsers": 39,
+      "pageViews": 41
     },
     {
       "country": "Taiwan",
       "activeUsers": 13,
-      "pageViews": 161
+      "pageViews": 164
     },
     {
       "country": "China",
-      "activeUsers": 10,
-      "pageViews": 10
+      "activeUsers": 12,
+      "pageViews": 12
     },
     {
       "country": "Brazil",
@@ -201,8 +201,8 @@
     },
     {
       "country": "India",
-      "activeUsers": 5,
-      "pageViews": 5
+      "activeUsers": 6,
+      "pageViews": 6
     },
     {
       "country": "Japan",
@@ -258,7 +258,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 116
+      "activeUsers": 121
     },
     {
       "device": "mobile",
