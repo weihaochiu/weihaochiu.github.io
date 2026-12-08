@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:51:41Z",
+  "generatedAt": "2026-12-08T11:52:57Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 281,
-    "activeUsers": 126,
+    "pageViews": 279,
+    "activeUsers": 127,
     "sessions": 143,
-    "engagementRate": 0.25874125874125875
+    "engagementRate": 0.2517482517482518
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 194,
-      "activeUsers": 48
+      "pageViews": 200,
+      "activeUsers": 54
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 91,
-      "activeUsers": 88
+      "pageViews": 88,
+      "activeUsers": 85
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -69,16 +69,16 @@
       "activeUsers": 4
     },
     {
-      "title": "About | Wei-Hao Chiu",
-      "path": "/about.html",
-      "pageViews": 10,
-      "activeUsers": 9
-    },
-    {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
       "pageViews": 10,
       "activeUsers": 4
+    },
+    {
+      "title": "About | Wei-Hao Chiu",
+      "path": "/about.html",
+      "pageViews": 9,
+      "activeUsers": 8
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
@@ -138,13 +138,13 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 137,
-      "activeUsers": 120
+      "sessions": 138,
+      "activeUsers": 122
     },
     {
       "channel": "Organic Search",
-      "sessions": 5,
-      "activeUsers": 5
+      "sessions": 4,
+      "activeUsers": 4
     },
     {
       "channel": "AI Assistant",
@@ -156,14 +156,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 137,
-      "activeUsers": 120
+      "sessions": 138,
+      "activeUsers": 122
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 4,
-      "activeUsers": 4
+      "sessions": 3,
+      "activeUsers": 3
     },
     {
       "source": "chatgpt.com",
@@ -181,18 +181,18 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 39,
-      "pageViews": 41
-    },
-    {
-      "country": "Taiwan",
-      "activeUsers": 13,
-      "pageViews": 164
+      "activeUsers": 37,
+      "pageViews": 39
     },
     {
       "country": "China",
+      "activeUsers": 15,
+      "pageViews": 15
+    },
+    {
+      "country": "Taiwan",
       "activeUsers": 12,
-      "pageViews": 12
+      "pageViews": 160
     },
     {
       "country": "Brazil",
@@ -235,6 +235,11 @@
       "pageViews": 3
     },
     {
+      "country": "United Kingdom",
+      "activeUsers": 3,
+      "pageViews": 3
+    },
+    {
       "country": "Bangladesh",
       "activeUsers": 2,
       "pageViews": 2
@@ -248,17 +253,12 @@
       "country": "Peru",
       "activeUsers": 2,
       "pageViews": 2
-    },
-    {
-      "country": "Spain",
-      "activeUsers": 2,
-      "pageViews": 2
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 121
+      "activeUsers": 122
     },
     {
       "device": "mobile",
@@ -267,12 +267,12 @@
   ],
   "academicEvents": [
     {
-      "eventName": "doi_click",
+      "eventName": "patent_click",
       "eventCount": 6
     },
     {
-      "eventName": "patent_click",
-      "eventCount": 6
+      "eventName": "doi_click",
+      "eventCount": 1
     },
     {
       "eventName": "openalex_click",
