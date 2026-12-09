@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T11:52:57Z",
+  "generatedAt": "2026-12-09T12:48:07Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 279,
-    "activeUsers": 127,
-    "sessions": 143,
-    "engagementRate": 0.2517482517482518
+    "pageViews": 297,
+    "activeUsers": 145,
+    "sessions": 161,
+    "engagementRate": 0.2236024844720497
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 200,
-      "activeUsers": 54
+      "pageViews": 219,
+      "activeUsers": 73
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 88,
-      "activeUsers": 85
+      "pageViews": 92,
+      "activeUsers": 89
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -59,8 +59,8 @@
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 13,
-      "activeUsers": 3
+      "pageViews": 15,
+      "activeUsers": 5
     },
     {
       "title": "News | Wei-Hao Chiu",
@@ -89,8 +89,8 @@
     {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
       "path": "/news/nstc-2025-energy-research-meeting.html",
-      "pageViews": 8,
-      "activeUsers": 3
+      "pageViews": 9,
+      "activeUsers": 4
     },
     {
       "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
@@ -117,16 +117,16 @@
       "activeUsers": 2
     },
     {
+      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
+      "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
+      "pageViews": 6,
+      "activeUsers": 4
+    },
+    {
       "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
       "path": "/publications/wcpec-9-2026-green-solvents.html",
       "pageViews": 5,
       "activeUsers": 4
-    },
-    {
-      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
-      "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
-      "pageViews": 5,
-      "activeUsers": 3
     },
     {
       "title": "PVSEC-35 in Numazu | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 138,
-      "activeUsers": 122
+      "sessions": 156,
+      "activeUsers": 140
     },
     {
       "channel": "Organic Search",
@@ -156,8 +156,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 138,
-      "activeUsers": 122
+      "sessions": 156,
+      "activeUsers": 140
     },
     {
       "source": "bing",
@@ -181,13 +181,13 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 37,
-      "pageViews": 39
+      "activeUsers": 40,
+      "pageViews": 42
     },
     {
       "country": "China",
-      "activeUsers": 15,
-      "pageViews": 15
+      "activeUsers": 25,
+      "pageViews": 25
     },
     {
       "country": "Taiwan",
@@ -196,13 +196,13 @@
     },
     {
       "country": "Brazil",
-      "activeUsers": 9,
-      "pageViews": 9
+      "activeUsers": 11,
+      "pageViews": 11
     },
     {
       "country": "India",
-      "activeUsers": 6,
-      "pageViews": 6
+      "activeUsers": 7,
+      "pageViews": 7
     },
     {
       "country": "Japan",
@@ -250,7 +250,7 @@
       "pageViews": 2
     },
     {
-      "country": "Peru",
+      "country": "Ecuador",
       "activeUsers": 2,
       "pageViews": 2
     }
@@ -258,7 +258,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 122
+      "activeUsers": 140
     },
     {
       "device": "mobile",
