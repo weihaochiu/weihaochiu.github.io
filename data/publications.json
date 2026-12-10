@@ -4194,7 +4194,7 @@
       ],
       "partnerInstitutions": [
         {
-          "name": "Department of Physics Faculty of Mathematics and Natural Sciences Universitas Sumatera Utara Medan Indonesia",
+          "name": "Universitas Sumatera Utara",
           "countryCode": "ID",
           "ror": "https://ror.org/01kknrc90"
         }
@@ -4230,7 +4230,7 @@
       "foreignAffiliationIds": [
         "aff-15"
       ],
-      "hasDualAffiliation": false,
+      "hasDualAffiliation": true,
       "determinationMethod": "manual-publisher-verification",
       "confidence": "verified",
       "sources": [
@@ -4243,7 +4243,7 @@
       "warnings": [],
       "manualOverride": true,
       "manualNote": "Publisher/Crossref affiliations confirm Taiwan–Indonesia collaboration; rejected the OpenAlex match to Wayside House (US).",
-      "lastEvaluated": "2026-08-03",
+      "lastEvaluated": "2026-12-10",
       "inputSignature": "09079e2cc55e80987f84"
     }
   },
@@ -8806,7 +8806,7 @@
         {
           "name": "CSIR-Central Electrochemical Research Institute",
           "countryCode": "IN",
-          "ror": ""
+          "ror": "https://ror.org/01qek3q18"
         },
         {
           "name": "The Hong Kong Polytechnic University",
@@ -8840,7 +8840,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": true,
-      "lastEvaluated": "2026-10-23",
+      "lastEvaluated": "2026-12-10",
       "inputSignature": "f03d6f3ad3ac41215fd8"
     },
     "highlights": [
@@ -16490,7 +16490,7 @@
       "startDate": "2025-10-15",
       "endDate": "2025-10-17",
       "location": "New Taipei City, Taiwan",
-      "url": "https://biomed.mcut.edu.tw/p/406-1055-74478%2Cr1770.php?Lang=zh-tw",
+      "url": "https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw",
       "documentType": "conference-abstract",
       "presentationType": "",
       "acceptanceStatus": "",
@@ -16589,7 +16589,7 @@
         "user-provided manuscript"
       ],
       "sourceUrls": {
-        "conference": "https://2025.sdsemcut.com/"
+        "conference": "https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw"
       },
       "requiresManualReview": false,
       "missingFields": [],
@@ -16631,7 +16631,7 @@
         "user-provided manuscript"
       ],
       "evidenceUrls": {
-        "conference": "https://2025.sdsemcut.com/"
+        "conference": "https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw"
       },
       "requiresManualReview": false,
       "warnings": [],
@@ -21256,7 +21256,7 @@
     "authors": [
       "Wei-Hao Chiu",
       "林宜璇",
-      "劉清源",
+      "劉青原",
       "李坤穆"
     ],
     "journal": "20th Formosa Plastics Group Applied Technology Seminar / 第20屆台塑企業應用技術研討會",
@@ -21380,7 +21380,7 @@
         ]
       },
       {
-        "name": "劉清源",
+        "name": "劉青原",
         "authorOrder": 3,
         "authorPosition": "middle",
         "affiliationIds": [
@@ -21392,7 +21392,8 @@
         "correspondingEmail": "",
         "sources": [
           "user-provided manuscript"
-        ]
+        ],
+        "authorId": "author-f7c11c5499"
       },
       {
         "name": "李坤穆",
@@ -22941,8 +22942,8 @@
       "startDate": "2025-10-15",
       "endDate": "2025-10-17",
       "location": "New Taipei, Taiwan",
-      "url": "https://2025.sdsemcut.com/",
-      "urlType": "conference-site",
+      "url": "https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw",
+      "urlType": "organizer-page",
       "documentType": "other",
       "presentationType": "",
       "acceptanceStatus": "",
@@ -24407,7 +24408,8 @@
         "correspondingEmail": "",
         "sources": [
           "WHChiu-Domestie Conference Paper.pdf"
-        ]
+        ],
+        "authorId": "author-f7c11c5499"
       }
     ],
     "authorshipMetadata": {
@@ -24683,7 +24685,8 @@
         "correspondingEmail": "",
         "sources": [
           "WHChiu-Domestie Conference Paper.pdf"
-        ]
+        ],
+        "authorId": "chu-wei-chen"
       },
       {
         "name": "邱偉豪",
@@ -25014,7 +25017,8 @@
         "correspondingEmail": "",
         "sources": [
           "WHChiu-Domestie Conference Paper.pdf"
-        ]
+        ],
+        "authorId": "chu-wei-chen"
       },
       {
         "name": "陳珮瑜",
@@ -25179,7 +25183,8 @@
         "correspondingEmail": "",
         "sources": [
           "WHChiu-Domestie Conference Paper.pdf"
-        ]
+        ],
+        "authorId": "chu-wei-chen"
       },
       {
         "name": "安盛浚",
@@ -26077,7 +26082,10 @@
         "aff8",
         "aff9"
       ],
-      "foreignAffiliationIds": []
+      "foreignAffiliationIds": [],
+      "confidence": "verified",
+      "determinationMethod": "manual-publisher-verification",
+      "lastEvaluated": "2026-12-10"
     },
     "sourceDocument": "WHChiu-Journal Papers.pdf",
     "graphicalAbstractSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554398/"

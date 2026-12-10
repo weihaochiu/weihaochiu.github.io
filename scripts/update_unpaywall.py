@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlencode, urlparse
+from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
 from publication_scope import is_research_publication
@@ -34,6 +34,12 @@ USER_AGENT = "Wei-Hao-Chiu-Academic-Website-Unpaywall-Updater/1.0"
 TIMEOUT_SECONDS = 30
 MAX_RETRIES = 3
 REQUEST_DELAY_SECONDS = 0.20
+MDPI_VERSIONLESS_PDF_PATHS = {
+    "/2073-4360/13/23/4246/pdf",
+    "/2079-4991/11/6/1607/pdf",
+    "/2079-4991/11/8/2125/pdf",
+    "/2079-4991/12/15/2651/pdf",
+}
 
 
 class UpdateFailure(RuntimeError):
@@ -73,6 +79,9 @@ def valid_external_url(value: Any) -> str:
         return ""
     if parsed.scheme not in {"http", "https"} or not parsed.netloc:
         return ""
+    if parsed.hostname in {"mdpi.com", "www.mdpi.com"} and parsed.path in MDPI_VERSIONLESS_PDF_PATHS:
+        query = [(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True) if key != "version"]
+        return urlunparse(parsed._replace(query=urlencode(query)))
     return url
 
 

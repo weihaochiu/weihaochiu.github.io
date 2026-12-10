@@ -7,7 +7,7 @@ Only official conference sites, edition-specific organizer pages or official pro
 | Event | Records | Published destination | Finding |
 |---|---:|---|---|
 | MRS proceedings (legacy record) | 1 | No conference link | Existing legacy record has no conference object or conference website. Preserve its DOI and separate publication record; do not infer an event website from conflicting proceedings/event years. |
-| SDSE 2025 | 1 | [organizer-page](https://biomed.mcut.edu.tw/p/406-1055-74478%2Cr1770.php?Lang=zh-tw) | Original conference host fails DNS; use the host university conference announcement, which identifies the original official URL. |
+| SDSE 2025 | 1 | [organizer-page](https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw) | Updated 10 December 2026 to the university's SDSE 2025 event report. |
 | SDSE 2026 | 2 | [conference-site](https://2026.sdsemcut.com/site/mypage.aspx?lang=en&pid=25&sid=1708) | Official event site identifies MCUT as host and the 2026 edition. |
 | PESI 2026 | 1 | [conference-site](https://polymers-int.org/) | Official invitation, dates, venue and organizing committee match the event. |
 | TwIChE 2025 | 1 | [organizer-page](https://www.twiche.org.tw/zh-hant/news/779) | Previously blank. Society announcement identifies the edition and original 2025twiche.tw domain; that domain fails DNS, so retain the society page. |

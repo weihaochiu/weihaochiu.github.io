@@ -141,9 +141,10 @@
     "id": "chu-wei-chen",
     "name": "Chu, Wei-Chen",
     "displayName": "Wei-Chen Chu",
-    "nameZh": "",
+    "nameZh": "祝維呈",
     "aliases": [
-      "Wei-Chen Chu"
+      "Wei-Chen Chu",
+      "祝維呈"
     ],
     "role": "",
     "currentPosition": "",
@@ -157,7 +158,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-10",
     "sources": [
       "https://openalex.org/A5102526432",
       "https://doi.org/10.1016/j.cej.2026.177494"
@@ -4425,24 +4426,6 @@
     "sources": []
   },
   {
-    "id": "author-2bcf75be97",
-    "name": "劉清源",
-    "displayName": "劉清源",
-    "nameZh": "",
-    "aliases": [],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
-    "email": [],
-    "telephone": "",
-    "orcid": "",
-    "links": {},
-    "status": "pending",
-    "lastVerified": "",
-    "sources": []
-  },
-  {
     "id": "author-12cd456e2f",
     "name": "陳世軒",
     "displayName": "陳世軒",
@@ -4518,8 +4501,10 @@
     "id": "author-f7c11c5499",
     "name": "劉青原",
     "displayName": "劉青原",
-    "nameZh": "",
-    "aliases": [],
+    "nameZh": "劉青原",
+    "aliases": [
+      "劉清源"
+    ],
     "role": "",
     "currentPosition": "",
     "affiliation": "",
@@ -4527,28 +4512,14 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "institution": "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw"
+    },
     "status": "pending",
     "lastVerified": "",
-    "sources": []
-  },
-  {
-    "id": "author-4892fd5361",
-    "name": "祝維呈",
-    "displayName": "祝維呈",
-    "nameZh": "",
-    "aliases": [],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
-    "email": [],
-    "telephone": "",
-    "orcid": "",
-    "links": {},
-    "status": "pending",
-    "lastVerified": "",
-    "sources": []
+    "sources": [
+      "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw"
+    ]
   },
   {
     "id": "author-b23c72a536",
