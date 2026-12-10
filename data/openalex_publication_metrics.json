@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-09T14:58:11Z",
+  "lastSuccessfulUpdate": "2026-12-10T12:33:06Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -118,11 +118,11 @@
       "openAlexId": "W4415028078",
       "url": "https://openalex.org/W4415028078",
       "citationCount": 2,
-      "fwci": 0.3293,
-      "citationPercentile": 0.41829164,
+      "fwci": 0.3279,
+      "citationPercentile": 0.4182292,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-08T11:01:30.141942"
+      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
     },
     "10.1002/asia.202500719": {
       "status": "verified",
@@ -455,12 +455,12 @@
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "openAlexId": "W2053005710",
       "url": "https://openalex.org/W2053005710",
-      "citationCount": 42,
-      "fwci": 2.4237,
-      "citationPercentile": 0.87713278,
+      "citationCount": 43,
+      "fwci": 2.4256,
+      "citationPercentile": 0.87731404,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-08T11:01:30.141942"
+      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
     },
     "10.1039/b902595m": {
       "status": "verified",
@@ -481,12 +481,12 @@
       "title": "Formation of Branched ZnO Nanowires from Solvothermal Method and Dye-Sensitized Solar Cells Applications",
       "openAlexId": "W2055166593",
       "url": "https://openalex.org/W2055166593",
-      "citationCount": 292,
-      "fwci": 11.4659,
-      "citationPercentile": 0.9899704,
+      "citationCount": 293,
+      "fwci": 11.4805,
+      "citationPercentile": 0.98998906,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-08T11:01:30.141942"
+      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
     },
     "10.1016/j.optcom.2004.10.003": {
       "status": "verified",
