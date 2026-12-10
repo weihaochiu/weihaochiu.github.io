@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:48:07Z",
+  "generatedAt": "2026-12-10T15:23:41Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 297,
-    "activeUsers": 145,
-    "sessions": 161,
-    "engagementRate": 0.2236024844720497
+    "pageViews": 315,
+    "activeUsers": 158,
+    "sessions": 174,
+    "engagementRate": 0.22413793103448276
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 219,
-      "activeUsers": 73
+      "pageViews": 238,
+      "activeUsers": 87
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 92,
-      "activeUsers": 89
+      "pageViews": 99,
+      "activeUsers": 95
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -59,8 +59,8 @@
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 15,
-      "activeUsers": 5
+      "pageViews": 16,
+      "activeUsers": 6
     },
     {
       "title": "News | Wei-Hao Chiu",
@@ -69,22 +69,22 @@
       "activeUsers": 4
     },
     {
-      "title": "Patents | Wei-Hao Chiu",
-      "path": "/patents.html",
-      "pageViews": 10,
-      "activeUsers": 4
-    },
-    {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 9,
-      "activeUsers": 8
+      "pageViews": 11,
+      "activeUsers": 9
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
       "path": "/publications/10-1002-advs-77623.html",
-      "pageViews": 9,
-      "activeUsers": 9
+      "pageViews": 10,
+      "activeUsers": 10
+    },
+    {
+      "title": "Patents | Wei-Hao Chiu",
+      "path": "/patents.html",
+      "pageViews": 10,
+      "activeUsers": 4
     },
     {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
@@ -117,15 +117,15 @@
       "activeUsers": 2
     },
     {
+      "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
+      "path": "/publications/wcpec-9-2026-green-solvents.html",
+      "pageViews": 6,
+      "activeUsers": 5
+    },
+    {
       "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
       "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
       "pageViews": 6,
-      "activeUsers": 4
-    },
-    {
-      "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
-      "path": "/publications/wcpec-9-2026-green-solvents.html",
-      "pageViews": 5,
       "activeUsers": 4
     },
     {
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 156,
-      "activeUsers": 140
+      "sessions": 168,
+      "activeUsers": 152
     },
     {
       "channel": "Organic Search",
@@ -150,14 +150,19 @@
       "channel": "AI Assistant",
       "sessions": 1,
       "activeUsers": 1
+    },
+    {
+      "channel": "Referral",
+      "sessions": 1,
+      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 156,
-      "activeUsers": 140
+      "sessions": 168,
+      "activeUsers": 152
     },
     {
       "source": "bing",
@@ -176,18 +181,29 @@
       "medium": "referral",
       "sessions": 1,
       "activeUsers": 1
+    },
+    {
+      "source": "qabo-web.services.elsevierpure.com",
+      "medium": "referral",
+      "sessions": 1,
+      "activeUsers": 1
     }
   ],
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 40,
-      "pageViews": 42
+      "activeUsers": 41,
+      "pageViews": 43
     },
     {
       "country": "China",
-      "activeUsers": 25,
-      "pageViews": 25
+      "activeUsers": 29,
+      "pageViews": 29
+    },
+    {
+      "country": "Brazil",
+      "activeUsers": 12,
+      "pageViews": 12
     },
     {
       "country": "Taiwan",
@@ -195,14 +211,14 @@
       "pageViews": 160
     },
     {
-      "country": "Brazil",
-      "activeUsers": 11,
-      "pageViews": 11
+      "country": "India",
+      "activeUsers": 9,
+      "pageViews": 14
     },
     {
-      "country": "India",
-      "activeUsers": 7,
-      "pageViews": 7
+      "country": "Hong Kong",
+      "activeUsers": 4,
+      "pageViews": 4
     },
     {
       "country": "Japan",
@@ -220,7 +236,12 @@
       "pageViews": 4
     },
     {
-      "country": "Hong Kong",
+      "country": "Thailand",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
+      "country": "Ecuador",
       "activeUsers": 3,
       "pageViews": 3
     },
@@ -230,7 +251,7 @@
       "pageViews": 3
     },
     {
-      "country": "Thailand",
+      "country": "Türkiye",
       "activeUsers": 3,
       "pageViews": 3
     },
@@ -243,22 +264,12 @@
       "country": "Bangladesh",
       "activeUsers": 2,
       "pageViews": 2
-    },
-    {
-      "country": "Colombia",
-      "activeUsers": 2,
-      "pageViews": 2
-    },
-    {
-      "country": "Ecuador",
-      "activeUsers": 2,
-      "pageViews": 2
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 140
+      "activeUsers": 153
     },
     {
       "device": "mobile",
