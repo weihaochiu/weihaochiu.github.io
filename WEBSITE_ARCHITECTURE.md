@@ -3,7 +3,7 @@
 > Repository：<https://github.com/weihaochiu/weihaochiu.github.io>  
 > 正式網站：<https://weihaochiu.github.io/>  
 > 預設分支：`main`  
-> 本文件盤點日期：2026-12-01
+> 本文件盤點日期：2026-12-10
 > 本文件用途：作為網站的單一架構索引。每次修改網站、資料格式、自動化流程、外部連結或分析功能時，必須同步更新本文件，並完成第 12 節的回歸檢查，避免原有功能遺失。
 
 ## 1. 網站定位與技術架構
@@ -548,3 +548,24 @@ The widget module listens for mobile breakpoint changes to update PlumX popup di
 
 - `data/news.json` adds three approved stories: `nstc-2025-energy-research-meeting`, `chemcomm-2023-inside-front-cover` and `sdse-2024-fmrg-participation`. The existing news/SEO generators produce their story pages, the new `news/2024.html` archive, year navigation, the latest-three homepage selection and sitemap entries. The source has seven stories, including the four existing updates.
 - Five FMRG event photographs and cover images use the existing `image` / `additionalImages` fields and thirteen local assets. Main images have a WebP thumbnail, a display WebP and a full-resolution JPEG; additional photographs have display/full pairs. Images retain their complete composition, omit embedded metadata and credit FMRG in captions and linked sources. The ChemComm cover belongs to News. Publication and award source data and counts are unchanged.
+- The ChemComm story stores the publisher-verified first-publication date, 14 November 2023, in `sortDate` and `dateLabel`. Its `sources` include the RSC article page and the existing FMRG links. The news generator carries the publication date to the latest list, 2023 archive and full story. The body, caption and source labels omit the FMRG announcement date.
+
+## CSET thermal-management seminar news — 3 December 2026
+
+- `data/news.json` adds `cset-2026-ai-thermal-management` for the 25 November 2026 seminar, bringing curated news to ten stories. The existing SEO/news generators update the latest-three homepage preview, News index, 2026 archive, individual story and sitemap. The existing `image` / `additionalImages` fields hold the poster-side group photo, lecture photo and post-seminar photo at 驛站, with seven metadata-free thumbnail/display/full-resolution assets under `assets/images/news/cset-2026-thermal-management-*`.
+- The official CSET announcement verifies the event, speaker and host; university profiles verify names and roles. The owner’s saved Gmail seminar summary supplies the technical overview, while the owner supplies the photographs, first-photo identities and reflection on the wall inscription. Only the curated summary and public source links enter the site; the private email and transcript stay outside repository content. The schema, generators, workflows and scholarly/award data flow remain unchanged.
+- The Humanizer revision covers the story title, preview summary, all five body paragraphs and all three captions. It reads as the owner’s activity record and retains the cooling topics and participant roles. The owner confirms the group’s agreement with the wall inscription through the exact sentence `We particularly liked the words on the wall: “Good Science Begins with Communication.”` The story uses its three original photo records, public sources and stable URL.
+
+## About professional membership — 10 December 2026
+
+The Professional Membership card is maintained directly in `about.html`, in the Experience side stack after FMRG and before the first Guest Editor card. It reuses `card service-card` and the existing responsive layout. The SEO generator updates navigation, Person metadata and footer links while preserving this card. Membership does not feed career titles, affiliations, awards or analytics.
+
+The card displays the society name and membership in English first, with Chinese translations in parentheses. Its `Visit TPS website ↗` action opens the [official English website](https://www.photonics.org.tw/en/) in a new tab.
+
+The card uses the original PNG logo from the [society website](https://www.photonics.org.tw/tw/themes/CADCH_00028A/images/logo.png), saved unchanged as `assets/images/institutions/tps.png`. Existing `group-logo` and `institution-mark` styles display the complete artwork at its original aspect ratio.
+
+## Awards renderer repair (10 December 2026)
+
+`recordOrganizationLogo` is shared by award rendering and lives outside the generated `GRB_PROJECT_FUNDING_START` / `GRB_PROJECT_FUNDING_END` block in `assets/js/app.js`. The GRB funding and content updaters replace that block without removing the helper. Awards use the existing TwIChE, SDSE and Taiwan Innotech Expo artwork; unmatched organizations keep their text layout.
+
+`tests/publication_sort.test.js` checks Awards initialization from the saved JSON, search/reset and logo rendering. Its Python wrapper also runs the Awards checks after each GRB UI updater rewrites a temporary copy of the app.

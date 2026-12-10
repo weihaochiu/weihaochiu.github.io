@@ -255,6 +255,20 @@ Mobile centers the widget pair and opens PlumX popovers above the graphic; Altme
 
 ## FMRG news and photographs (3 December 2026)
 
-- Publish the three approved updates: the 5 December 2025 NSTC energy research meeting, the ChemComm inside front cover announcement of 14 December 2023, and SDSE 2024 participation. Keep the four existing stories and their dates, sources and photographs. Link each discussed publication to its existing individual page, and distinguish conference periods from announcement dates.
+- Publish the three approved updates: the 5 December 2025 NSTC energy research meeting, the ChemComm inside front cover story, and SDSE 2024 participation. Keep the four existing stories and their dates, sources and photographs. Link each discussed publication to its existing individual page, and distinguish conference periods from announcement dates.
+- Date and sort the ChemComm story by the article's first publication on 14 November 2023, as recorded by the Royal Society of Chemistry. Display `14 November 2023 · Article publication date`. Omit the FMRG announcement date from the story, caption and source labels; preserve the FMRG links and image credit.
 - Include the corresponding FMRG photographs and ChemComm cover with complete composition, compressed local previews, full-resolution links, accessible descriptions and source credits. The cover illustrates the news story; it is separate from the article's graphical abstract and scholarly-output count. Attribute awards to their recorded recipients and identify people only when the source confirms them.
 - The ChemComm story names the four verified corresponding authors: Kun-Mu Lee, Hsiao-Chi Hsieh, Shih-I Lu and Yan-Duo Lin. Preserve unknown author roles and all manually verified publication and award records.
+
+## CSET thermal-management seminar — 3 December 2026
+
+- Add the 25 November 2026 CSET seminar by Distinguished Prof. Huei Chu Weng (翁輝竹), director of Chung Yuan Christian University’s R&D Center for Thermal Management, hosted by CSET director Prof. Kun-Mu Lee (李坤穆). Summarize the owner’s saved Gmail notes on chip/rack/data-center cooling, bio-inspired flow channels, immersion cooling, CFD digital twins and experimental validation; retain attribution to the speaker and omit unverified numerical performance claims.
+- Include all three supplied photographs with complete composition, compressed local previews, accessible captions and full-resolution links. The first-photo order is user-confirmed: Prof. Fang-Chyou Chiu (邱方遒), chair of Chang Gung University’s Department of Chemical and Materials Engineering; Wei-Hao Chiu; speaker Prof. Huei Chu Weng; and CSET director Prof. Kun-Mu Lee. Include the post-seminar photograph at 驛站 and the owner’s exact sentence: `We particularly liked the words on the wall: “Good Science Begins with Communication.”` This expresses the group’s agreement, as confirmed by the owner; do not guess the obscured quotation attribution. Keep the private Gmail message and full transcript out of public files.
+
+## About professional membership — 10 December 2026
+
+- Show a Professional Membership card in the Experience side stack before the first Guest Editor card, using the existing card style.
+- Show one membership for `Taiwan Photonics Society` (`中華民國光電學會`), with the English name first and membership as `Life Member (永久會員)`. Both names refer to the same society.
+- Keep membership separate from titles, employment and awards. Do not publish a member number, payment information or an unconfirmed effective date.
+- Show the society's official logo on this card, preserving the complete artwork and its proportions, with descriptive alt text and responsive sizing.
+- Link `Visit TPS website ↗` to `https://www.photonics.org.tw/en/` in a new tab.

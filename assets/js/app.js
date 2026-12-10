@@ -624,6 +624,18 @@ function patentFamilyCard(group){
   const documents = `${group.length} ${group.length===1?'document':'documents'}`;
   return `<article class="collection-card patent-family-card" id="patent-family-${esc(patentFamilySlug(group))}"><div class="card-heading"><h4><a href="${esc(familyUrl)}">${esc(title)}</a></h4><span class="date-badge">${esc(primaryYear)}</span></div>${titleZh?`<div class="local-title" lang="zh-Hant">${esc(titleZh)}</div>`:''}<div class="card-labels"><span class="card-label">${documents}</span>${jurisdictions.map(value=>`<span class="card-label">${esc(value)}</span>`).join('')}</div><div class="meta-row">Inventors: ${patentFamilyInventors(group)}</div>${assignees.length?`<div class="meta-row">${assignees.length===1?'Assignee':'Assignees'}: ${assignees.join('; ')}</div>`:''}<div class="card-actions"><a class="action" href="${esc(familyUrl)}">Patent family details →</a></div><details class="patent-family-documents"><summary>View ${documents}</summary><div class="patent-family-list">${group.map(p=>patentFamilyDocumentRow(p,family)).join('')}</div></details></article>`;
 }
+function recordOrganizationLogo(name, kind){
+  const text=String(name||'');
+  let logo;
+  if(kind==='project' && text==='National Science and Technology Council, Taiwan')logo=['nstc.svg','National Science and Technology Council',362,55];
+  if(kind==='award' && /Taiwan Institute of Chemical Engineers/.test(text))logo=['twiche.png','Taiwan Institute of Chemical Engineers',967,180];
+  if(kind==='award' && /Smart Devices and Sustainable Energy/.test(text))logo=['sdse.png','Smart Devices and Sustainable Energy',1291,437];
+  if(kind==='award' && /^20[0-9]{2} Taiwan Innotech Expo/.test(text))logo=['tie.png','Taiwan Innotech Expo',300,55];
+  if(!logo)return '';
+  const [file,alt,width,height]=logo;
+  return `<div class="record-organization-logo"><img src="${/\/(publications|patents|news)\//.test(location.pathname)?'../':''}assets/images/institutions/${file}" alt="${alt}" width="${width}" height="${height}" loading="lazy" decoding="async"/></div>`;
+}
+
 /* GRB_PROJECT_FUNDING_START */
 function formatProjectFunding(p){
   const amount=Number(p.fundingAmountTwd);

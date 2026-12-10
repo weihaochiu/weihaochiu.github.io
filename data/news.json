@@ -163,21 +163,24 @@
   },
   {
     "id": "chemcomm-2023-inside-front-cover",
-    "sortDate": "2023-12-14",
-    "dateLabel": "14 December 2023 · FMRG announcement date",
+    "sortDate": "2023-11-14",
+    "dateLabel": "14 November 2023 · Article publication date",
     "title": "ChemComm inside front cover for our perovskite study",
     "summary": "Our study of fluorinated cyclopentadithiophene-based hole-transport materials for perovskite solar cells was selected for the inside front cover of Chemical Communications.",
     "paragraphs": [
       "Our paper, “Fluorination on cyclopentadithiophene-based hole-transport material for high-performance perovskite solar cells,” was selected for the inside front cover of Chemical Communications. Congratulations to our collaborators!",
-      "The corresponding authors are Kun-Mu Lee, Hsiao-Chi Hsieh, Shih-I Lu and Yan-Duo Lin.",
-      "FMRG announced the cover selection on 14 December 2023."
+      "The corresponding authors are Kun-Mu Lee, Hsiao-Chi Hsieh, Shih-I Lu and Yan-Duo Lin."
     ],
     "relatedPublications": [
       "10.1039/d3cc04699k"
     ],
     "sources": [
       {
-        "label": "FMRG cover-selection announcement · 14 December 2023",
+        "label": "Royal Society of Chemistry · First published 14 November 2023",
+        "url": "https://pubs.rsc.org/en/content/articlelanding/2023/cc/d3cc04699k"
+      },
+      {
+        "label": "FMRG cover-selection announcement",
         "url": "https://www.frontiergroup.tw/news"
       },
       {
@@ -191,7 +194,7 @@
       "width": 764,
       "height": 1000,
       "alt": "ChemComm inside front cover artwork with molecular structures and a photovoltaic panel.",
-      "caption": "Inside front cover of Chemical Communications, announced by FMRG on 14 December 2023. Cover artwork: Royal Society of Chemistry; image source: FMRG.",
+      "caption": "Inside front cover of Chemical Communications. Cover artwork: Royal Society of Chemistry; image source: FMRG.",
       "thumbnail": "assets/images/news/chemcomm-2023-inside-front-cover-thumb.webp",
       "thumbnailWidth": 280,
       "thumbnailHeight": 367
@@ -235,6 +238,63 @@
         "height": 563,
         "alt": "SDSE 2024 conference group photograph with a sustainable energy banner.",
         "caption": "Conference group photograph at SDSE 2024. Photo: FMRG."
+      }
+    ]
+  },
+  {
+    "id": "cset-2026-ai-thermal-management",
+    "sortDate": "2026-11-25",
+    "dateLabel": "25 November 2026 · Seminar date",
+    "title": "At Prof. Weng’s seminar on cooling for AI",
+    "summary": "I attended Prof. Huei Chu Weng’s talk on thermal management for AI and high-performance computing at Chang Gung University. After the seminar, we took a photo at 驛站.",
+    "paragraphs": [
+      "I attended a talk by Prof. Huei Chu Weng (翁輝竹) at Chang Gung University (CGU) on 25 November 2026. Prof. Weng is a Distinguished Professor at Chung Yuan Christian University and directs its R&D Center for Thermal Management. Our Center for Sustainability and Energy Technologies (CSET) organized the seminar, with our director, Prof. Kun-Mu Lee (李坤穆), as host. The topic was “綠色算力的前瞻破局：AI與高效能運算的熱管理挑戰.”",
+      "Prof. Weng followed the heat from a chip through a server rack to the data center. He discussed controlling local hot spots and uneven temperatures, getting heat out of densely packed racks, and managing airflow, noise and cooling power at the room level.",
+      "He walked us through thermal interface materials, vapor chambers and heat pipes, then showed quieter fan designs and bio-inspired fins and flow channels. Another example used hydrophilic copper meshes to help drain condensate.",
+      "For liquid cooling, he compared single- and two-phase immersion cooling and discussed cold plates and microchannels. His i-Chill demonstrations also covered CFD-based digital twins and hot/cold aisle separation. Along with student training and collaboration with industry, he spoke about checking simulations against experiments and measurements, and accounting for manufacturing in the design.",
+      "Prof. Fang-Chyou Chiu (邱方遒), chair of CGU’s Department of Chemical and Materials Engineering, joined us for a photo beside the seminar poster. After the seminar, we took another photo at 驛站. We particularly liked the words on the wall: “Good Science Begins with Communication.”"
+    ],
+    "sources": [
+      {
+        "label": "CSET official seminar announcement · 25 November 2026",
+        "url": "https://www.cgu.edu.tw/cset/Subject/Detail/84114?nodeId=13672"
+      },
+      {
+        "label": "Chang Gung University · Prof. Fang-Chyou Chiu, Department Chair",
+        "url": "https://www.cgu.edu.tw/ce/FullTimeProfessorManagement/Detail/6b67f6ba-192e-466b-b431-771fd8fc567f?nodeId=12456"
+      },
+      {
+        "label": "Chung Yuan Christian University · Prof. Huei Chu Weng",
+        "url": "https://www.cycu-me.org/en/member-detail/Huei-Chu_Weng/"
+      }
+    ],
+    "image": {
+      "src": "assets/images/news/cset-2026-thermal-management-group.webp",
+      "full": "assets/images/news/cset-2026-thermal-management-group-full.jpg",
+      "width": 1000,
+      "height": 750,
+      "alt": "From left: Fang-Chyou Chiu, Wei-Hao Chiu, Huei Chu Weng and Kun-Mu Lee beside the CSET seminar poster.",
+      "caption": "Beside the seminar poster at Chang Gung University, 25 November 2026. From left: Prof. Fang-Chyou Chiu (邱方遒), chair of the Department of Chemical and Materials Engineering; Wei-Hao Chiu; our speaker, Prof. Huei Chu Weng (翁輝竹); and CSET director Prof. Kun-Mu Lee (李坤穆). Photo supplied by Wei-Hao Chiu.",
+      "thumbnail": "assets/images/news/cset-2026-thermal-management-group-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 210
+    },
+    "additionalImages": [
+      {
+        "src": "assets/images/news/cset-2026-thermal-management-lecture.webp",
+        "full": "assets/images/news/cset-2026-thermal-management-lecture-full.jpg",
+        "width": 1000,
+        "height": 750,
+        "alt": "Participants listening to the thermal-management seminar in a conference room at Chang Gung University.",
+        "caption": "Prof. Weng’s talk in the College of Engineering First Conference Room at Chang Gung University, 25 November 2026. Photo supplied by Wei-Hao Chiu."
+      },
+      {
+        "src": "assets/images/news/cset-2026-thermal-management-yizhan.webp",
+        "full": "assets/images/news/cset-2026-thermal-management-yizhan-full.jpg",
+        "width": 1000,
+        "height": 750,
+        "alt": "Three seminar participants at 驛站 beside the wall inscription Good Science Begins with Communication.",
+        "caption": "At 驛站 after the seminar, 25 November 2026. Behind us: “Good Science Begins with Communication.” Photo supplied by Wei-Hao Chiu."
       }
     ]
   }

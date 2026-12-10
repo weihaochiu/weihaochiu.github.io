@@ -5,7 +5,7 @@ const vm=require('node:vm');
 const {test}=require('node:test');
 
 const root=path.resolve(__dirname,'..');
-const source=fs.readFileSync(path.join(root,'assets/js/app.js'),'utf8');
+const source=fs.readFileSync(process.env.COLLECTION_APP_JS_PATH||path.join(root,'assets/js/app.js'),'utf8');
 const modes=['citations-desc','openalex-citations-desc','crossref-citations-desc','fwci-desc','mendeley-readers-desc'];
 
 function loadApp(elements={},datasets={},href='https://example.test/publications/international-journals/'){
@@ -299,6 +299,42 @@ async function realCollection(name,category,fields,query=''){
   return {elements,context, count:()=>elements['#resultCount'].textContent, html:()=>elements['#collectionContainer'].innerHTML,
     select(id,value){const control=elements['#'+id];control.value=value;control.listeners[id==='searchInput'?'input':'change']();}};
 }
+
+test('awards load every saved record and retain search and reset',async()=>{
+  const awards=readData('awards');
+  const page=await realCollection('awards',null,[]);
+  assert.equal(page.count(),awards.length);
+  assert.equal((page.html().match(/<article class="collection-card">/g)||[]).length,awards.length);
+  const escape=vm.runInContext('esc',page.context);
+  for(const award of awards)assert.ok(page.html().includes(escape(award.titleEn)),award.titleEn);
+  page.select('searchInput','Taiwan Institute of Chemical Engineers');
+  assert.equal(page.count(),2);
+  page.select('searchInput','no-such-award-record');
+  assert.equal(page.count(),0);
+  assert.equal(page.elements['#emptyState'].hidden,false);
+  page.elements['#clearFilters'].listeners.click();
+  assert.equal(page.count(),awards.length);
+});
+
+test('awards display the existing society and event logos with a text-only fallback',()=>{
+  const context=loadApp({}, {},'https://example.test/about.html');
+  const awards=readData('awards');
+  const logos=awards.flatMap(award=>{
+    const html=context.awardCard(award);
+    const image=html.match(/<img src="([^"]+)" alt="([^"]+)"[^>]*>/);
+    if(!image)return [];
+    const url=new URL(image[1],'https://example.test/about.html');
+    assert.equal(url.origin,'https://example.test');
+    assert.ok(fs.existsSync(path.join(root,url.pathname)));
+    assert.ok(image[2]);
+    return [path.basename(url.pathname)];
+  });
+  assert.deepEqual(logos.sort(),['sdse.png','sdse.png','tie.png','tie.png','twiche.png','twiche.png']);
+  const unknown=context.awardCard({titleEn:'Unknown organization award',organizationEn:'Unmapped organization'});
+  assert.match(unknown,/Unknown organization award/);
+  assert.match(unknown,/Unmapped organization/);
+  assert.doesNotMatch(unknown,/<img\b/);
+});
 
 test('conference series URLs restore reviewed editions, multiple years and sort',async()=>{
   const page=await realCollection('publications','conference',['seriesFilter','presentationFilter','documentFilter'],
