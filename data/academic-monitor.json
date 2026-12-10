@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T17:43:59+08:00",
+  "generatedAt": "2026-12-10T20:22:38+08:00",
   "repository": "https://github.com/weihaochiu/weihaochiu.github.io",
   "status": "completed",
   "summary": {
     "publications": 0,
-    "patents": 0,
+    "patents": 2,
     "projects": 0,
     "publicationTypes": {
       "international-journal": 0,
@@ -14,13 +14,165 @@
       "other": 0,
       "unclassified": 0
     },
-    "totalCandidates": 0,
+    "totalCandidates": 2,
     "sourceErrors": 0,
     "sourceWarnings": 0,
-    "resolvedRecordsSuppressed": 19
+    "resolvedRecordsSuppressed": 17
   },
   "publications": [],
-  "patents": [],
+  "patents": [
+    {
+      "type": "patent",
+      "confidence": "possible",
+      "canonicalId": "US20170111009A1",
+      "number": "US20170111009A1",
+      "titleEn": "Lc-tank oscillator having intrinsic low-pass filter",
+      "titleZh": "",
+      "inventorsEn": [
+        "Wei-Hao Chiu",
+        "Tzu-Chan Chueh",
+        "Ang-Sheng Lin",
+        "MediaTek Inc"
+      ],
+      "inventorsZh": "",
+      "assigneeEn": "",
+      "assigneeZh": "",
+      "jurisdiction": "United States",
+      "applicationNumber": "US15262003",
+      "priorityDate": "",
+      "filingDate": "2016-09-11",
+      "publicationDate": "",
+      "grantDate": "2019-09-24",
+      "documentStage": "Granted",
+      "legalStatus": "Granted",
+      "status": "Granted",
+      "abstract": "An oscillator for generating oscillation signals at two output terminals includes an inductor coupled between the two output terminals, a capacitor coupled between the two output terminals, two P-type transistors and two N-type transistors. Source electrodes of the two P-type transistors are coupled to a supply voltage, and gate electrodes of the two P-type transistors are coupled to the two output terminals, respectively. Source electrodes of the two N-type transistors are coupled to a supply voltage, gate electrodes of the two N-type transistors are coupled to the two output terminals, respectively, and drain electrodes of the two N-type transistors are coupled to drain electrodes of the two P-type transistors, respectively. In addition, the drain electrodes of the two N-type transistors are coupled to two internal nodes of the inductor.",
+      "classifications": [
+        "H",
+        "H03",
+        "H03B",
+        "H03B5/00",
+        "H03B5/08",
+        "H03B5/12",
+        "H03B5/1206",
+        "H03B5/1212",
+        "H03B5/1228",
+        "H03B5/1237",
+        "H03B5/1262",
+        "H03B5/1268",
+        "H03B2200/00",
+        "H03B2200/006",
+        "H03B2200/0082"
+      ],
+      "detectionNotes": [
+        "The publication number is not an alias of a verified record in patents.json.",
+        "The exact patent page lists Wei-Hao Chiu or 邱偉豪 as an inventor.",
+        "Name matching can still include a different person with the same name; verify assignee and technical field."
+      ],
+      "sources": [
+        {
+          "name": "Google Patents exact record",
+          "url": "https://patents.google.com/patent/US20170111009A1/en"
+        },
+        {
+          "name": "Google Patents search",
+          "url": "https://patents.google.com/?q=inventor%3D%22Wei-Hao+Chiu%22"
+        },
+        {
+          "name": "TIPO search",
+          "url": "https://twpat1.tipo.gov.tw/twpatc/twpatkm"
+        },
+        {
+          "name": "Espacenet",
+          "url": "https://worldwide.espacenet.com/"
+        },
+        {
+          "name": "WIPO PATENTSCOPE",
+          "url": "https://patentscope.wipo.int/search/en/search.jsf"
+        }
+      ],
+      "reviewKey": "patent:number:US20170111009A1"
+    },
+    {
+      "type": "patent",
+      "confidence": "possible",
+      "canonicalId": "EP2947775A1",
+      "number": "EP2947775A1",
+      "titleEn": "Charge pump with wide operating range",
+      "titleZh": "",
+      "inventorsEn": [
+        "Wei-Hao Chiu",
+        "Ang-Sheng Lin",
+        "MediaTek Inc"
+      ],
+      "inventorsZh": "",
+      "assigneeEn": "",
+      "assigneeZh": "",
+      "jurisdiction": "European Patent Office",
+      "applicationNumber": "EP151588589A",
+      "priorityDate": "",
+      "filingDate": "2015-03-12",
+      "publicationDate": "",
+      "grantDate": "2016-09-21",
+      "documentStage": "Granted",
+      "legalStatus": "Granted",
+      "status": "Granted",
+      "abstract": "A charge pump at least includes a current source, a first switch, a second switch, a level-shift circuit, and a capacitor. The first switch is coupled between the current source and an internal node. The capacitor is coupled between the internal node and the level-shift circuit. The second switch is coupled between the internal node and an output node. The first switch performs a closing-and-opening operation and the level-shift circuit performs a level-shift operation while the second switch is kept open and the internal node is isolated from the output node. The operating range of the charge pump is effectively widened by using the proposed design.",
+      "classifications": [
+        "de",
+        "fr",
+        "H",
+        "H03",
+        "H03L",
+        "H03L7/00",
+        "H03L7/06",
+        "H03L7/08",
+        "H03L7/085",
+        "H03L7/089",
+        "H03L7/0891",
+        "H03L7/0895",
+        "H02",
+        "H02M",
+        "H02M3/00",
+        "H02M3/02",
+        "H02M3/04",
+        "H02M3/06",
+        "H02M3/07",
+        "H03L7/0896",
+        "H02M1/00",
+        "H02M1/0003",
+        "H02M1/0025"
+      ],
+      "detectionNotes": [
+        "The publication number is not an alias of a verified record in patents.json.",
+        "The exact patent page lists Wei-Hao Chiu or 邱偉豪 as an inventor.",
+        "Name matching can still include a different person with the same name; verify assignee and technical field."
+      ],
+      "sources": [
+        {
+          "name": "Google Patents exact record",
+          "url": "https://patents.google.com/patent/EP2947775A1/en"
+        },
+        {
+          "name": "Google Patents search",
+          "url": "https://patents.google.com/?q=inventor%3D%22Wei-Hao+Chiu%22"
+        },
+        {
+          "name": "TIPO search",
+          "url": "https://twpat1.tipo.gov.tw/twpatc/twpatkm"
+        },
+        {
+          "name": "Espacenet",
+          "url": "https://worldwide.espacenet.com/"
+        },
+        {
+          "name": "WIPO PATENTSCOPE",
+          "url": "https://patentscope.wipo.int/search/en/search.jsf"
+        }
+      ],
+      "reviewKey": "patent:number:EP2947775A1"
+    }
+  ],
   "projects": [],
   "sources": [
     {
@@ -28,7 +180,7 @@
       "url": "https://pub.orcid.org/v3.0/0000-0003-4484-3117/works",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-07T17:43:50+08:00",
+      "checkedAt": "2026-12-10T20:22:32+08:00",
       "candidateCount": 2
     },
     {
@@ -36,7 +188,7 @@
       "url": "https://patents.google.com/?q=inventor%3D%22Wei-Hao+Chiu%22",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-07T17:43:51+08:00",
+      "checkedAt": "2026-12-10T20:22:33+08:00",
       "candidateCount": 10
     },
     {
@@ -44,7 +196,7 @@
       "url": "https://patents.google.com/?q=inventor%3D%22%E9%82%B1%E5%81%89%E8%B1%AA%22",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-07T17:43:55+08:00",
+      "checkedAt": "2026-12-10T20:22:36+08:00",
       "candidateCount": 10
     },
     {
@@ -52,7 +204,7 @@
       "url": "https://www.grb.gov.tw/advq?queryStr=%E9%82%B1%E5%81%89%E8%B1%AA&queryType=grb05",
       "status": "success",
       "message": "GRB Playwright discovery completed; 0 pending record(s) require review.",
-      "checkedAt": "2026-12-07T17:43:59+08:00",
+      "checkedAt": "2026-12-10T20:22:38+08:00",
       "candidateCount": 0
     }
   ],
