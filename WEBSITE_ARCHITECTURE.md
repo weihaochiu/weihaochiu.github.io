@@ -584,3 +584,5 @@ Publication Insights 載入 `publication-author-identity.js`，先依相符的 `
 可選的 `fundingScope: "total"` 讓卡片顯示 Total funding／總經費；既有 GRB 計畫仍顯示本期經費。兩個 GRB UI 模板與 `app.js` 使用相同標籤規則。排序以已記錄的金額比較，選單標為 Highest reported funding。`collection_pages.py` 為 Projects 的 app script 設定版本，`build_seo.py` 從計畫 JSON 同步首頁的靜態計畫數。既有日期狀態、搜尋、年度與角色篩選繼續使用同一份資料。
 
 `update_grb_projects.py` 的編號驗證接受可選的 `-MY` 正整數後綴，讓 `-MY4` 多年度計畫通過原有欄位檢查。`tests/test_grb_projects.py` 驗證單年度與多年度編號、錯誤後綴拒絕，以及年度同步對已確認完整期間、總經費與角色的保留。
+
+Projects 的頁面骨架由 `projects.html` 維護，年度圖表上方不顯示獨立的結果筆數。共用 `initCollection` 只在頁面有 `resultCount` 元素時更新筆數，讓計畫篩選與圖表在移除該元素後仍正常運作。

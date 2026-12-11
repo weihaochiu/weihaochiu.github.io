@@ -968,14 +968,14 @@ async function initCollection() {
       const familyTitle=g=>isSinglePatentFamily(g) ? title(g[0]) : g[0].family?.titleEn || title(g[0]);
       groups.sort((a,b)=>compareCollectionRows(a,b,mode,familyTitle,patentFamilyPrimaryDate));
       container.innerHTML=renderCollectionRows(groups,mode,patentFamilyCard,patentFamilyPrimaryDate,'patent-family-results');
-      count.textContent=groups.length;
+      if(count) count.textContent=groups.length;
       if(unit) unit.textContent=groups.length===1?'family shown':'families shown';
     } else {
       list.sort((a,b)=>name==='publications'?comparePublications(a,b,mode):compareCollectionRows(a,b,mode,title,date));
       const metric = name==='publications' && PUBLICATION_METRIC_SORTS[mode];
       const note = metric ? `<p class="chart-note">Highest ${esc(metric.label)} first. Equal values use the newest year first. Records without this metric appear last.</p>` : '';
       container.innerHTML=note+renderCollectionRows(list,mode,card,date);
-      count.textContent=list.length;
+      if(count) count.textContent=list.length;
       if(unit) unit.textContent=name==='patents'?'documents shown':'shown';
     }
   }

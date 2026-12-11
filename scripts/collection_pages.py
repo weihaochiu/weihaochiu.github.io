@@ -61,7 +61,7 @@ def update_filter_bar(page, kind):
         raise ValueError(f'Missing filter bar for {kind}')
     if kind == 'projects':
         result = re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?(?=")',
-                        lambda match: match[1] + '?v=project-funding-20261211', result)
+                        lambda match: match[1] + '?v=project-layout-20261211', result)
     return result
 
 

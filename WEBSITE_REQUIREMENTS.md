@@ -46,6 +46,7 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 
 - Patents supports family and document views, year checkboxes, jurisdiction, Invention patent / Utility model, document stage, assignee and text search. Apply all filters to the same document before counting or grouping families. An application without a confirmed patent type appears under All patent types. Families use the earliest matching document date. Both views offer newest, oldest and both title directions.
 - Projects supports search, active-year checkboxes, funding agency, status and role. A project matches any selected year in its period and appears once. Always offer Ongoing, Completed, Principal Investigator (計畫主持人) and Co-Principal Investigator (共同主持人), including zero-result roles. Offer Upcoming when a future project exists.
+- Projects omits the standalone result count above the annual chart.
 - Use the current calendar date in Asia/Taipei for project status. The start and end dates are inclusive. Recalculate after local midnight or on returning to the page. Use the recorded status when the dates cannot determine the result. The card and status filter use the same value.
 - Projects offers start date in either direction, Title A–Z / Z–A across years and highest reported funding in NT dollars. Cards distinguish confirmed total funding from GRB current-period funding. Genuine zero funding ranks above an unknown amount. Patent and project URLs preserve filters, view and sort.
 
