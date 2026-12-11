@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:23:41Z",
+  "generatedAt": "2026-12-11T16:25:38Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 315,
-    "activeUsers": 158,
-    "sessions": 174,
-    "engagementRate": 0.22413793103448276
+    "pageViews": 409,
+    "activeUsers": 188,
+    "sessions": 217,
+    "engagementRate": 0.23963133640552994
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,28 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 238,
-      "activeUsers": 87
+      "pageViews": 333,
+      "activeUsers": 118
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 99,
-      "activeUsers": 95
+      "pageViews": 115,
+      "activeUsers": 103
+    },
+    {
+      "title": "About | Wei-Hao Chiu",
+      "path": "/about.html",
+      "pageViews": 30,
+      "activeUsers": 13
+    },
+    {
+      "title": "International Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/international-journals/",
+      "pageViews": 28,
+      "activeUsers": 7
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -57,22 +69,28 @@
       "activeUsers": 9
     },
     {
-      "title": "International Journal Publications | Wei-Hao Chiu",
-      "path": "/publications/international-journals/",
+      "title": "News | Wei-Hao Chiu",
+      "path": "/news.html",
       "pageViews": 16,
+      "activeUsers": 5
+    },
+    {
+      "title": "Patents | Wei-Hao Chiu",
+      "path": "/patents.html",
+      "pageViews": 14,
       "activeUsers": 6
     },
     {
-      "title": "News | Wei-Hao Chiu",
-      "path": "/news.html",
-      "pageViews": 13,
-      "activeUsers": 4
+      "title": "Research Projects | Wei-Hao Chiu",
+      "path": "/projects.html",
+      "pageViews": 11,
+      "activeUsers": 3
     },
     {
-      "title": "About | Wei-Hao Chiu",
-      "path": "/about.html",
+      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
+      "path": "/index.html",
       "pageViews": 11,
-      "activeUsers": 9
+      "activeUsers": 4
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
@@ -81,16 +99,16 @@
       "activeUsers": 10
     },
     {
-      "title": "Patents | Wei-Hao Chiu",
-      "path": "/patents.html",
-      "pageViews": 10,
-      "activeUsers": 4
-    },
-    {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
       "path": "/news/nstc-2025-energy-research-meeting.html",
       "pageViews": 9,
       "activeUsers": 4
+    },
+    {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
+      "pageViews": 9,
+      "activeUsers": 3
     },
     {
       "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
@@ -99,14 +117,8 @@
       "activeUsers": 2
     },
     {
-      "title": "Conference Publications | Wei-Hao Chiu",
-      "path": "/publications/conferences/",
-      "pageViews": 7,
-      "activeUsers": 2
-    },
-    {
-      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
-      "path": "/index.html",
+      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
+      "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
       "pageViews": 7,
       "activeUsers": 4
     },
@@ -121,25 +133,13 @@
       "path": "/publications/wcpec-9-2026-green-solvents.html",
       "pageViews": 6,
       "activeUsers": 5
-    },
-    {
-      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
-      "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
-      "pageViews": 6,
-      "activeUsers": 4
-    },
-    {
-      "title": "PVSEC-35 in Numazu | Wei-Hao Chiu",
-      "path": "/news/pvsec-35-2024-numazu.html",
-      "pageViews": 5,
-      "activeUsers": 1
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 168,
-      "activeUsers": 152
+      "sessions": 211,
+      "activeUsers": 182
     },
     {
       "channel": "Organic Search",
@@ -155,20 +155,31 @@
       "channel": "Referral",
       "sessions": 1,
       "activeUsers": 1
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 1,
+      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 168,
-      "activeUsers": 152
+      "sessions": 211,
+      "activeUsers": 182
     },
     {
       "source": "bing",
       "medium": "organic",
       "sessions": 3,
       "activeUsers": 3
+    },
+    {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 1,
+      "activeUsers": 1
     },
     {
       "source": "chatgpt.com",
@@ -192,8 +203,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 41,
-      "pageViews": 43
+      "activeUsers": 53,
+      "pageViews": 54
     },
     {
       "country": "China",
@@ -201,19 +212,29 @@
       "pageViews": 29
     },
     {
-      "country": "Brazil",
-      "activeUsers": 12,
-      "pageViews": 12
+      "country": "Taiwan",
+      "activeUsers": 15,
+      "pageViews": 227
     },
     {
-      "country": "Taiwan",
-      "activeUsers": 12,
-      "pageViews": 160
+      "country": "Brazil",
+      "activeUsers": 13,
+      "pageViews": 13
     },
     {
       "country": "India",
-      "activeUsers": 9,
-      "pageViews": 14
+      "activeUsers": 10,
+      "pageViews": 15
+    },
+    {
+      "country": "Mexico",
+      "activeUsers": 6,
+      "pageViews": 6
+    },
+    {
+      "country": "Colombia",
+      "activeUsers": 4,
+      "pageViews": 4
     },
     {
       "country": "Hong Kong",
@@ -241,17 +262,12 @@
       "pageViews": 4
     },
     {
-      "country": "Ecuador",
-      "activeUsers": 3,
-      "pageViews": 3
-    },
-    {
-      "country": "Mexico",
-      "activeUsers": 3,
-      "pageViews": 3
-    },
-    {
       "country": "Türkiye",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
+      "country": "Ecuador",
       "activeUsers": 3,
       "pageViews": 3
     },
@@ -259,31 +275,30 @@
       "country": "United Kingdom",
       "activeUsers": 3,
       "pageViews": 3
-    },
-    {
-      "country": "Bangladesh",
-      "activeUsers": 2,
-      "pageViews": 2
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 153
+      "activeUsers": 182
     },
     {
       "device": "mobile",
-      "activeUsers": 5
+      "activeUsers": 6
     }
   ],
   "academicEvents": [
     {
       "eventName": "patent_click",
-      "eventCount": 6
+      "eventCount": 10
     },
     {
       "eventName": "doi_click",
-      "eventCount": 1
+      "eventCount": 3
+    },
+    {
+      "eventName": "orcid_click",
+      "eventCount": 2
     },
     {
       "eventName": "openalex_click",
