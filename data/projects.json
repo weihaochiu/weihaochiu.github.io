@@ -155,7 +155,33 @@
     "fundingNote": "Total funding for 1 Aug. 2022 to 31 Jul. 2026, confirmed by the user-provided project record.",
     "dataSource": "User-provided project record",
     "grbId": "18135893",
-    "grbSourceUrl": "https://www.grb.gov.tw/search/planDetail?id=18135893"
+    "grbSourceUrl": "https://www.grb.gov.tw/search/planDetail?id=18135893",
+    "abstractZh": "本研究旨在開發適用於低地球軌道(Low Earth Orbit, LEO)衛星之高效率、高可靠度鈣鈦礦太陽能電池，針對太空環境中高真空、游離輻射、持續光照及極端溫度變化，透過材料組成調控、缺陷鈍化及複合環境應力測試，探討鈣鈦礦材料之光電特性、環境穩定性與元件失效機制。首先，本研究探討不同鹵化銫添加物(CsCl、CsBr及CsI)對鈣鈦礦薄膜(PVSK)結晶行為、晶相形成及光電特性之影響。結果顯示，CsI添加可有效改善鈣鈦礦薄膜之結晶品質、降低PbI2殘留及鈣鈦礦缺陷，使元件光電轉換效率由17.45 %提升至20.29 %。此外，本研究建立原位變溫光致發光(in situ temperature-dependent photoluminescence, PL)量測平台，分析鈣鈦礦薄膜於77~303 K溫度範圍內之光致發光特性、溫度相關載子復合與可能之晶相變化，建立材料組成與低溫光物理特性之關聯。接著本研究進一步導入含氟聚合物PVDF與PVDF-HFP，藉由調控晶粒生長及缺陷分布提升元件性能，其中PVDF-HFP修飾元件之光電轉換效率進一步提升至22.54 %。\n在優化鈣鈦礦材料後，本研究針對模擬太空環境下可靠度進行測試，PVDF-HFP修飾元件於2×10-7 Torr高真空環境存放600小時後，仍維持約初始效率的70 %，並展現較佳之伽瑪射線耐受能力。接著，在比較載子傳輸層高溫穩定性後，進一步採用穩定性較佳的MeO-2PACz及PCBM作為載子傳輸層，並將修飾策略延伸至反式鈣鈦礦太陽能電池，於真空照光1,000小時後，封裝修飾元件仍維持85.1 %的初始效率；在100 °C真空熱應力下，T80壽命由約150小時延長至500小時。透過光電特性與界面分析證實高溫下PVSK/PCBM界面劣化為非輻射復合增加與元件性能衰退的重要因素之一，為此本研究亦建立溫度依賴之可靠度評估方法。\n綜上所述，本研究透過鹵化銫組成調控、含氟聚合物修飾及原位變溫光學量測平台之建立，改善鈣鈦礦太陽能電池之效率與環境耐受性，並結合模擬太空環境測試釐清材料缺陷、界面劣化與元件可靠度之關聯，為後續開發低軌衛星用高效率、輕量化鈣鈦礦太陽能電池與模組提供重要技術基礎。",
+    "abstractEn": "This research aims to develop high-efficiency and highly reliable perovskite solar cells (PSCs) for low Earth orbit (LEO) satellite applications. To address the challenges posed by the harsh space environment, including high vacuum, ionizing radiation, continuous illumination, and extreme temperature variations, this research systematically investigates the optoelectronic properties, environmental stability, and degradation mechanisms of PSCs through compositional engineering, defect passivation, and combined environmental stress testing. First, the effects of different cesium halide additives (CsCl, CsBr, and CsI) on perovskite crystallization, phase formation, and optoelectronic properties were investigated. The results demonstrate that CsI incorporation effectively improves perovskite film crystallinity, reduces residual PbI₂ and defect-related losses, and enhances the power conversion efficiency (PCE) from 17.45 % to 20.29 %. In addition, an in situ temperature-dependent photoluminescence (PL) measurement system was established to investigate the emission characteristics, temperature-dependent carrier recombination behavior, and possible phase transitions of perovskite films over a temperature range of 77~303 K, providing insights into the relationship between material composition and low-temperature photophysical properties. Subsequently, fluorinated polymers, including poly(vinylidene fluoride) (PVDF) and poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP), were introduced to regulate crystal growth and passivate defects, further improving device performance. Among these approaches, PVDF-HFP-modified PSCs achieved a PCE of 22.54 %.\nFollowing material optimization, the reliability of PSCs under simulated space-relevant conditions was systematically evaluated. PVDF-HFP-modified devices retained approximately 70 % of their initial PCE after 600 h of exposure to a high-vacuum environment of 2 × 10-7 Torr and exhibited improved tolerance to gamma irradiation. Furthermore, based on comparative investigations of the thermal stability of charge transport layers, MeO-2PACz and PCBM were selected as hole- and electron-selective materials, respectively, and the PVDF-HFP modification strategy was extended to inverted (p-i-n) PSCs. Under combined vacuum and continuous illumination stress, encapsulated PVDF-HFP-modified devices retained 85.1 % of their initial PCE after 1,000 h. Under vacuum thermal stress at 100 °C, the T80 lifetime was extended from approximately 150 h to 500 h. Comprehensive optoelectronic and interfacial analyses revealed that thermally induced degradation at the perovskite/PCBM interface is a major contributor to enhanced nonradiative recombination and device performance losses. Furthermore, a temperature-dependent reliability assessment approach was established to evaluate device degradation behavior and operational lifetime.\nOverall, this study demonstrates that cesium halide compositional engineering, fluorinated polymer modification, and in situ temperature-dependent optical characterization can effectively improve the photovoltaic performance and environmental tolerance of PSCs. By integrating simulated space-environment testing with systematic degradation and interfacial analyses, this research establishes important relationships among material defects, interfacial degradation, and device reliability. These findings provide a valuable technical foundation for the future development of high-efficiency, lightweight, and reliable perovskite solar cells and modules for LEO satellite applications.",
+    "keywordsZh": [
+      "鈣鈦礦太陽能電池",
+      "低軌衛星",
+      "PVDF-HFP",
+      "缺陷鈍化",
+      "極端溫度變化",
+      "高真空",
+      "伽瑪射線",
+      "可靠度"
+    ],
+    "keywordsEn": [
+      "Perovskite solar cells",
+      "Low Earth orbit satellites",
+      "PVDF-HFP",
+      "Defect passivation",
+      "Extreme temperature variations",
+      "High vacuum",
+      "Gamma irradiation",
+      "Device reliability"
+    ],
+    "abstractSource": "GRB",
+    "keywordsSource": "GRB",
+    "grbContentSourceUrl": "https://www.grb.gov.tw/search/planDetail?id=18135893",
+    "grbContentLastChecked": "2026-12-11T13:01:33+08:00"
   },
   {
     "titleEn": "Innovative Prototype Project: Rapid Testing Module for Flow-Battery Materials and Systems",
