@@ -181,7 +181,17 @@
     "abstractSource": "GRB",
     "keywordsSource": "GRB",
     "grbContentSourceUrl": "https://www.grb.gov.tw/search/planDetail?id=18135893",
-    "grbContentLastChecked": "2026-12-11T13:01:33+08:00"
+    "grbContentLastChecked": "2026-12-11T13:01:33+08:00",
+    "grbSystemNumber": "PB11408-4086",
+    "researchNatureZh": "技術發展",
+    "researchMethodZh": "學術補助",
+    "researchFieldZh": "能源工程；",
+    "institutionZh": "長庚大學化工與材料工程學系（所）",
+    "researchersRaw": "李坤穆 徐任甫",
+    "yearRaw": "114年",
+    "periodRaw": "11408 ~ 11507",
+    "fundingRaw": "2440千元",
+    "grbLastChanged": "2026-12-11T13:08:37+08:00"
   },
   {
     "titleEn": "Innovative Prototype Project: Rapid Testing Module for Flow-Battery Materials and Systems",
