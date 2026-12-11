@@ -44,7 +44,7 @@ def filter_bar(kind):
     elif kind == 'projects':
         fields.extend([select_field('Funding agency', 'agencyFilter'), select_field('Project status', 'statusFilter'),
                        select_field('Project role', 'roleFilter')])
-        sort.append(('funding-desc', 'Highest current-period funding (NT$)'))
+        sort.append(('funding-desc', 'Highest reported funding (NT$)'))
     else:
         sort.extend([('citations-desc', 'Most cited (Google Scholar)'), ('openalex-citations-desc', 'Most cited (OpenAlex)'),
                      ('crossref-citations-desc', 'Most cited (Crossref)'), ('fwci-desc', 'Highest FWCI (OpenAlex)'),
@@ -59,6 +59,9 @@ def update_filter_bar(page, kind):
     result, count = re.subn(pattern, lambda _: filter_bar(kind), page, count=1, flags=re.S)
     if not count:
         raise ValueError(f'Missing filter bar for {kind}')
+    if kind == 'projects':
+        result = re.sub(r'(assets/js/app\.js)(?:\?[^"\s]*)?(?=")',
+                        lambda match: match[1] + '?v=project-funding-20261211', result)
     return result
 
 

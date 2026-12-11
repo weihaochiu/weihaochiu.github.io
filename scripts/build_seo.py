@@ -633,7 +633,8 @@ def main():
   home_path=ROOT/'index.html'
   home=home_path.read_text(encoding='utf-8')
   patent_count=len(json.loads((ROOT/'data/patents.json').read_text(encoding='utf-8')))
-  for key,count in [('publications',core_count),('scholarly-outputs',research_count),('patents',patent_count)]:
+  project_count=len(json.loads((ROOT/'data/projects.json').read_text(encoding='utf-8')))
+  for key,count in [('publications',core_count),('scholarly-outputs',research_count),('patents',patent_count),('projects',project_count)]:
     home=re.sub(r'(data-output-count="'+key+r'">)\d+',lambda match:match[1]+str(count),home)
   home_path.write_text(home,encoding='utf-8')
   mp=ROOT/'data/site_meta.json'; meta=json.loads(mp.read_text(encoding='utf-8')); meta.update({'version':'v26','lastUpdated':TODAY,'coreJournalPublications':core_count,'scholarlyOutputs':research_count,'thesesAndDissertations':thesis_count,'notes':f'V26 displays {thesis_count} theses and dissertations separately while retaining {research_count} research publications and {core_count} core international journal publications for publication analytics.'}); mp.write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

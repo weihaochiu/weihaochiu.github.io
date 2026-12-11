@@ -3,7 +3,7 @@
 > Repository：<https://github.com/weihaochiu/weihaochiu.github.io>  
 > 正式網站：<https://weihaochiu.github.io/>  
 > 預設分支：`main`  
-> 本文件盤點日期：2026-12-10
+> 本文件盤點日期：2026-12-11
 > 本文件用途：作為網站的單一架構索引。每次修改網站、資料格式、自動化流程、外部連結或分析功能時，必須同步更新本文件，並完成第 12 節的回歸檢查，避免原有功能遺失。
 
 ## 1. 網站定位與技術架構
@@ -85,7 +85,7 @@ flowchart TD
 
 Checkbox years use repeated `year` query parameters. List links pass the active filters to detail pages. The list history entry stores the clicked record and its viewport offset. A matching same-tab return restores that entry. A direct visit uses the category link and record anchor. Theses render directly without filter controls.
 
-Patent filters apply to enriched document rows before family grouping. Family dates come from matching members. Projects use their full active-year interval and the Asia/Taipei calendar date for status, with recorded status as fallback. Cards and filters share the status calculation and date rollover. Funding comparisons use current-period NT dollars. Regression tests cover sorting, filters, date boundaries and generated pages.
+Patent filters apply to enriched document rows before family grouping. Family dates come from matching members. Projects use their full active-year interval and the Asia/Taipei calendar date for status, with recorded status as fallback. Cards and filters share the status calculation and date rollover. Funding comparisons use reported NT dollar amounts; cards identify total funding separately from current-period funding. Regression tests cover sorting, filters, date boundaries and generated pages.
 
 ### 4.3 圖片與 PWA 資源
 
@@ -119,7 +119,7 @@ Patent filters apply to enriched document rows before family grouping. Family da
 | `data/publications.json` | 40 筆成果的單一核心資料源。除出版與作者欄位外，每筆保存 `internationalCollaboration` 狀態、國家、合作機構、證據、信心、人工鎖定與輸入指紋。 | Publications、Research、首頁、個別論文頁、Insights、所有 citation/OA 更新 scripts、SEO build |
 | `data/publication_taxonomy.json` | category labels、theme options 與每篇 publication 分類 mapping。 | Publications filter、分類一致性 |
 | `data/patents.json` | 14 筆專利；含中英文名稱、發明人、assignee、jurisdiction、number、status、date、URL。 | Patents、首頁統計 |
-| `data/projects.json` | 4 筆計畫；含中英文標題、機構、計畫編號、期間、角色、scope、URL。 | Projects、首頁統計 |
+| `data/projects.json` | 5 筆計畫；含中英文標題、機構、計畫編號、期間、角色、scope、URL 與已確認經費。 | Projects、首頁統計 |
 | `data/awards.json` | 11 筆獎項；含中英文標題、機構、獲獎人、作品、日期、type、URL。 | About/Awards、首頁統計 |
 | `data/research_areas.json` | Research 頁的研究領域、內容與代表論文設定。 | `research.js` |
 | `data/site_meta.json` | 網站 version、lastUpdated 與 notes。 | footer、SEO build |
@@ -576,3 +576,9 @@ The card uses the original PNG logo from the [society website](https://www.photo
 Publication Insights 載入 `publication-author-identity.js`，先依相符的 `authorships.authorId` 查作者目錄，再以 `name`、`displayName`、`nameZh` 與 `aliases` 對應。Pending 表、合作網路節點及共同篇數均以作者 id 計算；同一篇的中英文別名只計一次。姓名正規化沿用 `app.js` 的 Unicode 字母、數字與組合音標規則。姓名對應多個 id 時保留待核對狀態，避免任意合併同名者。圖表、作者卡與 CSV 顯示目錄姓名，搜尋也接受中文及別名。學位論文仍排除於研究分析。
 
 四個指定 MDPI PDF 的 `version` 參數在 `data/unpaywall.json` 與 `update_unpaywall.py` 的 URL 處理處同步移除，避免 API 更新後恢復。四張使用中的服務 logo 改用無空白檔名，首頁引用同步更新。SDSE 2025 連結以明志科技大學公告為目的地。靜態頁面由 `build_seo.py` 及 `build_patent_pages.py` 依序產生。`tests/publication_author_identity.test.js` 與 `tests/test_website_audit.py` 驗證中文識別、別名合併、逐篇去重、PDF URL，以及兩筆人工國內合作判定的自動更新保護。
+
+## 計畫資料更新（2026-12-11）
+
+`data/projects.json` 保存三項國科會與兩項校內計畫。低軌衛星鈣鈦礦計畫的共同主持人角色、2022-08-01 至 2026-07-31 期間及 NT$8,978,000 總經費依使用者提供的計畫紀錄；英文題名與 GRB 連結由長庚學術能量集萃核對。GRB 的年度資料只補空白欄位，保留已確認的完整期間、角色與經費。
+
+可選的 `fundingScope: "total"` 讓卡片顯示 Total funding／總經費；既有 GRB 計畫仍顯示本期經費。兩個 GRB UI 模板與 `app.js` 使用相同標籤規則。排序以已記錄的金額比較，選單標為 Highest reported funding。`collection_pages.py` 為 Projects 的 app script 設定版本，`build_seo.py` 從計畫 JSON 同步首頁的靜態計畫數。既有日期狀態、搜尋、年度與角色篩選繼續使用同一份資料。

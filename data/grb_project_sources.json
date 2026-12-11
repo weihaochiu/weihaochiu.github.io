@@ -12,6 +12,12 @@
   ],
   "knownPlans": [
     {
+      "grbId": "18135893",
+      "number": "NSTC111-2223-E182-001-MY4",
+      "url": "https://www.grb.gov.tw/search/planDetail?id=18135893",
+      "autoManaged": true
+    },
+    {
       "grbId": "18623445",
       "number": "NSTC114-2622-E182-006",
       "url": "https://www.grb.gov.tw/search/planDetail?id=18623445",

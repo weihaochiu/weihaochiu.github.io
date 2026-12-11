@@ -393,16 +393,33 @@ test('project status uses inclusive Taipei dates and shares active years without
     assert.equal(page.context.projectStatus(grb,day),status);
   }
   assert.deepEqual(Array.from(page.context.projectYears(grb)),[2026,2027]);
-  assert.equal(page.count(),2);
+  assert.equal(page.count(),3);
   page.select('roleFilter','co-pi');
-  assert.equal(page.count(),0);
+  assert.equal(page.count(),1);
+  assert.match(page.html(),/NSTC111-2223-E182-001-MY4/);
   page.select('roleFilter','pi');
   assert.equal(page.count(),2);
   const compare=(a,b)=>page.context.compareCollectionRows(a,b,'funding-desc',p=>p.title||'',p=>p.date||'');
   assert.ok(compare({fundingAmountTwd:0},{fundingAmountTwd:null})<0);
   assert.ok(compare({fundingAmountK:2},{fundingAmountTwd:1500})<0);
   page.elements['#clearFilters'].listeners.click();
-  assert.equal(page.count(),4);
+  assert.equal(page.count(),5);
   page.select('sortFilter','funding-desc');
   assert.doesNotMatch(page.html(),/class="year-group"/);
+});
+
+test('project funding distinguishes a confirmed total from GRB current-period funding',()=>{
+  const context=loadApp();
+  const total=readData('projects').find(p=>p.number==='NSTC111-2223-E182-001-MY4');
+  const html=context.projectCard(total);
+  assert.match(html,/Total funding:<\/strong> NT\$8,978,000/);
+  assert.match(html,/總經費 8,978 千元/);
+  assert.doesNotMatch(html,/GRB-reported funding|本期經費/);
+  assert.match(html,/Co-Principal Investigator · 共同主持人/);
+  assert.equal(context.projectStatus(total,'2026-07-31'),'Ongoing');
+  assert.equal(context.projectStatus(total,'2026-08-01'),'Completed');
+  assert.deepEqual(Array.from(context.projectYears(total)),[2022,2023,2024,2025,2026]);
+  const current=context.projectCard({...total,fundingScope:undefined,fundingSource:'GRB'});
+  assert.match(current,/GRB-reported funding/);
+  assert.match(current,/本期經費/);
 });

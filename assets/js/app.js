@@ -663,7 +663,9 @@ function projectResearchDetails(p){
 }
 function projectCard(p){
   const funding=formatProjectFunding(p);
-  const fundingRow=funding?`<p class="meta-row"><strong>GRB-reported funding:</strong> ${esc(funding)}${p.fundingAmountK?` <span lang="zh-Hant">（本期經費 ${esc(Number(p.fundingAmountK).toLocaleString())} 千元）</span>`:''}</p>`:'';
+  const totalFunding=p.fundingScope==='total';
+  const fundingLabel=totalFunding?'Total funding':p.fundingSource==='GRB'?'GRB-reported funding':'Funding';
+  const fundingRow=funding?`<p class="meta-row"><strong>${fundingLabel}:</strong> ${esc(funding)}${p.fundingAmountK?` <span lang="zh-Hant">（${totalFunding?'總經費':'本期經費'} ${esc(Number(p.fundingAmountK).toLocaleString())} 千元）</span>`:''}</p>`:'';
   const agency=p.agencyEn||p.agencyZh||'';
   const summary=p.scopeEn?`<p class="summary">${esc(p.scopeEn)}</p>`:'';
   const autoAdded=p.autoAddedFromGRB?'<span class="card-label">GRB auto-synced</span>':'';

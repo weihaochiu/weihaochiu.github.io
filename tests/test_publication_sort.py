@@ -24,7 +24,7 @@ class PublicationSortTests(unittest.TestCase):
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
 
     @unittest.skipUnless(shutil.which("node"), "Node.js is required for award rendering tests")
-    def test_awards_survive_grb_project_ui_refresh(self):
+    def test_awards_and_project_funding_survive_grb_project_ui_refresh(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         from update_grb_projects import patch_project_ui
         from update_grb_project_content import patch_ui
@@ -43,7 +43,7 @@ class PublicationSortTests(unittest.TestCase):
                 with self.subTest(updater=name):
                     refresh()
                     result = subprocess.run(
-                        [shutil.which("node"), "--test", "--test-name-pattern=awards", "tests/publication_sort.test.js"],
+                        [shutil.which("node"), "--test", "--test-name-pattern=awards|project funding", "tests/publication_sort.test.js"],
                         cwd=ROOT,
                         env={**os.environ, "COLLECTION_APP_JS_PATH": str(app_path)},
                         capture_output=True,

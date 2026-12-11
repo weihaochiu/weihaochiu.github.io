@@ -47,7 +47,7 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 - Patents supports family and document views, year checkboxes, jurisdiction, Invention patent / Utility model, document stage, assignee and text search. Apply all filters to the same document before counting or grouping families. An application without a confirmed patent type appears under All patent types. Families use the earliest matching document date. Both views offer newest, oldest and both title directions.
 - Projects supports search, active-year checkboxes, funding agency, status and role. A project matches any selected year in its period and appears once. Always offer Ongoing, Completed, Principal Investigator (計畫主持人) and Co-Principal Investigator (共同主持人), including zero-result roles. Offer Upcoming when a future project exists.
 - Use the current calendar date in Asia/Taipei for project status. The start and end dates are inclusive. Recalculate after local midnight or on returning to the page. Use the recorded status when the dates cannot determine the result. The card and status filter use the same value.
-- Projects offers start date in either direction, Title A–Z / Z–A across years and highest current-period funding in NT dollars. Genuine zero funding ranks above an unknown amount. Patent and project URLs preserve filters, view and sort.
+- Projects offers start date in either direction, Title A–Z / Z–A across years and highest reported funding in NT dollars. Cards distinguish confirmed total funding from GRB current-period funding. Genuine zero funding ranks above an unknown amount. Patent and project URLs preserve filters, view and sort.
 
 ## Publication Open Access and sharing — 15 July 2026
 
@@ -279,3 +279,8 @@ Mobile centers the widget pair and opens PlumX popovers above the graphic; Altme
 - 作者合併須保留已確認資料與來源，更新 publication 參照後才移除重複條目。只依人工報告的 exact 值更新驗證狀態、日期與個人識別資料；不得用預期統計反推身分或補入同名者的 ORCID。
 - 指定的四個 MDPI PDF 移除 `version` query 參數；Unpaywall 更新須保留此修正及其他 query 參數。SDSE 2025 的活動連結使用 `https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw`。首頁服務 logo 使用無空白檔名。
 - `10.1021/jp805239k` 與 `10.1002/advs.77623` 的人工 `domestic` 判定保留 `manualOverride: true`，不得因錯誤 OpenAlex 機構資料重新分類。國際合作統計讀取已保存的判定，人工校正保留來源與評估日期。
+
+## 計畫紀錄（2026-12-11）
+
+- 納入使用者確認的低軌衛星鈣鈦礦太陽能電池與模組計畫：`NSTC111-2223-E182-001-MY4`、共同主持人、2022-08-01 至 2026-07-31、已結案、總經費 NT$8,978,000。保留兩項校內計畫，計畫總數為五項。
+- `fundingScope: "total"` 表示完整期間的總經費，不能標為 GRB 本期經費；經費來源與註記保留於 JSON。GRB 自動同步只補空白欄位，不得以單一年度的資料覆蓋已確認的期間、角色與經費。首頁計畫數由同一份 JSON 產生。
