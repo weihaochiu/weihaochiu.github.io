@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-10T16:56:18Z",
+  "lastSuccessfulUpdate": "2026-12-11T18:17:57Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -79,11 +79,11 @@
       "openAlexId": "W4415443362",
       "url": "https://openalex.org/W4415443362",
       "citationCount": 13,
-      "fwci": 2.1508,
-      "citationPercentile": 0.87363902,
+      "fwci": 2.1187,
+      "citationPercentile": 0.87160259,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.1002/asia.70245": {
       "status": "verified",
@@ -131,8 +131,8 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3293,
-      "citationPercentile": 0.41829164,
+      "fwci": 0.3259,
+      "citationPercentile": 0.41456559,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-08T11:01:30.141942"
@@ -144,11 +144,11 @@
       "openAlexId": "W4404830134",
       "url": "https://openalex.org/W4404830134",
       "citationCount": 17,
-      "fwci": 1.4692,
-      "citationPercentile": 0.80413336,
+      "fwci": 1.4593,
+      "citationPercentile": 0.80254307,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-08T11:01:30.141942"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.1016/j.mtchem.2024.102329": {
       "status": "verified",
@@ -157,8 +157,8 @@
       "openAlexId": "W4402883453",
       "url": "https://openalex.org/W4402883453",
       "citationCount": 13,
-      "fwci": 1.1285,
-      "citationPercentile": 0.73962606,
+      "fwci": 1.116,
+      "citationPercentile": 0.73662923,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
@@ -170,8 +170,8 @@
       "openAlexId": "W4400613411",
       "url": "https://openalex.org/W4400613411",
       "citationCount": 16,
-      "fwci": 1.3889,
-      "citationPercentile": 0.79105325,
+      "fwci": 1.3735,
+      "citationPercentile": 0.78827768,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
@@ -287,11 +287,11 @@
       "openAlexId": "W4289524742",
       "url": "https://openalex.org/W4289524742",
       "citationCount": 12,
-      "fwci": 0.7242,
-      "citationPercentile": 0.61892981,
+      "fwci": 0.7226,
+      "citationPercentile": 0.61777034,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.3390/polym14081580": {
       "status": "verified",
@@ -339,11 +339,11 @@
       "openAlexId": "W3195032786",
       "url": "https://openalex.org/W3195032786",
       "citationCount": 13,
-      "fwci": 0.3382,
-      "citationPercentile": 0.42179545,
+      "fwci": 0.3367,
+      "citationPercentile": 0.4180763,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.3390/nano11061607": {
       "status": "verified",
@@ -352,11 +352,11 @@
       "openAlexId": "W3174093177",
       "url": "https://openalex.org/W3174093177",
       "citationCount": 9,
-      "fwci": 0.4895,
-      "citationPercentile": 0.5288066,
+      "fwci": 0.488,
+      "citationPercentile": 0.52628377,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-05T11:01:43.913822"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.1016/j.jpowsour.2012.12.094": {
       "status": "verified",
@@ -417,8 +417,8 @@
       "openAlexId": "W2075277742",
       "url": "https://openalex.org/W2075277742",
       "citationCount": 59,
-      "fwci": 3.8891,
-      "citationPercentile": 0.93493635,
+      "fwci": 3.8472,
+      "citationPercentile": 0.933978,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-12-04T08:57:22.847569"
@@ -455,12 +455,12 @@
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "openAlexId": "W2053005710",
       "url": "https://openalex.org/W2053005710",
-      "citationCount": 43,
-      "fwci": 2.4256,
-      "citationPercentile": 0.87731404,
+      "citationCount": 42,
+      "fwci": 2.4113,
+      "citationPercentile": 0.87640234,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.1039/b902595m": {
       "status": "verified",
@@ -481,12 +481,12 @@
       "title": "Formation of Branched ZnO Nanowires from Solvothermal Method and Dye-Sensitized Solar Cells Applications",
       "openAlexId": "W2055166593",
       "url": "https://openalex.org/W2055166593",
-      "citationCount": 293,
-      "fwci": 11.4805,
-      "citationPercentile": 0.98998906,
+      "citationCount": 292,
+      "fwci": 11.4211,
+      "citationPercentile": 0.98991958,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.1016/j.optcom.2004.10.003": {
       "status": "verified",
@@ -533,7 +533,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
+      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
     },
     "10.7567/ssdm.2010.p-14-13": {
       "status": "verified",
