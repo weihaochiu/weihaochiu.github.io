@@ -278,7 +278,7 @@ def validate_fixed_record(fields: dict[str, str]) -> None:
         raise UpdateError(f"Missing exact GRB labels: {', '.join(missing)}")
     if not re.fullmatch(r"PB\d{5}-\d{4}", fields["systemId"]):
         raise UpdateError("GRB system number does not match PB#####-####")
-    if not re.fullmatch(r"(?:NSTC|MOST|NSC)\d{3}-\d{4}-[A-Z]\d{3}-\d{3}", fields["number"]):
+    if not re.fullmatch(r"(?:NSTC|MOST|NSC)\d{3}-\d{4}-[A-Z]\d{3}-\d{3}(?:-MY[1-9]\d*)?", fields["number"]):
         raise UpdateError("GRB plan number does not match the approved fixed format")
     if len(fields["titleZh"]) < 8 or not re.search(r"[\u3400-\u9fff]", fields["titleZh"]):
         raise UpdateError("GRB Chinese title does not match the approved fixed format")
@@ -822,6 +822,11 @@ def run_self_test() -> int:
     assert parsed["endDate"] == "2026-10-31"
     assert parsed["number"] == "NSTC114-0000-E182-001"
     assert parsed["grbSystemNumber"] == "PB11411-0001"
+    multi_year = parse_plan_html(
+        sample.replace("NSTC114-0000-E182-001", "NSTC111-2223-E182-001-MY4"),
+        "https://www.grb.gov.tw/search/planDetail?id=18135893",
+    )
+    assert multi_year["number"] == "NSTC111-2223-E182-001-MY4"
 
     rendered_sample = """
     <html><body>

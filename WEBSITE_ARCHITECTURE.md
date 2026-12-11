@@ -582,3 +582,5 @@ Publication Insights 載入 `publication-author-identity.js`，先依相符的 `
 `data/projects.json` 保存三項國科會與兩項校內計畫。低軌衛星鈣鈦礦計畫的共同主持人角色、2022-08-01 至 2026-07-31 期間及 NT$8,978,000 總經費依使用者提供的計畫紀錄；英文題名與 GRB 連結由長庚學術能量集萃核對。GRB 的年度資料只補空白欄位，保留已確認的完整期間、角色與經費。
 
 可選的 `fundingScope: "total"` 讓卡片顯示 Total funding／總經費；既有 GRB 計畫仍顯示本期經費。兩個 GRB UI 模板與 `app.js` 使用相同標籤規則。排序以已記錄的金額比較，選單標為 Highest reported funding。`collection_pages.py` 為 Projects 的 app script 設定版本，`build_seo.py` 從計畫 JSON 同步首頁的靜態計畫數。既有日期狀態、搜尋、年度與角色篩選繼續使用同一份資料。
+
+`update_grb_projects.py` 的編號驗證接受可選的 `-MY` 正整數後綴，讓 `-MY4` 多年度計畫通過原有欄位檢查。`tests/test_grb_projects.py` 驗證單年度與多年度編號、錯誤後綴拒絕，以及年度同步對已確認完整期間、總經費與角色的保留。
