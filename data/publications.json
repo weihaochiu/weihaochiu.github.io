@@ -12378,7 +12378,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-12",
       "sources": [
         "crossref",
         "openalex"
@@ -12446,7 +12446,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-10",
+      "lastEvaluated": "2026-12-12",
       "inputSignature": "cb9b786771da7e1909e8"
     },
     "highlights": [
@@ -12674,7 +12674,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-12",
       "sources": [
         "crossref",
         "openalex"
@@ -12735,7 +12735,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-10",
+      "lastEvaluated": "2026-12-12",
       "inputSignature": "4d4599af6b4adf921fda"
     },
     "highlights": [
@@ -13814,7 +13814,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-12",
       "sources": [
         "crossref",
         "openalex"
@@ -13874,7 +13874,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-10",
+      "lastEvaluated": "2026-12-12",
       "inputSignature": "7a8110569239686bcb7b"
     }
   },
@@ -14485,7 +14485,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-12",
       "sources": [
         "crossref",
         "openalex"
@@ -14545,7 +14545,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-10",
+      "lastEvaluated": "2026-12-12",
       "inputSignature": "f5018d2affca6a20b0fb"
     }
   },
@@ -15792,7 +15792,7 @@
     "affiliations": [],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-12",
       "sources": [
         "Crossref",
         "OpenAlex",
@@ -15857,7 +15857,7 @@
         "No usable author-address country data"
       ],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-10",
+      "lastEvaluated": "2026-12-12",
       "inputSignature": "de4bab5ed0b91be06006"
     }
   },
