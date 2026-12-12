@@ -148,6 +148,27 @@ class ScientificNotationTests(unittest.TestCase):
         expected = [[scientific_html(text, row), scientific_text(text, row)] for text, row in samples]
         self.assertEqual(expected, json.loads(result.stdout))
 
+    def test_patent_head_is_stable_with_scientific_assets_across_full_rebuilds(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for directory in ['scripts', 'data']:
+                shutil.copytree(ROOT / directory, root / directory, ignore=shutil.ignore_patterns('__pycache__'))
+            (root / 'assets/js').mkdir(parents=True)
+            shutil.copy2(ROOT / 'assets/js/scientific-notation.js', root / 'assets/js/scientific-notation.js')
+            for file in ROOT.glob('*.html'):
+                shutil.copy2(file, root / file.name)
+            previous = None
+            for _ in range(3):
+                for script in ['build_seo.py', 'build_patent_pages.py']:
+                    subprocess.run([sys.executable, str(root / 'scripts' / script)], check=True, capture_output=True)
+                page = (root / 'patents.html').read_text(encoding='utf-8')
+                self.assertEqual(1, page.count('</head>'))
+                self.assertEqual(1, page.count('src="assets/js/scientific-notation.js?'))
+                self.assertEqual(1, page.count('href="assets/css/scientific-notation.css?'))
+                if previous is not None:
+                    self.assertEqual(previous, page)
+                previous = page
+
     def test_automatic_authorship_merge_preserves_reviewed_notation(self):
         from update_publication_authorships import merge_publication, SourceResult, AuthorCandidate
         fixture = {'id': 'notation-update-fixture', 'authors': ['Wei-Hao Chiu'],
