@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T16:25:38Z",
+  "generatedAt": "2026-12-12T15:36:37Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
@@ -9,7 +9,7 @@
     "pageViews": 409,
     "activeUsers": 188,
     "sessions": 217,
-    "engagementRate": 0.23963133640552994
+    "engagementRate": 0.24423963133640553
   },
   "monthlyTrend": [
     {
@@ -155,11 +155,6 @@
       "channel": "Referral",
       "sessions": 1,
       "activeUsers": 1
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": 1,
-      "activeUsers": 1
     }
   ],
   "trafficSources": [
@@ -174,12 +169,6 @@
       "medium": "organic",
       "sessions": 3,
       "activeUsers": 3
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 1,
-      "activeUsers": 1
     },
     {
       "source": "chatgpt.com",
