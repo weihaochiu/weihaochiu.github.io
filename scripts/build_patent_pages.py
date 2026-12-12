@@ -7,6 +7,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+from scientific_notation import scientific_html
 from typing import Any
 
 from site_navigation import navigation, sections_for
@@ -183,9 +184,9 @@ def static_card(record: dict[str, Any], authors: dict[str, dict[str, Any]]) -> s
     detail = f"patents/{slug(record)}.html"
     return (
         f'<article class="collection-card patent-card" id="patent-{esc(slug(record))}">'
-        f'<div class="card-heading"><h4><a href="{esc(detail)}">{esc(record.get("titleEn"))}</a></h4>'
+        f'<div class="card-heading"><h4><a href="{esc(detail)}">{scientific_html(record.get("titleEn"), record)}</a></h4>'
         f'<span class="date-badge">{esc(record.get("date"))}</span></div>'
-        + (f'<div class="local-title" lang="zh-Hant">{esc(record.get("titleZh"))}</div>' if record.get("titleZh") else "")
+        + (f'<div class="local-title" lang="zh-Hant">{scientific_html(record.get("titleZh"), record)}</div>' if record.get("titleZh") else "")
         + '<div class="card-labels">'
         + "".join(f'<span class="card-label">{esc(label)}</span>' for label in labels if label)
         + "</div>"
@@ -213,12 +214,12 @@ def static_family_document(
     title = str(record.get("titleEn") or "")
     title_zh = str(record.get("titleZh") or "")
     different_title = (
-        f'<p class="patent-family-document-title">{esc(title)}</p>'
+        f'<p class="patent-family-document-title">{scientific_html(title, record)}</p>'
         if title and title != str(family.get("titleEn") or "")
         else ""
     )
     different_title_zh = (
-        f'<p class="patent-family-document-title" lang="zh-Hant">{esc(title_zh)}</p>'
+        f'<p class="patent-family-document-title" lang="zh-Hant">{scientific_html(title_zh, record)}</p>'
         if title_zh and title_zh != str(family.get("titleZh") or "")
         else ""
     )
@@ -258,9 +259,9 @@ def static_family_card(
     )
     return (
         f'<article class="collection-card patent-family-card" id="patent-family-{esc(family_id)}">'
-        f'<div class="card-heading"><h4><a href="{esc(family_url)}">{esc(title)}</a></h4>'
+        f'<div class="card-heading"><h4><a href="{esc(family_url)}">{scientific_html(title, family)}</a></h4>'
         f'<span class="date-badge">{esc(year)}</span></div>'
-        + (f'<div class="local-title" lang="zh-Hant">{esc(title_zh)}</div>' if title_zh else "")
+        + (f'<div class="local-title" lang="zh-Hant">{scientific_html(title_zh, family)}</div>' if title_zh else "")
         + '<div class="card-labels">'
         + f'<span class="card-label">{len(records)} documents</span>'
         + "".join(f'<span class="card-label">{esc(value)}</span>' for value in jurisdictions)
@@ -308,7 +309,7 @@ def detail_page(record: dict[str, Any], authors: dict[str, dict[str, Any]]) -> s
         + (f'<dl class="patent-date-grid">{dates}</dl>' if dates else "")
         + (f'<p><strong>Source-reported legal status:</strong> {esc(record.get("legalStatus"))}</p>' if record.get("legalStatus") else "")
         + (f'<div class="patent-classifications">{classifications}</div>' if classifications else "")
-        + (f'<section><h5>Abstract</h5><p>{esc(record.get("abstract"))}</p></section>' if record.get("abstract") else "")
+        + (f'<section><h5>Abstract</h5><p>{scientific_html(record.get("abstract"), record)}</p></section>' if record.get("abstract") else "")
     )
     description = record.get("abstract") or (
         f"{record.get('titleEn')} — {record.get('canonicalId')}, "
@@ -323,7 +324,7 @@ def detail_page(record: dict[str, Any], authors: dict[str, dict[str, Any]]) -> s
 <meta property="og:image" content="{SITE_URL}/assets/images/og-profile.jpg"/>{GA_TAG}
 <script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head>
 <body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header>
-<main class="content shell"><article class="patent-detail-page"><p class="kicker">Patent document</p><h1>{esc(record.get('titleEn'))}</h1>{f'<div class="local-title" lang="zh-Hant">{esc(record.get("titleZh"))}</div>' if record.get('titleZh') else ''}<div class="card-labels">{labels}</div><p class="meta-row">Inventors: {inventors}</p><p class="meta-row">Assignee: {esc(record.get('assigneeEn'))}{f' <span lang="zh-Hant">({esc(record.get("assigneeZh"))})</span>' if record.get('assigneeZh') else ''}</p><div class="patent-detail-body">{metadata}</div><div class="card-actions publication-detail-actions"><a class="action" href="{esc(record.get('url'))}" target="_blank" rel="noopener">Patent record ↗</a></div><a class="action publication-return" href="../patents.html#patent-{esc(slug(record))}">← Return to patents</a></article></main>
+<main class="content shell"><article class="patent-detail-page"><p class="kicker">Patent document</p><h1>{scientific_html(record.get('titleEn'), record)}</h1>{f'<div class="local-title" lang="zh-Hant">{scientific_html(record.get("titleZh"), record)}</div>' if record.get('titleZh') else ''}<div class="card-labels">{labels}</div><p class="meta-row">Inventors: {inventors}</p><p class="meta-row">Assignee: {esc(record.get('assigneeEn'))}{f' <span lang="zh-Hant">({esc(record.get("assigneeZh"))})</span>' if record.get('assigneeZh') else ''}</p><div class="patent-detail-body">{metadata}</div><div class="card-actions publication-detail-actions"><a class="action" href="{esc(record.get('url'))}" target="_blank" rel="noopener">Patent record ↗</a></div><a class="action publication-return" href="../patents.html#patent-{esc(slug(record))}">← Return to patents</a></article></main>
 <footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links"><a href="mailto:weihao.chiu@gmail.com">Personal Email</a><a href="mailto:d000019005@cgu.edu.tw">CGU Email</a></div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>
 """
 
@@ -341,12 +342,12 @@ def family_document_section(record: dict[str, Any], family: dict[str, Any]) -> s
     title = str(record.get("titleEn") or "")
     title_zh = str(record.get("titleZh") or "")
     title_block = (
-        f'<p class="patent-family-document-title">{esc(title)}</p>'
+        f'<p class="patent-family-document-title">{scientific_html(title, record)}</p>'
         if title and title != str(family.get("titleEn") or "")
         else ""
     )
     title_zh_block = (
-        f'<p class="patent-family-document-title" lang="zh-Hant">{esc(title_zh)}</p>'
+        f'<p class="patent-family-document-title" lang="zh-Hant">{scientific_html(title_zh, record)}</p>'
         if title_zh and title_zh != str(family.get("titleZh") or "")
         else ""
     )
@@ -359,7 +360,7 @@ def family_document_section(record: dict[str, Any], family: dict[str, Any]) -> s
         + (f'<dl class="patent-date-grid">{dates}</dl>' if dates else "")
         + (f'<p><strong>Legal status:</strong> {esc(record.get("legalStatus"))}</p>' if record.get("legalStatus") else "")
         + (f'<div class="patent-classifications">{classifications}</div>' if classifications else "")
-        + (f'<section><h5>Abstract</h5><p>{esc(record.get("abstract"))}</p></section>' if record.get("abstract") else "")
+        + (f'<section><h5>Abstract</h5><p>{scientific_html(record.get("abstract"), record)}</p></section>' if record.get("abstract") else "")
     )
     return (
         f'<section class="patent-family-detail-document" id="document-{esc(slug(record))}">'
@@ -430,7 +431,7 @@ def family_detail_page(
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>
 <link href="../assets/css/styles.css" rel="stylesheet"/></head>
 <body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header>
-<main class="content shell"><article class="patent-detail-page patent-family-detail-page"><p class="kicker">Patent family</p><h1>{esc(title)}</h1>{f'<div class="local-title" lang="zh-Hant">{esc(title_zh)}</div>' if title_zh else ''}<div class="card-labels">{labels}</div><p class="meta-row">Inventors: {inventor_text}</p>{f'<p class="meta-row">{"Assignee" if len(assignees) == 1 else "Assignees"}: {assignee_text}</p>' if assignees else ''}<div class="patent-family-detail-list">{documents}</div><a class="action publication-return" href="../patents.html#patent-family-{esc(family_id)}">← Return to patents</a></article></main>
+<main class="content shell"><article class="patent-detail-page patent-family-detail-page"><p class="kicker">Patent family</p><h1>{scientific_html(title, family)}</h1>{f'<div class="local-title" lang="zh-Hant">{scientific_html(title_zh, family)}</div>' if title_zh else ''}<div class="card-labels">{labels}</div><p class="meta-row">Inventors: {inventor_text}</p>{f'<p class="meta-row">{"Assignee" if len(assignees) == 1 else "Assignees"}: {assignee_text}</p>' if assignees else ''}<div class="patent-family-detail-list">{documents}</div><a class="action publication-return" href="../patents.html#patent-family-{esc(family_id)}">← Return to patents</a></article></main>
 <footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links"><a href="mailto:weihao.chiu@gmail.com">Personal Email</a><a href="mailto:d000019005@cgu.edu.tw">CGU Email</a></div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>
 """
 

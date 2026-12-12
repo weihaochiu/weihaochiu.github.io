@@ -417,6 +417,21 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "4fd18a8a6225ee73ef82"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "Rct",
+          "nodes": [
+            "R",
+            {
+              "sub": "ct"
+            }
+          ],
+          "source": "https://www.frontiergroup.tw/_files/ugd/00bbe1_3407f6eb2d994cbe829e6443f50f5968.pdf#page=1"
+        }
+      ]
     }
   },
   {
@@ -1816,6 +1831,38 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "14583af0153528da58e6"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "Rct",
+          "nodes": [
+            "R",
+            {
+              "sub": "ct"
+            }
+          ],
+          "source": "https://www.sciencedirect.com/science/article/pii/S0378775325030538"
+        },
+        {
+          "text": "VO2+/VO2+",
+          "nodes": [
+            "VO",
+            {
+              "sup": "2+"
+            },
+            "/VO",
+            {
+              "sub": "2"
+            },
+            {
+              "sup": "+"
+            }
+          ],
+          "source": "https://www.sciencedirect.com/science/article/pii/S0378775325030538"
+        }
+      ]
     }
   },
   {
@@ -5991,6 +6038,21 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "ef50b69cb5f821a12def"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "V-OC",
+          "nodes": [
+            "V",
+            {
+              "sub": "OC"
+            }
+          ],
+          "source": "https://doi.org/10.1016/j.mtchem.2024.102329"
+        }
+      ]
     }
   },
   {
@@ -6685,7 +6747,22 @@
     ],
     "graphicalAbstract": "GA/10.1016_j.jece.2023.111741.jpg",
     "graphicalAbstractAlt": "Graphical abstract for Additive-free electroless deposition on graphene/copper foil: Photo-induced and defect-assisted approach for environmentally friendly plating",
-    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S2213343723024806"
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/pii/S2213343723024806",
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "Cu-C4",
+          "nodes": [
+            "Cu-C",
+            {
+              "sub": "4"
+            }
+          ],
+          "source": "https://doi.org/10.1016/j.jece.2023.111741"
+        }
+      ]
+    }
   },
   {
     "date": "2024-01",
@@ -10281,6 +10358,21 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "f1087639a3b500f0c974"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "MAPbI(3)",
+          "nodes": [
+            "MAPbI",
+            {
+              "sub": "3"
+            }
+          ],
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9370445/"
+        }
+      ]
     }
   },
   {
@@ -11655,6 +11747,21 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "aef887630a02a3d06917"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "TiCl4(aq)",
+          "nodes": [
+            "TiCl",
+            {
+              "sub": "4(aq)"
+            }
+          ],
+          "source": "https://mdpi-res.com/d_attachment/nanomaterials/nanomaterials-11-02125/article_deploy/nanomaterials-11-02125.xml"
+        }
+      ]
     }
   },
   {
@@ -12092,6 +12199,31 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "1a63ae8b4229183f14ff"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "MAPbI(3)",
+          "nodes": [
+            "MAPbI",
+            {
+              "sub": "3"
+            }
+          ],
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234527/"
+        },
+        {
+          "text": "I-2",
+          "nodes": [
+            "I",
+            {
+              "sub": "2"
+            }
+          ],
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234527/"
+        }
+      ]
     }
   },
   {
@@ -12875,7 +13007,22 @@
     ],
     "graphicalAbstract": "GA/10.1016_j.jpowsour.2011.06.049.jpg",
     "graphicalAbstractAlt": "Graphical abstract for Improvement on the long-term stability of flexible plastic dye-sensitized solar cells",
-    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/abs/pii/S037877531101233X"
+    "graphicalAbstractSource": "https://www.sciencedirect.com/science/article/abs/pii/S037877531101233X",
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "TBA+",
+          "nodes": [
+            "TBA",
+            {
+              "sup": "+"
+            }
+          ],
+          "source": "https://www.sciencedirect.com/science/article/pii/S037877531101233X"
+        }
+      ]
+    }
   },
   {
     "date": "2011-04",
@@ -13384,6 +13531,51 @@
       "manualNote": "RSC author addresses are in Taiwan, including Green Energy & Environment Research Laboratories, Industrial Technology Research Institute; rejected OpenAlex ITRI International (US).",
       "lastEvaluated": "2026-08-03",
       "inputSignature": "99e67e906372959ad00a"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "V-OC",
+          "nodes": [
+            "V",
+            {
+              "sub": "OC"
+            }
+          ],
+          "source": "https://doi.org/10.1039/c0jm04099a"
+        },
+        {
+          "text": "R-CT",
+          "nodes": [
+            "R",
+            {
+              "sub": "CT"
+            }
+          ],
+          "source": "https://doi.org/10.1039/c0jm04099a"
+        },
+        {
+          "text": "tau(eff)",
+          "nodes": [
+            "τ",
+            {
+              "sub": "eff"
+            }
+          ],
+          "source": "https://doi.org/10.1039/c0jm04099a"
+        },
+        {
+          "text": "I-2",
+          "nodes": [
+            "I",
+            {
+              "sub": "2"
+            }
+          ],
+          "source": "https://doi.org/10.1039/c0jm04099a"
+        }
+      ]
     }
   },
   {
@@ -14037,6 +14229,41 @@
       "manualOverride": true,
       "lastEvaluated": "2026-10-23",
       "inputSignature": "60008aa5595dc4bb350f"
+    },
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "I(-)/I(3)(-)",
+          "nodes": [
+            "I",
+            {
+              "sup": "−"
+            },
+            "/I",
+            {
+              "sub": "3"
+            },
+            {
+              "sup": "−"
+            }
+          ],
+          "source": "https://ir.lib.nycu.edu.tw/server/api/core/bitstreams/4dde90e1-bf66-4f02-9e4f-fe891566316d/content#page=1"
+        },
+        {
+          "text": "T(3)",
+          "nodes": [
+            "I",
+            {
+              "sub": "3"
+            },
+            {
+              "sup": "−"
+            }
+          ],
+          "source": "https://ir.lib.nycu.edu.tw/server/api/core/bitstreams/4dde90e1-bf66-4f02-9e4f-fe891566316d/content#page=1"
+        }
+      ]
     }
   },
   {
@@ -16276,7 +16503,22 @@
       "protected": true,
       "reason": "Bibliographic metadata verified from the user-provided source; preserve author order and source fields."
     },
-    "abstractLabel": "Publisher excerpt"
+    "abstractLabel": "Publisher excerpt",
+    "scientificNotation": {
+      "verifiedDate": "2026-12-12",
+      "expressions": [
+        {
+          "text": "I-",
+          "nodes": [
+            "I",
+            {
+              "sup": "−"
+            }
+          ],
+          "source": "https://www.materialsnet.com.tw/DocView.aspx?id=51512"
+        }
+      ]
+    }
   },
   {
     "date": "2021-06",

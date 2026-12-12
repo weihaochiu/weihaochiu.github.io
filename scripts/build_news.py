@@ -9,9 +9,11 @@ from urllib.parse import urlsplit
 try:
     from site_navigation import ASSET_VERSION, navigation, sections_for
     from validate_publications import publication_slug
+    from scientific_notation import scientific_html, scientific_text
 except ModuleNotFoundError:
     from scripts.site_navigation import ASSET_VERSION, navigation, sections_for
     from scripts.validate_publications import publication_slug
+    from scripts.scientific_notation import scientific_html, scientific_text
 
 ROOT = Path(__file__).resolve().parents[1]
 START, END = '<!-- NEWS_START -->', '<!-- NEWS_END -->'
@@ -30,18 +32,19 @@ def publication_records():
 
 
 def publication_link(publication, prefix):
-    return f'<a href="{esc(prefix + "publications/" + publication_slug(publication) + ".html")}">{esc(publication["title"])}</a>'
+    return f'<a href="{esc(prefix + "publications/" + publication_slug(publication) + ".html")}">{scientific_html(publication["title"], publication)}</a>'
 
 
 def story_body(item, publications, prefix):
     related = [publications[key] for key in item.get('relatedPublications', [])]
-    # Match escaped prose once, so titles and URLs never become raw HTML inputs.
+    # Match source text before rendering. Escape every prose slice independently;
+    # neither the story nor a title can inject HTML around a publication link.
     records_by_title = {}
     for publication in related:
-        records_by_title.setdefault(esc(publication['title']), []).append(publication)
+        records_by_title.setdefault(publication['title'], []).append(publication)
     titles = {title: rows[0] for title, rows in records_by_title.items() if len(rows) == 1}
     pattern = re.compile('|'.join(re.escape(title) for title in sorted(titles, key=len, reverse=True))) if titles else None
-    paragraphs = [esc(paragraph) for paragraph in item['paragraphs']]
+    paragraphs = item['paragraphs']
     linked = set()
 
     def replace_title(match):
@@ -49,7 +52,16 @@ def story_body(item, publications, prefix):
         linked.add(publication['id'])
         return publication_link(publication, prefix)
 
-    body = ''.join('<p>' + (pattern.sub(replace_title, paragraph) if pattern else paragraph) + '</p>' for paragraph in paragraphs)
+    def paragraph_html(paragraph):
+        output, offset = [], 0
+        for match in pattern.finditer(paragraph) if pattern else []:
+            output.append(scientific_html(paragraph[offset:match.start()], item))
+            output.append(replace_title(match))
+            offset = match.end()
+        output.append(scientific_html(paragraph[offset:], item))
+        return ''.join(output)
+
+    body = ''.join('<p>' + paragraph_html(paragraph) + '</p>' for paragraph in paragraphs)
     unmentioned = [row for row in related if row['id'] not in linked]
     if unmentioned:
         body += '<div class="news-publications" aria-label="Related publications">' + ''.join(
@@ -64,18 +76,18 @@ def render(items, full=False, limit=3, prefix='', publications=None):
         publications = publication_records() if any(item.get('relatedPublications') for item in items) else {}
     ordered = sorted(items, key=lambda row: row['sortDate'], reverse=True)
     for item in ordered[:None if full else limit]:
-        anchor, title = esc(item['id']), esc(item['title'])
+        anchor, title = esc(item['id']), scientific_html(item['title'], item)
         url = prefix + 'news/' + item['id'] + '.html'
-        body = story_body(item, publications, prefix) if full else f'<p>{esc(item["summary"])}</p>'
+        body = story_body(item, publications, prefix) if full else f'<p>{scientific_html(item["summary"], item)}</p>'
         image, thumbnail = item.get('image'), ''
         if full:
             for photo in ([image] if image else []) + item.get('additionalImages', []):
                 body += (f'<figure class="news-photo"><a href="{esc(prefix + photo["full"])}" target="_blank" rel="noopener" aria-label="Open full-size photograph">'
-                         f'<img src="{esc(prefix + photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" loading="lazy" decoding="async" alt="{esc(photo["alt"])}"/></a>'
-                         f'<figcaption>{esc(photo["caption"])}</figcaption></figure>')
+                         f'<img src="{esc(prefix + photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" loading="lazy" decoding="async" alt="{esc(scientific_text(photo["alt"], item))}"/></a>'
+                         f'<figcaption>{scientific_html(photo["caption"], item)}</figcaption></figure>')
         elif image and image.get('thumbnail'):
-            thumbnail = (f'<a class="news-thumbnail" href="{esc(url)}" aria-label="Read: {title}">'
-                         f'<img src="{esc(prefix + image["thumbnail"])}" width="{image["thumbnailWidth"]}" height="{image["thumbnailHeight"]}" loading="lazy" decoding="async" alt="{esc(image["alt"])}"/></a>')
+            thumbnail = (f'<a class="news-thumbnail" href="{esc(url)}" aria-label="Read: {esc(scientific_text(item["title"], item))}">'
+                         f'<img src="{esc(prefix + image["thumbnail"])}" width="{image["thumbnailWidth"]}" height="{image["thumbnailHeight"]}" loading="lazy" decoding="async" alt="{esc(scientific_text(image["alt"], item))}"/></a>')
         related = item.get('relatedUrl')
         if full:
             body += ''.join(f'<p class="news-source">Source: <a href="{esc(source["url"])}" target="_blank" rel="noopener">{esc(source["label"])}</a></p>' for source in item.get('sources', []))

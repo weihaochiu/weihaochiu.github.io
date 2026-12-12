@@ -133,7 +133,7 @@ class NewsTests(unittest.TestCase):
                     publication = publications[key]
                     target = 'publications/' + news.publication_slug(publication) + '.html'
                     self.assertTrue((ROOT / target).is_file())
-                    self.assertIn(f'<a href="../{target}">{news.esc(publication["title"])}</a>', story)
+                    self.assertIn(f'<a href="../{target}">{news.scientific_html(publication["title"], publication)}</a>', story)
                 self.assertNotIn('Related publication:', story)
                 self.assertNotIn('../publications/', news.render([item], prefix='../'))
 

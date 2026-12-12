@@ -8,6 +8,8 @@
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
   }[char]));
 
+  const sci=(value,record)=>window.ScientificNotation?window.ScientificNotation.html(value,record):esc(value);
+
   async function loadResearchData(name){
     const local=`data/${name}.json`;
     try{
@@ -111,7 +113,7 @@
     }
 
     return `<article class="research-publication">
-      <h4><a href="${esc(doiUrl)}" target="_blank" rel="noopener">${esc(publication.title)}</a></h4>
+      <h4><a href="${esc(doiUrl)}" target="_blank" rel="noopener">${sci(publication.title,publication)}</a></h4>
       <p class="research-publication-meta"><em>${esc(journal)}</em>${year?` · ${year}`:''}</p>
       <div class="research-publication-actions">
         <a class="action" href="${esc(doiUrl)}" target="_blank" rel="noopener">DOI ↗</a>
@@ -144,7 +146,7 @@
     const mostCited=[...matching]
       .sort((a,b)=>Number(b.citationCount||0)-Number(a.citationCount||0)||publicationDateValue(b)-publicationDateValue(a))
       .slice(0,featuredCount);
-    const paragraphs=(area.description||[]).map(paragraph=>`<p>${esc(paragraph)}</p>`).join('');
+    const paragraphs=(area.description||[]).map(paragraph=>`<p>${sci(paragraph,area)}</p>`).join('');
 
     return `<article class="research-topic" id="research-${esc(String(area.key||area.category).toLowerCase())}">
       <header class="research-topic-heading">

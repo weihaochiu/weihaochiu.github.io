@@ -265,7 +265,7 @@ function renderItem(type, item, index) {
       ${type==='publications'?`<span class="publication-type-pill type-${esc(review.selectedPublicationType||item.suggestedPublicationType||'unclassified')}">${esc(publicationTypes[review.selectedPublicationType||item.suggestedPublicationType]||publicationTypes.unclassified)}</span>`:''}
       <span class="record-review-status">${esc(statuses[review.status] || statuses.unconfirmed)}</span>
     </div>
-    <h3>${esc(titleOf(item))}</h3>
+    <h3>${window.ScientificNotation?window.ScientificNotation.html(titleOf(item),item):esc(titleOf(item))}</h3>
     <div class="record-meta">${fields}</div>
     ${notes ? `<ul class="record-note">${notes}</ul>` : ''}
     <div class="record-sources">${sources}</div>

@@ -1,0 +1,4 @@
+/* Scientific text only; author affiliation references retain their own styles. */
+.scientific-sub,.scientific-sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}
+.scientific-sub{bottom:-.25em}
+.scientific-sup{top:-.5em}

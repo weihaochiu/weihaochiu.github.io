@@ -83,10 +83,10 @@ function projectResearchDetails(p){
   const keywordsEn=normalizeProjectKeywords(p.keywordsEn);
   if(!abstractZh&&!abstractEn&&!keywordsZh.length&&!keywordsEn.length)return '';
   const sections=[];
-  if(abstractZh)sections.push(`<section class="project-detail-section" lang="zh-Hant"><h5>中文摘要</h5><p>${esc(abstractZh)}</p></section>`);
-  if(abstractEn)sections.push(`<section class="project-detail-section" lang="en"><h5>English Abstract</h5><p>${esc(abstractEn)}</p></section>`);
-  if(keywordsZh.length)sections.push(`<section class="project-detail-section" lang="zh-Hant"><h5>中文關鍵字</h5><div class="project-keywords">${keywordsZh.map(item=>`<span>${esc(item)}</span>`).join('')}</div></section>`);
-  if(keywordsEn.length)sections.push(`<section class="project-detail-section" lang="en"><h5>English Keywords</h5><div class="project-keywords">${keywordsEn.map(item=>`<span>${esc(item)}</span>`).join('')}</div></section>`);
+  if(abstractZh)sections.push(`<section class="project-detail-section" lang="zh-Hant"><h5>中文摘要</h5><p>${sci(abstractZh,p)}</p></section>`);
+  if(abstractEn)sections.push(`<section class="project-detail-section" lang="en"><h5>English Abstract</h5><p>${sci(abstractEn,p)}</p></section>`);
+  if(keywordsZh.length)sections.push(`<section class="project-detail-section" lang="zh-Hant"><h5>中文關鍵字</h5><div class="project-keywords">${keywordsZh.map(item=>`<span>${sci(item,p)}</span>`).join('')}</div></section>`);
+  if(keywordsEn.length)sections.push(`<section class="project-detail-section" lang="en"><h5>English Keywords</h5><div class="project-keywords">${keywordsEn.map(item=>`<span>${sci(item,p)}</span>`).join('')}</div></section>`);
   const sourceUrl=normalizeExternalUrl(p.grbContentSourceUrl||p.grbSourceUrl||p.url);
   const source=sourceUrl?`<p class="project-detail-source">Source: <a href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">Government Research Bulletin (GRB) ↗</a></p>`:'<p class="project-detail-source">Source: Government Research Bulletin (GRB)</p>';
   return `<details class="project-research-details"><summary>Project abstracts and keywords <span lang="zh-Hant">／計畫摘要與關鍵字</span></summary><div class="project-detail-body">${sections.join('')}${source}</div></details>`;
@@ -100,7 +100,7 @@ function projectCard(p){
   const summary=p.scopeEn?`<p class="summary">${esc(p.scopeEn)}</p>`:'';
   const autoAdded=p.autoAddedFromGRB?'<span class="card-label">GRB auto-synced</span>':'';
   const details=projectResearchDetails(p);
-  return `<article class="collection-card project-card"><div class="card-heading"><h4>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.titleEn||p.titleZh)}</a>`:esc(p.titleEn||p.titleZh)}</h4><span class="date-badge">${esc(p.period||p.startYear)}</span></div>${p.titleZh?`<div class="local-title" lang="zh-Hant">${esc(p.titleZh)}</div>`:''}<div class="card-labels"><span class="card-label">${esc(p.status)}</span><span class="card-label">${esc(p.role)} · ${esc(p.roleZh)}</span>${p.number?`<span class="card-label">${esc(p.number)}</span>`:''}${autoAdded}</div>${agency?`<p>${esc(agency)}</p>`:''}${fundingRow}${summary}${details}${p.url?`<div class="card-actions"><a class="action" href="${esc(p.url)}" target="_blank" rel="noopener">Project record ↗</a></div>`:''}</article>`;
+  return `<article class="collection-card project-card"><div class="card-heading"><h4>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${sci(p.titleEn||p.titleZh,p)}</a>`:sci(p.titleEn||p.titleZh,p)}</h4><span class="date-badge">${esc(p.period||p.startYear)}</span></div>${p.titleZh?`<div class="local-title" lang="zh-Hant">${sci(p.titleZh,p)}</div>`:''}<div class="card-labels"><span class="card-label">${esc(p.status)}</span><span class="card-label">${esc(p.role)} · ${esc(p.roleZh)}</span>${p.number?`<span class="card-label">${esc(p.number)}</span>`:''}${autoAdded}</div>${agency?`<p>${esc(agency)}</p>`:''}${fundingRow}${summary}${details}${p.url?`<div class="card-actions"><a class="action" href="${esc(p.url)}" target="_blank" rel="noopener">Project record ↗</a></div>`:''}</article>`;
 }
 /* GRB_PROJECT_FUNDING_END */'''
 

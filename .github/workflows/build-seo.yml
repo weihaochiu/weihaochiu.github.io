@@ -9,6 +9,13 @@ on:
       - "data/awards.json"
       - "scripts/build_news.py"
       - "data/publications.json"
+      - "data/scientific_notation.json"
+      - "scripts/scientific_notation.py"
+      - "scripts/audit_scientific_notation.py"
+      - "assets/css/scientific-notation.css"
+      - "assets/js/scientific-notation.js"
+      - "assets/js/research.js"
+      - "assets/js/academic-monitor.js"
       - "data/authors.json"
       - "data/patents.json"
       - "data/patent_families.json"
@@ -78,6 +85,7 @@ jobs:
           python scripts/sync_patent_inventors.py --check
           python scripts/validate_patents.py
           python scripts/validate_publications.py
+          python -m unittest discover -s tests -p test_scientific_notation.py
           python scripts/build_seo.py
           python scripts/build_patent_pages.py
           python - <<'PY'
@@ -241,7 +249,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '*.html' publications patents news assets/js/app.js assets/css/styles.css data/authors.json data/site_meta.json robots.txt sitemap.xml llms.txt
+          git add -- '*.html' publications patents news assets/js/app.js assets/js/scientific-notation.js assets/css/styles.css data/authors.json data/site_meta.json robots.txt sitemap.xml llms.txt
 
           if git diff --cached --quiet; then
             echo "No generated changes."

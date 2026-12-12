@@ -586,3 +586,13 @@ Publication Insights 載入 `publication-author-identity.js`，先依相符的 `
 `update_grb_projects.py` 的編號驗證接受可選的 `-MY` 正整數後綴，讓 `-MY4` 多年度計畫通過原有欄位檢查。`tests/test_grb_projects.py` 驗證單年度與多年度編號、錯誤後綴拒絕，以及年度同步對已確認完整期間、總經費與角色的保留。
 
 Projects 的頁面骨架由 `projects.html` 維護，年度圖表上方不顯示獨立的結果筆數。共用 `initCollection` 只在頁面有 `resultCount` 元素時更新筆數，讓計畫篩選與圖表在移除該元素後仍正常運作。
+
+## 科學上下標（2026-12-12）
+
+`data/scientific_notation.json` 保存已核對的精確表達式、來源及 DOI 專用規則。`publications.json` 的可選 `scientificNotation.expressions` 保存同篇原文才能判別的擷取差異，例如 CEJ 的 `Rct`、兩種不同的 vanadium 離子及 `MAPbI(3)`。書目、摘要、識別碼與引用字串維持原有純文字；這些規則只控制讀者看到的排版。
+
+`scripts/scientific_notation.py` 與 `assets/js/scientific-notation.js` 共用規則，`assets/css/scientific-notation.css` 只設定科學標記的字級與基線。節點只接受文字及含單一字串值的 `sub`／`sup`；所有文字逐段跳脫，不接受原始 HTML。既有 Unicode 上下標轉為語意節點，alt 與 SVG 等純文字表面則用 Unicode。DOI、PMID／PMCID、URL、電子郵件與檔名不參與轉換。作者地址索引沿用原來的 renderer 與 CSS。
+
+`build_seo.py` 在重建時同步瀏覽器規則，產生論文、學位論文、分類卡片與 citing-article 標題。News、專利及前端 Research、計畫、獎項與 Insights 使用相同格式化函式。`site_navigation.py` 在 app 與 inline charts 執行前載入共用模組及專用樣式，並統一更新相關資源版本。獨立的 Website Insights 也明確載入這兩個資源，Top pages 的科學題名採用相同渲染；GA4 來源 JSON、路徑與數字保持原值。兩個 GRB UI 模板保留同一條渲染路徑，避免自動更新把排版移除。SEO workflow 監看規則、模組與 renderer，保存生成的瀏覽器規則，並執行上下標回歸測試。
+
+新增成果含已核對表達式時，正常匯入與重建即可排版；不認識或有歧義的表達式須先查同篇正式來源，再新增精確規則。自動 metrics 或作者更新不改寫 `scientificNotation`。`tests/test_scientific_notation.py` 驗證來源文字保留、安全節點、靜態與 JS 一致、編號及路徑保護、已正確的 Unicode，以及無 DOI 新紀錄連續重建。`scripts/audit_scientific_notation.py` 從 sitemap、生成紀錄與本機 HTML 建立逐頁清冊，輸出待核對候選；本機瀏覽器的逐頁結果、截圖與報告保存在 `tmp/scientific-notation-20261212/`。
