@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:36:37Z",
+  "generatedAt": "2026-12-13T14:27:30Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 409,
-    "activeUsers": 188,
-    "sessions": 217,
-    "engagementRate": 0.24423963133640553
+    "pageViews": 431,
+    "activeUsers": 193,
+    "sessions": 225,
+    "engagementRate": 0.24888888888888888
   },
   "monthlyTrend": [
     {
@@ -39,28 +39,28 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 333,
-      "activeUsers": 118
+      "pageViews": 356,
+      "activeUsers": 124
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 115,
-      "activeUsers": 103
-    },
-    {
-      "title": "About | Wei-Hao Chiu",
-      "path": "/about.html",
-      "pageViews": 30,
-      "activeUsers": 13
+      "pageViews": 118,
+      "activeUsers": 105
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 28,
+      "pageViews": 33,
       "activeUsers": 7
+    },
+    {
+      "title": "About | Wei-Hao Chiu",
+      "path": "/about.html",
+      "pageViews": 31,
+      "activeUsers": 13
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -81,34 +81,34 @@
       "activeUsers": 6
     },
     {
+      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
+      "path": "/index.html",
+      "pageViews": 13,
+      "activeUsers": 4
+    },
+    {
+      "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
+      "path": "/publications/10-1002-advs-77623.html",
+      "pageViews": 11,
+      "activeUsers": 10
+    },
+    {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
+      "pageViews": 11,
+      "activeUsers": 3
+    },
+    {
       "title": "Research Projects | Wei-Hao Chiu",
       "path": "/projects.html",
       "pageViews": 11,
       "activeUsers": 3
     },
     {
-      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
-      "path": "/index.html",
-      "pageViews": 11,
-      "activeUsers": 4
-    },
-    {
-      "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
-      "path": "/publications/10-1002-advs-77623.html",
-      "pageViews": 10,
-      "activeUsers": 10
-    },
-    {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
       "path": "/news/nstc-2025-energy-research-meeting.html",
       "pageViews": 9,
       "activeUsers": 4
-    },
-    {
-      "title": "Conference Publications | Wei-Hao Chiu",
-      "path": "/publications/conferences/",
-      "pageViews": 9,
-      "activeUsers": 3
     },
     {
       "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 211,
-      "activeUsers": 182
+      "sessions": 219,
+      "activeUsers": 187
     },
     {
       "channel": "Organic Search",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 211,
-      "activeUsers": 182
+      "sessions": 219,
+      "activeUsers": 187
     },
     {
       "source": "bing",
@@ -192,8 +192,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 53,
-      "pageViews": 54
+      "activeUsers": 56,
+      "pageViews": 57
     },
     {
       "country": "China",
@@ -201,14 +201,14 @@
       "pageViews": 29
     },
     {
-      "country": "Taiwan",
-      "activeUsers": 15,
-      "pageViews": 227
+      "country": "Brazil",
+      "activeUsers": 14,
+      "pageViews": 14
     },
     {
-      "country": "Brazil",
-      "activeUsers": 13,
-      "pageViews": 13
+      "country": "Taiwan",
+      "activeUsers": 14,
+      "pageViews": 243
     },
     {
       "country": "India",
@@ -221,12 +221,12 @@
       "pageViews": 6
     },
     {
-      "country": "Colombia",
-      "activeUsers": 4,
-      "pageViews": 4
+      "country": "Hong Kong",
+      "activeUsers": 5,
+      "pageViews": 5
     },
     {
-      "country": "Hong Kong",
+      "country": "Colombia",
       "activeUsers": 4,
       "pageViews": 4
     },
@@ -261,7 +261,7 @@
       "pageViews": 3
     },
     {
-      "country": "United Kingdom",
+      "country": "Indonesia",
       "activeUsers": 3,
       "pageViews": 3
     }
@@ -269,11 +269,11 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 182
+      "activeUsers": 188
     },
     {
       "device": "mobile",
-      "activeUsers": 6
+      "activeUsers": 5
     }
   ],
   "academicEvents": [
@@ -283,7 +283,7 @@
     },
     {
       "eventName": "doi_click",
-      "eventCount": 3
+      "eventCount": 4
     },
     {
       "eventName": "orcid_click",
