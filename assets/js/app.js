@@ -466,14 +466,15 @@ function conferenceInfo(p){
   const prefix=siteRootUrl.href;
   const artwork=logo?`<img class="conference-logo" src="${prefix}assets/images/institutions/${logo[0]}" alt="${logo[1]}" width="${logo[2]}" height="${logo[3]}" loading="lazy" decoding="async"/>`:'';
   const dates=[c.startDate,c.endDate!==c.startDate?c.endDate:''].filter(Boolean).join(' – ');
-  const fields=[['Conference dates',dates],['Location',c.location],['Presentation',c.presentationType],['Presentation date',c.presentationDate],['Presentation code',c.presentationCode],['Status',c.acceptanceStatus],['Abstract no.',c.abstractNumber],['Presenting author',c.presentingAuthor]].filter(([,value])=>value);
+  const fields=[['Conference dates',dates],['Location',c.location],['Presentation',c.presentationType],['Presentation language',c.presentationLanguage],['Presentation date',c.presentationDate],['Presentation code',c.presentationCode],['Status',c.acceptanceStatus],['Abstract no.',c.abstractNumber],['Presenting author',c.presentingAuthor]].filter(([,value])=>value);
   const url=normalizeExternalUrl(c.url);
   const urlLabel=({'organizer-page':'Official organizer page','official-program':'Official conference program (PDF)'})[c.urlType]||'Conference website';
-  const names=[['nameEn','en','Conference'],['nameZh','zh-Hant','會議名稱']].filter(([key])=>c[key]).map(([key,lang,label])=>`<p lang="${lang}"><strong>${label}:</strong> ${esc(c[key])}</p>`).join('');
+  const names=[['nameEn','en','Conference'],['nameZh','zh-Hant','會議名稱'],['nameJa','ja','学会名']].filter(([key])=>c[key]).map(([key,lang,label])=>`<p lang="${lang}"><strong>${label}:</strong> ${esc(c[key])}</p>`).join('');
   return `<div class="conference-meta">${artwork}<p>${({'conference-full-paper':'Full conference manuscript','proceedings-paper':'Conference paper','conference-extended-abstract':'Conference extended abstract','other':'Conference contribution (bibliographic record)'}[p.documentType]||'Conference abstract')}</p>${names}${fields.map(([label,value])=>`<p><strong>${label}:</strong> ${esc(value)}</p>`).join('')}${c.websiteNote?`<p>${esc(c.websiteNote)}</p>`:''}${url?`<p><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${urlLabel} ↗</a></p>`:''}</div>`;
 }
 function publicationCard(p){
   if(p.publicationType==='thesis')return thesisPublicationCard(p);
+  const venue = p.journal || p.conference?.name || '';
   const authors=(p.authors||[]).map(renderAuthor).join(', ');
   const n=Number(p.citationCount||0);
   const scholarUrl=normalizeScholarUrl(p.scholarCitedByUrl)||normalizeScholarUrl(p.citedByUrl);
@@ -511,7 +512,7 @@ function publicationCard(p){
   const anchor=publicationAnchor(p);
   const shareUrl=publicationShareUrl(anchor);
   const detailAction=`<a class="action publication-detail-link" href="${esc(detailListLink(shareUrl))}">Publication details →</a>`;
-  const shareText=`${p.title}\n${p.journal||''}${p.year?`, ${p.year}`:''}${p.doi?`\nDOI: ${p.doi}`:''}`;
+  const shareText=`${p.title}\n${venue}${p.year?`, ${p.year}`:''}${p.doi?`\nDOI: ${p.doi}`:''}`;
   const emailUrl=`mailto:?subject=${encodeURIComponent(p.title||'Publication')}&body=${encodeURIComponent(`${shareText}\n\n${shareUrl}`)}`;
   const linkedinUrl=`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`;
   const xUrl=`https://twitter.com/intent/tweet?text=${encodeURIComponent(`${p.title}${p.doi?` | DOI: ${p.doi}`:''}`)}&url=${encodeURIComponent(shareUrl)}`;
@@ -519,7 +520,7 @@ function publicationCard(p){
   const shareMenuId=`share-menu-${anchor}`;
   const share=`<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="${esc(shareMenuId)}" data-share-title="${esc(p.title)}" data-share-text="${esc(shareText)}" data-share-url="${esc(shareUrl)}">${SHARE_ICON}<span>Share</span></button><span class="share-menu" id="${esc(shareMenuId)}" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="${esc(shareUrl)}">Copy link</button><a role="menuitem" href="${esc(emailUrl)}">Email</a><a role="menuitem" href="${esc(linkedinUrl)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a role="menuitem" href="${esc(xUrl)}" target="_blank" rel="noopener noreferrer">X (Twitter) ↗</a><a role="menuitem" href="${esc(facebookUrl)}" target="_blank" rel="noopener noreferrer">Facebook ↗</a></span></span>`;
   const doiAction=p.doiUrl?`<a class="action" href="${esc(p.doiUrl)}" target="_blank" rel="noopener">DOI ↗</a>`:'';
-  return `<article class="collection-card publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(detailListLink(shareUrl))}">${sci(p.title,p)}</a></h4><span class="date-badge">${esc(p.date)}</span></div><p class="authors">${authors}</p><p class="journal"><em>${esc(p.journal)}</em>${p.volume?`, ${esc(p.volume)}`:''}${p.issue?`(${esc(p.issue)})`:''}${p.pages?`, ${esc(p.pages)}`:''} (${p.year}).</p><div class="card-labels">${labels.map((label,index)=>`<span class="card-label${index===0?' publication-type-label':''}">${esc(label)}</span>`).join('')}</div>${conferenceInfo(p)}<div class="card-actions">${detailAction}${doiAction}${oaAction}${cited}${openalexAction}${openalexImpact}${crossrefAction}${readers}${share}</div></article>`;
+  return `<article class="collection-card publication-card" id="${esc(anchor)}"><div class="card-heading"><h4><a href="${esc(detailListLink(shareUrl))}">${sci(p.title,p)}</a></h4><span class="date-badge">${esc(p.date)}</span></div><p class="authors">${authors}</p><p class="journal"><em>${esc(venue)}</em>${p.volume?`, ${esc(p.volume)}`:''}${p.issue?`(${esc(p.issue)})`:''}${p.pages?`, ${esc(p.pages)}`:''} (${p.year}).</p><div class="card-labels">${labels.map((label,index)=>`<span class="card-label${index===0?' publication-type-label':''}">${esc(label)}</span>`).join('')}</div>${conferenceInfo(p)}<div class="card-actions">${detailAction}${doiAction}${oaAction}${cited}${openalexAction}${openalexImpact}${crossrefAction}${readers}${share}</div></article>`;
 }
 function patentSlug(p){return String(p.canonicalId||p.number||'patent').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function enrichPatents(rows,metadata={},families=[]){
@@ -807,7 +808,7 @@ function collectionSearchText(record, name) {
   if (name === 'publications') {
     const c = record.conference || {};
     fields = [record.id, record.title, record.titleZh, record.titleEn, record.authors, record.authorships?.map(a=>[a.name,a.nameZh,a.sourceName]),
-      record.journal, record.doi, c.name, c.nameEn, c.nameZh, c.acronym, c.acronym?.replace(/[\s-]+/g,''), c.location, c.startDate, record.seriesName];
+      record.journal, record.doi, c.name, c.nameEn, c.nameZh, c.nameJa, c.presentationCode, c.acronym, c.acronym?.replace(/[\s-]+/g,''), c.location, c.startDate, record.seriesName];
   } else if (name === 'projects') {
     fields = [record.titleEn,record.titleZh,record.number,record.keywordsEn,record.keywordsZh,record.agencyEn,record.agencyZh];
   } else if (name === 'patents') {
@@ -1362,7 +1363,10 @@ document.addEventListener('DOMContentLoaded',async()=>{
       const response = await fetch(publicationsUrl, {cache:'no-store'});
       if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
       publications = await response.json();
-      bySlug = new Map(publications.map(publication => [slugify(publication.doi), publication]));
+      bySlug = new Map(publications.map(publication => [publicationSlug(publication), publication]));
+      for (const publication of publications) {
+        if (publication.doi) bySlug.set(slugify(publication.doi), publication);
+      }
       enhanceAll();
       const observer = new MutationObserver(mutations => {
         for (const mutation of mutations) {

@@ -31,6 +31,30 @@ class ConferencePublicationTests(unittest.TestCase):
         cls.rows = json.loads((ROOT / 'data/publications.json').read_text(encoding='utf-8'))
         cls.records = {row['id']: row for row in cls.rows}
 
+    def test_jsap_2025_poster_authors_sources_and_citation_metadata(self):
+        row = self.records['jsap-2025-autumn-8p-p01-38']
+        names = ['Yu-Xian Lee', 'Shih-Hsuan Chen', 'Wei-Hao Chiu', 'Ting-Han Lin', 'Kun-Mu Lee']
+        self.assertEqual(row['authors'], names)
+        self.assertEqual([a['name'] for a in row['authorships']], names)
+        self.assertEqual([a['affiliationIds'] for a in row['authorships']],
+                         [['aff-1'], ['aff-1'], ['aff-2'], ['aff-2'], ['aff-1', 'aff-2']])
+        self.assertEqual([a['name'] for a in row['authorships'] if a['isCorresponding']], ['Kun-Mu Lee'])
+        self.assertFalse(any(a['isEqualContributor'] for a in row['authorships']))
+        self.assertEqual(row['conference']['presentingAuthor'], 'Yu-Xian Lee')
+        self.assertFalse(any(row['analytics'].values()))
+        self.assertIsNone(row.get('citationCount'))
+        page = (ROOT / 'publications' / (row['id'] + '.html')).read_text(encoding='utf-8')
+        self.assertEqual(re.findall(r'<meta name="citation_author" content="([^"]+)"', page), names)
+        self.assertIn('name="citation_conference_title" content="' + row['conference']['name'] + '"', page)
+        self.assertNotIn('name="citation_journal_title"', page)
+        self.assertIn('name="citation_publication_date" content="2025-08-26"', page)
+        self.assertIn('name="citation_firstpage" content="01-054"', page)
+        self.assertIn('<strong>Presentation date:</strong> 2025-09-08', page)
+        links = row['authorshipMetadata']['sourceUrls']
+        self.assertEqual(page.count('href="' + links['abstractPdf'] + '"'), 1)
+        self.assertIn('>Official abstract PDF</a>', page)
+        self.assertIn('href="' + links['presentingAuthor'] + '"', page)
+
     def test_bilingual_fpg_names_and_event_identity(self):
         for identity, ordinal in [('fpg-2023-laser-crystallization', 18),
                                   ('fpg-2024-tio2-nanorods-graphite-felt', 19),

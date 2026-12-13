@@ -26561,5 +26561,216 @@
     },
     "citation": "Chiu, Wei-Hao; Lee, Kun-Mu; Hsieh, Wen-Feng. Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions. Extended Abstracts of the 2010 International Conference on Solid State Devices and Materials (2010). https://doi.org/10.7567/SSDM.2010.P-14-13",
     "abstractLabel": "Official program summary"
+  },
+  {
+    "id": "jsap-2025-autumn-8p-p01-38",
+    "publicationType": "conference",
+    "documentType": "conference-extended-abstract",
+    "language": "en",
+    "peerReviewStatus": "unverified",
+    "date": "2025-08-26",
+    "year": 2025,
+    "month": 8,
+    "title": "Graphitic Carbon Nitride Modified Graphite Felt for Vanadium Redox Flow Battery",
+    "authors": [
+      "Yu-Xian Lee",
+      "Shih-Hsuan Chen",
+      "Wei-Hao Chiu",
+      "Ting-Han Lin",
+      "Kun-Mu Lee"
+    ],
+    "journal": "",
+    "publisher": "The Japan Society of Applied Physics",
+    "volume": "",
+    "issue": "",
+    "pages": "01-054",
+    "doi": "",
+    "doiUrl": "",
+    "publicationUrl": "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf",
+    "abstract": "",
+    "highlights": [],
+    "keywords": [],
+    "authorOrder": 3,
+    "role": "Co-author",
+    "topic": "Redox Flow Batteries",
+    "tags": [
+      "JSAP Autumn 2025"
+    ],
+    "conference": {
+      "name": "The 86th JSAP Autumn Meeting 2025",
+      "nameJa": "第86回応用物理学会秋季学術講演会",
+      "acronym": "JSAP Autumn 2025",
+      "startDate": "2025-09-07",
+      "endDate": "2025-09-10",
+      "location": "Tempaku Campus, Meijo University, Nagoya, Japan, and online",
+      "url": "https://meeting.jsap.or.jp/archive/jsap2025a/english/",
+      "urlType": "conference-site",
+      "documentType": "conference-extended-abstract",
+      "presentationType": "Poster",
+      "presentationLanguage": "English",
+      "presentationDate": "2025-09-08",
+      "presentationCode": "8p-P01-38",
+      "presentingAuthor": "Yu-Xian Lee"
+    },
+    "analytics": {
+      "coreJournalCount": false,
+      "journalMetrics": false,
+      "fwci": false,
+      "citationMetrics": false
+    },
+    "affiliations": [
+      {
+        "id": "aff-1",
+        "label": "1",
+        "department": "Department of Chemical and Materials Engineering",
+        "institution": "Chang Gung University",
+        "raw": "Department of Chemical and Materials Engineering, Chang Gung University, Taiwan",
+        "address": "Taiwan",
+        "country": "Taiwan",
+        "countryCode": "TW",
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      },
+      {
+        "id": "aff-2",
+        "label": "2",
+        "department": "Center for Sustainability and Energy Technologies",
+        "institution": "Chang Gung University",
+        "raw": "Center for Sustainability and Energy Technologies, Chang Gung University, Taiwan",
+        "address": "Taiwan",
+        "country": "Taiwan",
+        "countryCode": "TW",
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      }
+    ],
+    "authorships": [
+      {
+        "name": "Yu-Xian Lee",
+        "authorOrder": 1,
+        "authorPosition": "first",
+        "affiliationIds": [
+          "aff-1"
+        ],
+        "isEqualContributor": null,
+        "isCorresponding": false,
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      },
+      {
+        "name": "Shih-Hsuan Chen",
+        "authorOrder": 2,
+        "authorPosition": "middle",
+        "affiliationIds": [
+          "aff-1"
+        ],
+        "isEqualContributor": null,
+        "isCorresponding": false,
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      },
+      {
+        "name": "Wei-Hao Chiu",
+        "authorOrder": 3,
+        "authorPosition": "middle",
+        "affiliationIds": [
+          "aff-2"
+        ],
+        "isEqualContributor": false,
+        "isCorresponding": false,
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      },
+      {
+        "name": "Ting-Han Lin",
+        "authorOrder": 4,
+        "authorPosition": "middle",
+        "affiliationIds": [
+          "aff-2"
+        ],
+        "isEqualContributor": null,
+        "isCorresponding": false,
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      },
+      {
+        "name": "Kun-Mu Lee",
+        "authorOrder": 5,
+        "authorPosition": "last",
+        "affiliationIds": [
+          "aff-1",
+          "aff-2"
+        ],
+        "isEqualContributor": null,
+        "isCorresponding": true,
+        "sources": [
+          "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+        ]
+      }
+    ],
+    "authorshipMetadata": {
+      "status": "manual",
+      "manualAffiliations": true,
+      "lockedFields": [
+        "authors",
+        "authorships",
+        "affiliations"
+      ],
+      "lastChecked": "2026-12-12",
+      "sources": [
+        "Author-supplied details from the official JSAP abstract"
+      ],
+      "sourceUrls": {
+        "abstractPdf": "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf",
+        "conference": "https://meeting.jsap.or.jp/archive/jsap2025a/english/",
+        "presentingAuthor": "https://meeting.jsap.or.jp/archive/jsap2025a/jsapm/wp-content/uploads/2025/09/2025a_program_0906.pdf#page=17",
+        "publicationDate": "https://meeting.jsap.or.jp/archive/jsap2025a/publicationdate/",
+        "tentativeProgram": "https://meeting.jsap.or.jp/jsapm/wp-content/uploads/2025/06/2025A_tentative-program_0625.pdf#page=13"
+      },
+      "requiresManualReview": false,
+      "missingFields": [],
+      "warnings": []
+    },
+    "metadataSource": "manual_verified",
+    "automationProtection": {
+      "protected": true,
+      "reason": "Preserve the poster bibliography, author order, affiliations and presenting author."
+    },
+    "citation": "Yu-Xian Lee, Shih-Hsuan Chen, Wei-Hao Chiu, Ting-Han Lin, Kun-Mu Lee. Graphitic Carbon Nitride Modified Graphite Felt for Vanadium Redox Flow Battery. The 86th JSAP Autumn Meeting 2025, poster 8p-P01-38, p. 01-054 (2025).",
+    "internationalCollaboration": {
+      "status": "domestic",
+      "isInternational": false,
+      "homeCountryCode": "TW",
+      "countryCodes": [
+        "TW"
+      ],
+      "partnerCountryCodes": [],
+      "partnerInstitutions": [],
+      "taiwanAffiliationIds": [
+        "aff-1",
+        "aff-2"
+      ],
+      "foreignAffiliationIds": [],
+      "hasDualAffiliation": false,
+      "determinationMethod": "author-affiliation-address",
+      "confidence": "verified",
+      "sources": [
+        "Author-supplied details from the official JSAP abstract"
+      ],
+      "evidenceUrls": {
+        "abstractPdf": "https://pub-files.atlas.jp/fs/public/jsap2025a/ver_38/abstract/ja/8p-P01-38.pdf"
+      },
+      "requiresManualReview": false,
+      "warnings": [],
+      "manualOverride": true,
+      "lastEvaluated": "2026-12-12",
+      "inputSignature": "be79c03e1f001bf637a5"
+    }
   }
 ]

@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
-from publication_scope import is_research_publication
+from publication_scope import is_research_publication, publication_venue
 from scientific_notation import scientific_html, scientific_text, update_browser_registry
 from build_news import main as build_news
 from collection_pages import index_page, landing_body, list_body, update_filter_bar
@@ -177,6 +177,8 @@ def article_schema(p, url):
     obj = {'@type':'CreativeWork','@id':url+'#thesis','url':url,'mainEntityOfPage':url,'headline':p.get('title',''),'name':p.get('title',''),'alternateName':p.get('titleZh',''),'datePublished':str(p.get('year','')),'author':[authorship_schema_person(row,p) for row in publication_authorships(p)],'provider':{'@type':'CollegeOrUniversity','name':p.get('institution','')},'identifier':identifiers,'sameAs':p.get('repositoryUrl') or p.get('publicationUrl',''),'keywords':p.get('keywords',[]),'about':p.get('topic',''),'pagination':p.get('pages',''),'inLanguage':p.get('language') or 'en','genre':publication_type_label(p),'learningResourceType':'Thesis','educationalLevel':p.get('degree','')}
   else:
     obj = {'@type':'ScholarlyArticle','@id':url+'#article','url':url,'mainEntityOfPage':url,'headline':p.get('title',''),'name':p.get('title',''),'datePublished':p.get('date') or str(p.get('year','')),'author':[authorship_schema_person(row,p) for row in publication_authorships(p)],'isPartOf':{'@type':'Periodical','name':p.get('journal','')},'publisher':{'@type':'Organization','name':p.get('publisher','')},'identifier':identifiers,'sameAs':p.get('doiUrl') or p.get('publicationUrl',''),'citation':p.get('citation',''),'keywords':p.get('keywords',[]),'about':p.get('topic',''),'pagination':p.get('pages',''),'volumeNumber':p.get('volume',''),'issueNumber':p.get('issue',''),'inLanguage':p.get('language') or 'en','genre':publication_type_label(p)}
+  if not p.get('journal') and p.get('conference'):
+    obj['isPartOf'] = {'@type': 'Collection', 'name': publication_venue(p)}
   if p.get('abstract'): obj['abstract'] = p.get('abstract')
   ga_path = graphical_abstract_path(p)
   if ga_path: obj['image'] = SITE_URL + '/' + ga_path
@@ -186,6 +188,8 @@ def citation_meta(p):
   out=[]
   for a in p.get('authors',[]): out.append(f'<meta name="citation_author" content="{esc(a)}"/>')
   fields=[('citation_title',p.get('title')),('citation_publication_date',p.get('date') or p.get('year')),('citation_journal_title',p.get('journal')),('citation_volume',p.get('volume')),('citation_issue',p.get('issue')),('citation_firstpage',p.get('pages')),('citation_doi',p.get('doi')),('citation_abstract_html_url',p.get('doiUrl'))]
+  if not p.get('journal') and p.get('conference'):
+    fields.append(('citation_conference_title', publication_venue(p)))
   if is_thesis(p):
     fields += [('citation_dissertation_institution',p.get('institution')),('citation_technical_report_institution',p.get('department'))]
   out += [f'<meta name="{n}" content="{esc(v)}"/>' for n,v in fields if v not in ('',None)]
@@ -211,11 +215,11 @@ def conference_info_html(p, prefix=''):
   dates=c.get('startDate','')+(' – '+c['endDate'] if c.get('endDate') and c['endDate']!=c.get('startDate') else '')
   label={'conference-full-paper':'Full conference manuscript','proceedings-paper':'Conference paper','conference-extended-abstract':'Conference extended abstract','other':'Conference contribution (bibliographic record)'}.get(p.get('documentType'),'Conference abstract')
   lines=['<p>'+label+'</p>']
-  for key,lang,title in [('nameEn','en','Conference'),('nameZh','zh-Hant','會議名稱')]:
+  for key,lang,title in [('nameEn','en','Conference'),('nameZh','zh-Hant','會議名稱'),('nameJa','ja','学会名')]:
     if c.get(key): lines.append('<p lang="'+lang+'"><strong>'+title+':</strong> '+esc(c[key])+'</p>')
   if dates: lines.append('<p><strong>Conference dates:</strong> '+esc(dates)+'</p>')
   if c.get('location'): lines.append('<p>'+esc(c['location'])+'</p>')
-  for key,label in [('presentationType','Presentation'),('presentationDate','Presentation date'),('presentationCode','Presentation code'),('acceptanceStatus','Status'),('abstractNumber','Abstract no.'),('presentingAuthor','Presenting author')]:
+  for key,label in [('presentationType','Presentation'),('presentationLanguage','Presentation language'),('presentationDate','Presentation date'),('presentationCode','Presentation code'),('acceptanceStatus','Status'),('abstractNumber','Abstract no.'),('presentingAuthor','Presenting author')]:
     if c.get(key):lines.append('<p><strong>'+label+':</strong> '+esc(c[key])+'</p>')
   if c.get('websiteNote'):lines.append('<p>'+esc(c['websiteNote'])+'</p>')
   url_label={'organizer-page':'Official organizer page','official-program':'Official conference program (PDF)'}.get(c.get('urlType'),'Conference website')
@@ -231,7 +235,7 @@ def static_card(p, openalex_record=None, prefix=''):
     local_title='<p class="local-title thesis-title-zh" lang="zh-Hant">'+scientific_html(p.get('titleZh'), p)+'</p>' if p.get('titleZh') else ''
     meta='<p class="thesis-meta">'+esc(p.get('institution'))+' · '+esc(p.get('department'))+'<br/>Advisor: '+esc(p.get('advisor'))+'</p>'
     return '<article class="collection-card publication-card thesis-publication-card seo-static-card" id="pub-'+slug+'" itemscope itemtype="https://schema.org/CreativeWork"><meta itemprop="identifier" content="'+esc(p.get('id'))+'"/><div class="card-heading"><h4 itemprop="headline"><a href="'+esc(local)+'">'+scientific_html(p.get('title'), p)+'</a></h4><span class="date-badge" itemprop="datePublished">'+esc(p.get('year'))+'</span></div>'+local_title+'<p class="authors" itemprop="author">'+authors+'</p>'+meta+'<div class="card-labels">'+labels_html+'</div><div class="card-actions"><a class="action publication-detail-link" href="'+esc(local)+'">Details →</a>'+repository+'</div></article>'
-  journal='<em>'+esc(p.get('journal'))+'</em>'
+  journal='<em>'+esc(publication_venue(p))+'</em>'
   if p.get('volume'): journal += ', '+esc(p.get('volume'))
   if p.get('pages'): journal += ', '+esc(p.get('pages'))
   journal += ' ('+esc(p.get('year'))+').'
@@ -510,7 +514,19 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
   crossref_record = crossref_record or {}
   mendeley_record = mendeley_record or {}
   detail_sections = []
-  if p.get('conference'): detail_sections.append('<section class="publication-detail-section"><h2>Conference information</h2>'+conference_info_html(p,'../')+'</section>')
+  conference_sources = ((p.get('authorshipMetadata') or {}).get('sourceUrls') or {}) if p.get('conference') else {}
+  if p.get('conference'):
+    info = conference_info_html(p, '../')
+    for key, label, credit in [
+        ('abstractPdf', 'Official abstract PDF', 'Bibliography, author affiliations and correspondence'),
+        ('presentingAuthor', 'Conference program (PDF)', 'Presentation date, code and presenting author'),
+        ('publicationDate', 'Abstract publication notice', p.get('date')),
+    ]:
+      source = conference_sources.get(key) or ''
+      if source.startswith(('https://', 'http://')):
+        note = ' ('+esc(credit)+')' if credit else ''
+        info += '<p><a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>'+note+'</p>'
+    detail_sections.append('<section class="publication-detail-section"><h2>Conference information</h2>'+info+'</section>')
   if abstract:
     abstract_label = str(p.get('abstractLabel') or 'Abstract').strip() or 'Abstract'
     detail_sections.append('<section class="publication-detail-section"><h2>'+esc(abstract_label)+'</h2><p itemprop="abstract">'+scientific_html(abstract, p)+'</p></section>')
@@ -528,7 +544,7 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
   actions = []
   if p.get('doiUrl'):
     actions.append('<a class="action" href="'+esc(p.get('doiUrl'))+'" target="_blank" rel="noopener">DOI ↗</a>')
-  if p.get('publicationUrl'):
+  if p.get('publicationUrl') and p['publicationUrl'] != conference_sources.get('abstractPdf'):
     actions.append('<a class="action" href="'+esc(p.get('publicationUrl'))+'" target="_blank" rel="noopener noreferrer">Publication record ↗</a>')
   if unpaywall_record.get('isOa') and unpaywall_record.get('urlForPdf'):
     actions.append('<a class="action oa-action" href="'+esc(unpaywall_record.get('urlForPdf'))+'" target="_blank" rel="noopener noreferrer">Open Access PDF ↗</a>')
@@ -553,7 +569,7 @@ def publication_page(p, openalex_record=None, unpaywall_record=None, crossref_re
   actions.append('<span class="share-wrap"><button class="action action-button share-trigger" type="button" aria-haspopup="menu" aria-expanded="false" data-share-title="'+title+'" data-share-text="'+title+'" data-share-url="'+esc(url)+'">Share</button><span class="share-menu" role="menu" hidden><button type="button" role="menuitem" data-copy-share-url="'+esc(url)+'">Copy link</button><a role="menuitem" href="'+esc(email_url)+'">Email</a><a role="menuitem" href="https://www.linkedin.com/sharing/share-offsite/?url='+quote(url, safe='')+'" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></span>')
   actions_html = '<div class="card-actions publication-detail-actions">'+''.join(actions)+'</div>'
   citation_sections=citation_history_html(p,openalex_record,history_record)+citing_articles_html(openalex_record,history_record)
-  page = '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{date}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail" itemscope itemtype="https://schema.org/ScholarlyArticle"><p class="kicker">{publication_type}</p><h1 itemprop="headline">{display_title}</h1><p class="authors publication-authors" itemprop="author">{authors}</p>{author_info}<p class="journal"><em>{journal}</em>{vol}{pages} ({year}).</p><p><strong>Research topic:</strong> {topic}</p>{details}{actions}{citation_sections}<a class="action publication-return" href="{category}/#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),publication_type=esc(publication_type_label(p)),title=title,display_title=scientific_html(p.get('title'), p),desc=desc,url=url,site=SITE_URL,date=esc(p.get('date')),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),authors=authors,author_info=author_info,journal=esc(p.get('journal')),vol=vol,pages=pages,year=esc(p.get('year')),topic=esc(p.get('topic')),details=details,actions=actions_html,citation_sections=citation_sections,category=PUBLICATION_SECTIONS[publication_type(p)][0],slug=slug,emails=EMAIL_LINKS)
+  page = '''<!DOCTYPE html><html lang="{language}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} | Wei-Hao Chiu</title><meta name="description" content="{desc}"/><link rel="canonical" href="{url}"/><meta property="og:type" content="article"/><meta property="og:title" content="{title}"/><meta property="og:description" content="{desc}"/><meta property="og:url" content="{url}"/><meta property="og:image" content="{site}/assets/images/og-profile.jpg"/><meta property="article:published_time" content="{date}"/><meta property="article:author" content="{site}/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="{title}"/><meta name="twitter:description" content="{desc}"/><meta name="twitter:image" content="{site}/assets/images/og-profile.jpg"/>{ga}{citation}<script type="application/ld+json">{schema}</script><link href="../assets/css/styles.css" rel="stylesheet"/></head><body><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a><nav aria-label="Main navigation" class="site-nav"><a href="../about.html">About</a><a href="../news.html">News</a><a href="../research.html">Research</a><a href="../publications.html">Publications</a><a href="../patents.html">Patents</a><a href="../projects.html">Projects</a></nav></div></header><main class="content shell"><article class="collection-card publication-card publication-detail" itemscope itemtype="https://schema.org/ScholarlyArticle"><p class="kicker">{publication_type}</p><h1 itemprop="headline">{display_title}</h1><p class="authors publication-authors" itemprop="author">{authors}</p>{author_info}<p class="journal"><em>{journal}</em>{vol}{pages} ({year}).</p><p><strong>Research topic:</strong> {topic}</p>{details}{actions}{citation_sections}<a class="action publication-return" href="{category}/#pub-{slug}">← Return to publications</a></article></main><footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br/>Center for Sustainability and Energy Technologies<br/>Chang Gung University</p></div><div class="footer-links">{emails}</div></div></footer><script src="../assets/js/app.js?v=nav-news-20261023"></script></body></html>'''.format(language=esc(p.get('language') or 'en'),publication_type=esc(publication_type_label(p)),title=title,display_title=scientific_html(p.get('title'), p),desc=desc,url=url,site=SITE_URL,date=esc(p.get('date')),ga=GA_TAG,citation=citation_meta(p),schema=json.dumps(graph,ensure_ascii=False,separators=(',',':')),authors=authors,author_info=author_info,journal=esc(publication_venue(p)),vol=vol,pages=pages,year=esc(p.get('year')),topic=esc(p.get('topic')),details=details,actions=actions_html,citation_sections=citation_sections,category=PUBLICATION_SECTIONS[publication_type(p)][0],slug=slug,emails=EMAIL_LINKS)
 
   return page
 
@@ -622,7 +638,7 @@ def main():
     lines += ['',f'### {label}','']
     for p in rows:
       doi_note=f"; DOI: {p.get('doi')}" if p.get('doi') else ''
-      source=p.get('institution') if is_thesis(p) else p.get('journal')
+      source=p.get('institution') if is_thesis(p) else publication_venue(p)
       lines.append(f"- [{p.get('title')}]({SITE_URL}/publications/{publication_slug(p)}.html) — {source}, {p.get('year')}{doi_note}")
   llms_text='\n'.join(lines)+'\n'
   if patent_llms_block:

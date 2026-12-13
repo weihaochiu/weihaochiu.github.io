@@ -1,8 +1,8 @@
 {
   "version": "v26",
-  "lastUpdated": "2026-12-12",
-  "notes": "V26 displays 2 theses and dissertations separately while retaining 93 research publications and 39 core international journal publications for publication analytics.",
+  "lastUpdated": "2026-12-13",
+  "notes": "V26 displays 2 theses and dissertations separately while retaining 94 research publications and 39 core international journal publications for publication analytics.",
   "coreJournalPublications": 39,
-  "scholarlyOutputs": 93,
+  "scholarlyOutputs": 94,
   "thesesAndDissertations": 2
 }

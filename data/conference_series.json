@@ -99,6 +99,14 @@
     ]
   },
   {
+    "id": "jsap-autumn",
+    "name": "Japan Society of Applied Physics Autumn Meeting",
+    "acronym": "JSAP",
+    "editions": [
+      "JSAP Autumn 2025"
+    ]
+  },
+  {
     "id": "materials-chemistry",
     "name": "International Conference on Materials Chemistry",
     "acronym": "MC17",

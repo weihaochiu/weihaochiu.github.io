@@ -4,6 +4,11 @@ from __future__ import annotations
 from typing import Any
 
 
+def publication_venue(publication: dict[str, Any]) -> str:
+    """Return the recorded journal or, for a conference abstract, its meeting."""
+    return publication.get("journal") or (publication.get("conference") or {}).get("name") or ""
+
+
 def is_research_publication(publication: dict[str, Any]) -> bool:
     """Return whether a record belongs in publication research analytics."""
     analytics = publication.get("analytics") or {}

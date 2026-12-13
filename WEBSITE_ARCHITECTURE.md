@@ -3,7 +3,7 @@
 > Repository：<https://github.com/weihaochiu/weihaochiu.github.io>  
 > 正式網站：<https://weihaochiu.github.io/>  
 > 預設分支：`main`  
-> 本文件盤點日期：2026-12-11
+> 本文件盤點日期：2026-12-12
 > 本文件用途：作為網站的單一架構索引。每次修改網站、資料格式、自動化流程、外部連結或分析功能時，必須同步更新本文件，並完成第 12 節的回歸檢查，避免原有功能遺失。
 
 ## 1. 網站定位與技術架構
@@ -586,6 +586,14 @@ Publication Insights 載入 `publication-author-identity.js`，先依相符的 `
 `update_grb_projects.py` 的編號驗證接受可選的 `-MY` 正整數後綴，讓 `-MY4` 多年度計畫通過原有欄位檢查。`tests/test_grb_projects.py` 驗證單年度與多年度編號、錯誤後綴拒絕，以及年度同步對已確認完整期間、總經費與角色的保留。
 
 Projects 的頁面骨架由 `projects.html` 維護，年度圖表上方不顯示獨立的結果筆數。共用 `initCollection` 只在頁面有 `resultCount` 元素時更新筆數，讓計畫篩選與圖表在移除該元素後仍正常運作。
+
+## JSAP 2025 秋季會議摘要（2026-12-12）
+
+`data/publications.json` 保存海報 `8p-P01-38` 的書目與作者單位。`data/conference_series.json` 對應 JSAP 秋季會議系列，`data/publication_taxonomy.json` 沿用 Redox Flow Batteries 的 `VRFB: Electrodes` 分類。本機清冊共 96 筆，其中 50 筆為會議出版品、39 筆列入核心期刊統計，另有 2 筆學位論文。
+
+`scripts/build_seo.py` 產生 `publications/conferences/index.html` 與 `publications/jsap-2025-autumn-8p-p01-38.html`。這筆摘要的刊名欄留白，書目與分享文字使用 `conference.name`，SEO 使用 `citation_conference_title`。分類列表與詳細頁均可顯示日文會名 `nameJa` 和發表語言 `presentationLanguage`。
+
+詳細頁依 `authorshipMetadata.sourceUrls` 的 `abstractPdf`、`presentingAuthor` 與 `publicationDate` 分別連到原摘要、正式議程與摘要集發行公告。摘要 PDF 由原出版平台提供。列表套用篩選後，`app.js` 依出版品的穩定 ID 對應作者單位與角色上標，既有 DOI 也可用於對應。
 
 ## 科學上下標（2026-12-12）
 

@@ -287,6 +287,11 @@ Mobile centers the widget pair and opens PlumX popovers above the graphic; Altme
 - `fundingScope: "total"` 表示完整期間的總經費，不能標為 GRB 本期經費；經費來源與註記保留於 JSON。GRB 自動同步只補空白欄位，不得以單一年度的資料覆蓋已確認的期間、角色與經費。首頁計畫數由同一份 JSON 產生。
 - GRB 基本資料驗證接受既有計畫編號的 `-MY4` 等多年度後綴，後綴必須是 `-MY` 加無前置零的正整數。其餘欄位仍依既有固定格式驗證。
 
+## JSAP 2025 秋季會議摘要（2026-12-12）
+
+- 海報 `8p-P01-38` 使用穩定 ID `jsap-2025-autumn-8p-p01-38`，列入 2025 年會議出版品，文件類型為 `conference-extended-abstract`。保留人工鎖定的作者順序與單位，Wei-Hao Chiu 為第三作者，Kun-Mu Lee 為通訊作者。
+- 詳細頁的 `Official abstract PDF` 連回原出版來源，供讀者查閱書目、印刷頁碼與作者單位。發表人 Yu-Xian Lee 與海報日期 2025-09-08 依正式議程，摘要集發行日 2025-08-26 依學會公告。
+
 ## 科學上下標（2026-12-12）
 
 - 全站可見科學內容使用一致的上下標，包括標題、摘要、Highlights、關鍵詞、卡片、圖說、表格及可存取圖表標籤。HTML 正文用語意化 `sub`／`sup`；不支援 HTML 的標籤用可表示該索引的 Unicode。作者地址與角色的上下標另由既有功能管理。
