@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:27:30Z",
+  "generatedAt": "2026-12-14T15:40:19Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 431,
-    "activeUsers": 193,
-    "sessions": 225,
-    "engagementRate": 0.24888888888888888
+    "pageViews": 453,
+    "activeUsers": 201,
+    "sessions": 237,
+    "engagementRate": 0.2489451476793249
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 356,
-      "activeUsers": 124
+      "pageViews": 379,
+      "activeUsers": 133
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 118,
-      "activeUsers": 105
+      "pageViews": 125,
+      "activeUsers": 110
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
@@ -66,7 +66,13 @@
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
       "pageViews": 25,
-      "activeUsers": 9
+      "activeUsers": 8
+    },
+    {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
+      "pageViews": 16,
+      "activeUsers": 4
     },
     {
       "title": "News | Wei-Hao Chiu",
@@ -91,12 +97,6 @@
       "path": "/publications/10-1002-advs-77623.html",
       "pageViews": 11,
       "activeUsers": 10
-    },
-    {
-      "title": "Conference Publications | Wei-Hao Chiu",
-      "path": "/publications/conferences/",
-      "pageViews": 11,
-      "activeUsers": 3
     },
     {
       "title": "Research Projects | Wei-Hao Chiu",
@@ -129,17 +129,17 @@
       "activeUsers": 2
     },
     {
-      "title": "Coordination Dynamics of Green Solvents Tailor Solubility and Crystallization in Wide-Bandgap Perovskite Solar Cells | Wei-Hao Chiu",
-      "path": "/publications/wcpec-9-2026-green-solvents.html",
+      "title": "Chinese Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/chinese-journals/",
       "pageViews": 6,
-      "activeUsers": 5
+      "activeUsers": 3
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 219,
-      "activeUsers": 187
+      "sessions": 231,
+      "activeUsers": 195
     },
     {
       "channel": "Organic Search",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 219,
-      "activeUsers": 187
+      "sessions": 231,
+      "activeUsers": 195
     },
     {
       "source": "bing",
@@ -192,8 +192,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 56,
-      "pageViews": 57
+      "activeUsers": 60,
+      "pageViews": 60
     },
     {
       "country": "China",
@@ -208,7 +208,7 @@
     {
       "country": "Taiwan",
       "activeUsers": 14,
-      "pageViews": 243
+      "pageViews": 257
     },
     {
       "country": "India",
@@ -226,7 +226,17 @@
       "pageViews": 5
     },
     {
+      "country": "United Kingdom",
+      "activeUsers": 5,
+      "pageViews": 5
+    },
+    {
       "country": "Colombia",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
+      "country": "Indonesia",
       "activeUsers": 4,
       "pageViews": 4
     },
@@ -254,22 +264,12 @@
       "country": "Türkiye",
       "activeUsers": 4,
       "pageViews": 4
-    },
-    {
-      "country": "Ecuador",
-      "activeUsers": 3,
-      "pageViews": 3
-    },
-    {
-      "country": "Indonesia",
-      "activeUsers": 3,
-      "pageViews": 3
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 188
+      "activeUsers": 196
     },
     {
       "device": "mobile",
