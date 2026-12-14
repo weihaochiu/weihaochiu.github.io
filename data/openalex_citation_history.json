@@ -2,12 +2,12 @@
   "schemaVersion": 3,
   "source": "OpenAlex Works API",
   "status": "partial",
-  "lastSuccessfulUpdate": "2026-12-07T14:36:01.989425Z",
+  "lastSuccessfulUpdate": "2026-12-14T20:21:17.916934Z",
   "workCount": 41,
   "missingPublicationYearCount": 0,
-  "totalCitationsFromPublicationMetrics": 1102,
-  "rawTotalCitationsFromHistory": 1087,
-  "totalCitationsIncludedInAnnualChart": 1082,
+  "totalCitationsFromPublicationMetrics": 1103,
+  "rawTotalCitationsFromHistory": 1088,
+  "totalCitationsIncludedInAnnualChart": 1083,
   "rawValidationDifference": -15,
   "unassignedCitationCount": 15,
   "excludedInvalidCitationCount": 5,
@@ -129,6 +129,10 @@
     {
       "year": 2026,
       "citations": 99
+    },
+    {
+      "year": 2027,
+      "citations": 1
     }
   ],
   "works": {
@@ -1627,7 +1631,7 @@
       "doi": "10.1016/j.solmat.2009.07.017",
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "publicationYear": 2009,
-      "currentCitationCount": 41,
+      "currentCitationCount": 42,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W2053005710",
       "citationsByYear": [
         {
@@ -1680,6 +1684,10 @@
         },
         {
           "year": 2023,
+          "citations": 1
+        },
+        {
+          "year": 2027,
           "citations": 1
         }
       ],
@@ -1735,16 +1743,40 @@
         {
           "year": 2023,
           "citations": 1
+        },
+        {
+          "year": 2027,
+          "citations": 1
         }
       ],
-      "historyTotal": 41,
-      "rawHistoryTotal": 41,
+      "historyTotal": 42,
+      "rawHistoryTotal": 42,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 41,
-      "citingArticlesWithDoiCount": 40,
+      "citingWorkCount": 42,
+      "citingArticlesWithDoiCount": 41,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7241625134",
+          "doi": "10.1039/d6sc07639d",
+          "doiUrl": "https://doi.org/10.1039/d6sc07639d",
+          "title": "Gel electrolytes for fiber solar cells",
+          "authors": [
+            "Haoran Xu",
+            "Jiatian Song",
+            "Siwei Cao",
+            "Zhengfeng Zhu",
+            "Huisheng Peng"
+          ],
+          "journal": "Chemical Science",
+          "publicationYear": 2027,
+          "publicationDate": "2027-01-01",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "review"
+        },
         {
           "openAlexId": "W4365148077",
           "doi": "10.1016/j.jphotochemrev.2023.100586",
@@ -5101,7 +5133,7 @@
           "doiUrl": "https://doi.org/10.1016/j.nimb.2019.07.041",
           "title": "Irradiation-induced structural changes in ZnO nanowires",
           "authors": [
-            "Samson O. Aisida",
+            "Samson Olatubosun Aisida",
             "Raphael Mmaduka Obodo",
             "Muhammad Arshad",
             "Iram Mahmood",
@@ -5446,7 +5478,7 @@
           "title": "Factors Affecting the Power Conversion Efficiency in ZnO DSSCs: Nanowire vs. Nanoparticles",
           "authors": [
             "Myrsini Giannouli",
-            "Κaterina Govatsi",
+            "Katerina Govatsi",
             "George Syrrokostas",
             "Spyros N. Yannopoulos",
             "George Leftheriotis"
@@ -7780,7 +7812,7 @@
           "title": "Dye-sensitized solar cells containing plasma jet deposited hierarchically nanostructured TiO2 thin photoanodes",
           "authors": [
             "Vanira Trifiletti",
-            "Riccardo Ruffο",
+            "Riccardo Ruffo",
             "Christian Turrini",
             "Dario Tassetti",
             "Rosaria Brescia",
@@ -11695,7 +11727,7 @@
             "M.M. Noor",
             "Mohd Zieauddin Kufian",
             "M.A. Careem",
-            "Siti  Rohana Majid",
+            "Siti Rohana Majid",
             "Rosna Mat Taha",
             "A.K. Arof"
           ],
@@ -12245,7 +12277,7 @@
           "authors": [
             "Su Pei Lim",
             "Alagarsamy Pandikumar",
-            "‬Hong Ngee Lim",
+            "Hong Ngee Lim",
             "Nay Ming Huang"
           ],
           "journal": "Solar Energy",
@@ -20838,7 +20870,7 @@
           "title": "Spiro[fluorene-9,9′-xanthene] core comprising green imidazole-sulfonylurea moieties devised as excellent hole transport materials for perovskite solar cells",
           "authors": [
             "Hossein G. Askari",
-            "Zahra Shariatinia‬",
+            "Zahra Shariatinia",
             "Saeedeh Sarabadani Tafreshi",
             "Nora Henriette de Leeuw"
           ],
@@ -21056,7 +21088,7 @@
           "title": "Remarkable hole transport properties of Spiro[fluorene-9,9′-xanthene] derivatives containing natural amino acid substituents for perovskite photovoltaics",
           "authors": [
             "Hossein G. Askari",
-            "Zahra Shariatinia‬",
+            "Zahra Shariatinia",
             "Saeedeh Sarabadani Tafreshi",
             "Nora Henriette de Leeuw"
           ],
@@ -22424,7 +22456,7 @@
             "Mengqi Jin",
             "Zhan Zhou",
             "Kun Yang Huang",
-            "Jia Yuan",
+            "Jia Geng Yuan",
             "Zhi Tao Shen",
             "Hui Lin Li",
             "Ying Liu",
@@ -22689,7 +22721,7 @@
             "Muhammad Mubeen Mudassar",
             "Muhammad Umar Salman",
             "Izhar Sagheer",
-            "Shahid  Mahmood Ramay",
+            "Shahid Mahmood Ramay",
             "Muhammad Asim",
             "Shahid Atiq"
           ],
