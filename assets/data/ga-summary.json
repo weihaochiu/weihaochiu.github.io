@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:40:19Z",
+  "generatedAt": "2026-12-15T20:20:31Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 453,
-    "activeUsers": 201,
-    "sessions": 237,
-    "engagementRate": 0.2489451476793249
+    "pageViews": 505,
+    "activeUsers": 215,
+    "sessions": 262,
+    "engagementRate": 0.2595419847328244
   },
   "monthlyTrend": [
     {
@@ -39,40 +39,46 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 379,
-      "activeUsers": 133
+      "pageViews": 438,
+      "activeUsers": 152
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 125,
-      "activeUsers": 110
-    },
-    {
-      "title": "International Journal Publications | Wei-Hao Chiu",
-      "path": "/publications/international-journals/",
-      "pageViews": 33,
-      "activeUsers": 7
+      "pageViews": 139,
+      "activeUsers": 121
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 31,
-      "activeUsers": 13
+      "pageViews": 40,
+      "activeUsers": 15
+    },
+    {
+      "title": "International Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/international-journals/",
+      "pageViews": 40,
+      "activeUsers": 9
     },
     {
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
-      "pageViews": 25,
+      "pageViews": 26,
       "activeUsers": 8
+    },
+    {
+      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
+      "path": "/index.html",
+      "pageViews": 20,
+      "activeUsers": 5
     },
     {
       "title": "Conference Publications | Wei-Hao Chiu",
       "path": "/publications/conferences/",
-      "pageViews": 16,
-      "activeUsers": 4
+      "pageViews": 19,
+      "activeUsers": 5
     },
     {
       "title": "News | Wei-Hao Chiu",
@@ -83,25 +89,19 @@
     {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
-      "pageViews": 14,
-      "activeUsers": 6
-    },
-    {
-      "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
-      "path": "/index.html",
-      "pageViews": 13,
-      "activeUsers": 4
+      "pageViews": 16,
+      "activeUsers": 7
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
       "path": "/publications/10-1002-advs-77623.html",
-      "pageViews": 11,
-      "activeUsers": 10
+      "pageViews": 13,
+      "activeUsers": 11
     },
     {
       "title": "Research Projects | Wei-Hao Chiu",
       "path": "/projects.html",
-      "pageViews": 11,
+      "pageViews": 13,
       "activeUsers": 3
     },
     {
@@ -117,29 +117,34 @@
       "activeUsers": 2
     },
     {
+      "title": "Chinese Journal Publications | Wei-Hao Chiu",
+      "path": "/publications/chinese-journals/",
+      "pageViews": 7,
+      "activeUsers": 3
+    },
+    {
+      "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
+      "path": "/publications/10-1016-j-cej-2026-183177.html",
+      "pageViews": 7,
+      "activeUsers": 3
+    },
+    {
       "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
       "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
       "pageViews": 7,
       "activeUsers": 4
-    },
-    {
-      "title": "With FMRG at SDSE 2024 | Wei-Hao Chiu",
-      "path": "/news/sdse-2024-fmrg-participation.html",
-      "pageViews": 7,
-      "activeUsers": 2
-    },
-    {
-      "title": "Chinese Journal Publications | Wei-Hao Chiu",
-      "path": "/publications/chinese-journals/",
-      "pageViews": 6,
-      "activeUsers": 3
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 231,
-      "activeUsers": 195
+      "sessions": 247,
+      "activeUsers": 207
+    },
+    {
+      "channel": "Referral",
+      "sessions": 9,
+      "activeUsers": 3
     },
     {
       "channel": "Organic Search",
@@ -148,21 +153,27 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 1,
-      "activeUsers": 1
+      "sessions": 2,
+      "activeUsers": 2
     },
     {
-      "channel": "Referral",
-      "sessions": 1,
-      "activeUsers": 1
+      "channel": "Unassigned",
+      "sessions": 2,
+      "activeUsers": 2
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 231,
-      "activeUsers": 195
+      "sessions": 247,
+      "activeUsers": 207
+    },
+    {
+      "source": "l.meta.ai",
+      "medium": "referral",
+      "sessions": 7,
+      "activeUsers": 1
     },
     {
       "source": "bing",
@@ -171,13 +182,25 @@
       "activeUsers": 3
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 2,
+      "activeUsers": 2
+    },
+    {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
+      "sessions": 2,
+      "activeUsers": 2
+    },
+    {
+      "source": "cn.bing.com",
+      "medium": "referral",
       "sessions": 1,
       "activeUsers": 1
     },
     {
-      "source": "cn.bing.com",
+      "source": "github.com",
       "medium": "referral",
       "sessions": 1,
       "activeUsers": 1
@@ -192,23 +215,23 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 60,
-      "pageViews": 60
+      "activeUsers": 61,
+      "pageViews": 63
     },
     {
       "country": "China",
-      "activeUsers": 29,
-      "pageViews": 29
+      "activeUsers": 28,
+      "pageViews": 28
     },
     {
       "country": "Brazil",
-      "activeUsers": 14,
-      "pageViews": 14
+      "activeUsers": 15,
+      "pageViews": 15
     },
     {
       "country": "Taiwan",
-      "activeUsers": 14,
-      "pageViews": 257
+      "activeUsers": 15,
+      "pageViews": 294
     },
     {
       "country": "India",
@@ -216,17 +239,27 @@
       "pageViews": 15
     },
     {
+      "country": "Hong Kong",
+      "activeUsers": 7,
+      "pageViews": 7
+    },
+    {
+      "country": "United Kingdom",
+      "activeUsers": 7,
+      "pageViews": 6
+    },
+    {
       "country": "Mexico",
       "activeUsers": 6,
       "pageViews": 6
     },
     {
-      "country": "Hong Kong",
+      "country": "France",
       "activeUsers": 5,
-      "pageViews": 5
+      "pageViews": 6
     },
     {
-      "country": "United Kingdom",
+      "country": "Indonesia",
       "activeUsers": 5,
       "pageViews": 5
     },
@@ -236,14 +269,14 @@
       "pageViews": 4
     },
     {
-      "country": "Indonesia",
+      "country": "Germany",
       "activeUsers": 4,
-      "pageViews": 4
+      "pageViews": 3
     },
     {
       "country": "Japan",
       "activeUsers": 4,
-      "pageViews": 6
+      "pageViews": 5
     },
     {
       "country": "Romania",
@@ -254,39 +287,33 @@
       "country": "Singapore",
       "activeUsers": 4,
       "pageViews": 4
-    },
-    {
-      "country": "Thailand",
-      "activeUsers": 4,
-      "pageViews": 4
-    },
-    {
-      "country": "Türkiye",
-      "activeUsers": 4,
-      "pageViews": 4
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 196
+      "activeUsers": 209
     },
     {
       "device": "mobile",
-      "activeUsers": 5
+      "activeUsers": 6
     }
   ],
   "academicEvents": [
     {
       "eventName": "patent_click",
-      "eventCount": 10
+      "eventCount": 11
     },
     {
       "eventName": "doi_click",
-      "eventCount": 4
+      "eventCount": 8
     },
     {
       "eventName": "orcid_click",
+      "eventCount": 3
+    },
+    {
+      "eventName": "scholar_click",
       "eventCount": 2
     },
     {
