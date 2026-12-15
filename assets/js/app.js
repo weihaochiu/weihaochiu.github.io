@@ -116,11 +116,24 @@ async function initAuthorCards(){
   buildAuthorDirectory(authors,publications,patents);
   initAuthorPopover();
 }
-function authorPublicationCountsHtml(author,counts){
-  if(!publicationCountsAvailable||!counts||author.id===window.PublicationAuthors.ownerId)return '';
-  const fields=[['Total',counts.total],['Intl. journals',counts.international],['Chinese journals',counts.chinese],['Conferences',counts.conference]];
-  return `<section class="author-publications"><p>Co-publications with Wei-Hao Chiu</p>
-    <dl>${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>`;
+function authorCountSection(className,title,fields){
+  return `<section class="author-counts ${className}"><p>${esc(title)}</p>
+    <dl>${fields.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl></section>`;
+}
+function authorCountsHtml(author){
+  const counts=authorContributions.get(author.id);
+  if(!counts)return '';
+  const isOwner=author.id===window.PublicationAuthors.ownerId;
+  const papers=publicationCountsAvailable&&!isOwner
+    ?authorCountSection('author-publications','Co-publications with Wei-Hao Chiu',[
+      ['Total',counts.total],['Intl. journals',counts.international],
+      ['Chinese journals',counts.chinese],['Conferences',counts.conference]
+    ]):'';
+  const patents=counts.documents.size
+    ?authorCountSection('author-contribution',isOwner?'Patents':'Patents co-invented with Wei-Hao Chiu',[
+      ['Documents',counts.documents.size],['Families',counts.families.size]
+    ]):'';
+  return papers+patents;
 }
 function authorAffiliationsHtml(author){
   const lines=(en,zh)=>[
@@ -162,8 +175,6 @@ function authorCardHtml(author){
     ...externalLinks
   ].join('');
   const position=author.currentPosition&&author.currentPosition!==author.role?`<p class="author-role">Current position: ${esc(author.currentPosition)}</p>`:'';
-  const counts=authorContributions.get(author.id);
-  const patentSummary=counts?.documents.size?`<p class="author-contribution">Patent inventor · ${counts.documents.size} document${counts.documents.size===1?'':'s'} · ${counts.families.size} famil${counts.families.size===1?'y':'ies'}</p>`:'';
   const affiliations=authorAffiliationsHtml(author);
   const published=Array.isArray(author.affiliations)&&author.affiliations.length>0;
   return `<button class="author-popover-close" type="button" aria-label="Close author information">×</button>
@@ -172,8 +183,9 @@ function authorCardHtml(author){
       ${author.nameZh?`<p class="author-name-zh" lang="zh-Hant">${esc(author.nameZh)}</p>`:''}
       ${author.role?`<p class="author-role">${esc(author.role)}</p>`:''}${position}
       ${published&&affiliations?`<p class="author-affiliation-label">${author.affiliations.length>1?'Affiliations':'Affiliation'} at publication</p>`:''}
-      ${affiliations}${authorPublicationCountsHtml(author,counts)}${patentSummary}
+      ${affiliations}
       ${actions?`<div class="author-popover-links">${actions}</div>`:''}
+      ${authorCountsHtml(author)}
     </div>`;
 }
 function initAuthorPopover(){

@@ -137,19 +137,42 @@ test('shared counts require the owner, deduplicate author IDs and keep patent fa
 
 test('cards and table use the same counts, with zeroes and no self count',async()=>{
   const {window:{AuthorCards},authorCardHtml}=loadAuthorCards();
-  const lee={...authors[1],affiliation:'Department',links:{researchGate:'https://example.test/lee'}};
+  const lee={...authors[1],affiliation:'Department',email:['lee@example.test'],telephone:'123',
+    links:{researchGate:'https://example.test/lee'}};
   AuthorCards.build([authors[0],lee,...authors.slice(2)],sharedPapers,sharedPatents);
   const {counts,complete}=await AuthorCards.ready;
   assert.equal(complete,true);
   const row=listing.makeRow(lee,counts.get(lee.id));
   const card=authorCardHtml(lee);
   assert.deepEqual([...card.matchAll(/<dd>(\d+)<\/dd>/g)].map(m=>+m[1]),
-    [row.total,row.international,row.chinese,row.conference]);
-  assert.match(card,/author-affiliation[\s\S]*author-publications[\s\S]*2 documents · 1 family[\s\S]*author-popover-links/);
+    [row.total,row.international,row.chinese,row.conference,row.patents,1]);
+  const order=['author-affiliation','author-popover-links','mailto:lee@example.test','Phone: 123',
+    'ResearchGate ↗','author-publications','author-contribution'];
+  let previous=-1;
+  for(const part of order){
+    const position=card.indexOf(part);
+    assert.ok(position>previous,`Missing or misplaced card content: ${part}`);
+    previous=position;
+  }
   assert.equal(row.patents,2);
   assert.doesNotMatch(authorCardHtml(authors[0]),/author-publications/);
   assert.match(AuthorCards.render('另一位作者'),/author-trigger/);
   assert.match(authorCardHtml(authors[3]),/<dd>0<\/dd>/);
+  assert.doesNotMatch(authorCardHtml(authors[3]),/author-contribution/);
+});
+
+test('patent headings identify co-inventors without implying the owner collaborated with himself',()=>{
+  const {window:{AuthorCards},authorCardHtml}=loadAuthorCards();
+  AuthorCards.build(authors,sharedPapers,sharedPatents);
+  for(const author of [authors[0],authors[1]]){
+    const card=authorCardHtml(author);
+    const heading=author.id===identity.ownerId?'Patents':'Patents co-invented with Wei-Hao Chiu';
+    assert.ok(card.includes(`<section class="author-counts author-contribution"><p>${heading}</p>`));
+    assert.match(card,/<dt>Documents<\/dt><dd>2<\/dd>/);
+    assert.match(card,/<dt>Families<\/dt><dd>1<\/dd>/);
+  }
+  AuthorCards.build(authors,sharedPapers,null);
+  assert.doesNotMatch(authorCardHtml(authors[1]),/author-contribution/);
 });
 
 test('missing source data never produces a valid export snapshot or a false zero on a card',async()=>{
@@ -157,7 +180,7 @@ test('missing source data never produces a valid export snapshot or a false zero
   AuthorCards.build(authors,null,sharedPatents);
   assert.equal((await AuthorCards.ready).complete,false);
   assert.doesNotMatch(authorCardHtml(authors[1]),/author-publications/);
-  assert.match(authorCardHtml(authors[1]),/2 documents/);
+  assert.match(authorCardHtml(authors[1]),/<dt>Documents<\/dt><dd>2<\/dd>/);
 });
 
 test('directory keeps zeroes, translation gaps and quoted UTF-8 CSV fields',()=>{

@@ -179,13 +179,14 @@
 .author-popover .author-affiliation-label{margin-top:12px;font-size:.72rem;font-weight:700;color:var(--brand)}
 .author-affiliation-pair + .author-affiliation-pair{border-top:1px solid var(--line);margin-top:8px;padding-top:3px}
 .author-affiliation-pair .author-affiliation{line-height:1.45}
-.author-publications{margin-top:13px}
-.author-publications p{font-weight:700;color:var(--brand);font-size:.73rem}
-.author-publications dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:6px 0}
-.author-publications dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;align-items:center;gap:3px;padding:8px 1px;background:#f2f6fa;border:1px solid var(--line);border-radius:6px;text-align:center}
-.author-publications dt{font-size:.65rem;line-height:1.25;color:#475f74}
-.author-publications dd{margin:0;color:var(--brand);font-size:1.12rem;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}
-@media(max-width:370px){.author-publications{margin-inline:-10px}.author-publications dt{font-size:.6rem}}
+.author-counts{margin-top:13px}
+.author-popover-links + .author-counts{border-top:1px solid var(--line);padding-top:6px}
+.author-counts p{font-weight:700;color:var(--brand);font-size:.73rem}
+.author-counts dl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px;margin:6px 0}
+.author-counts dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;align-items:center;gap:3px;padding:8px 1px;background:#f2f6fa;border:1px solid var(--line);border-radius:6px;text-align:center}
+.author-counts dt{font-size:.65rem;line-height:1.25;color:#475f74}
+.author-counts dd{margin:0;color:var(--brand);font-size:1.12rem;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}
+@media(max-width:370px){.author-counts{margin-inline:-10px}.author-counts dt{font-size:.6rem}}
 .author-popover-close{position:absolute;top:8px;right:10px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#536674;font-size:1.45rem;line-height:1;cursor:pointer}
 .author-popover-close:hover,.author-popover-close:focus-visible{background:#edf2f6;color:var(--ink);outline:2px solid transparent}
 .author-popover-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -236,7 +237,6 @@
 .patent-family-detail-document h2{margin:0;color:var(--brand);font-family:"Source Serif 4",serif;font-size:1.35rem}
 .patent-family-detail-document .patent-detail-body{margin-top:14px;border:1px solid var(--line);border-radius:7px;background:#f9fafb}
 .patent-family-detail-page>.publication-return{display:inline-block;margin-top:24px}
-.author-contribution{margin-top:10px!important;padding-top:9px;border-top:1px solid var(--line);color:#315b76!important;font-weight:700}
 .author-verification-note{font-size:.7rem!important;line-height:1.45}
 @media(max-width:1000px){.patent-summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.patent-filter-bar{grid-template-columns:repeat(2,minmax(0,1fr))}.patent-filter-bar .search-field{grid-column:1/-1}}
 @media(max-width:760px){.patent-summary-grid,.patent-filter-bar{grid-template-columns:1fr}.patent-filter-bar .search-field{grid-column:auto}.patent-date-grid{grid-template-columns:1fr}.patent-detail-page{padding:22px 18px}.patent-family-list{padding:0 10px}}

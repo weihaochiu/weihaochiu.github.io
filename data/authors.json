@@ -34,7 +34,7 @@
       "cguPure": "https://pure.lib.cgu.edu.tw/en/persons/wei-hao-chiu/"
     },
     "status": "verified",
-    "lastVerified": "2026-07-22",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://orcid.org/0000-0003-4484-3117",
       "https://www.cgu.edu.tw/cset-en/FullTimeProfessorManagement/Detail/e3d82caf-b69a-4ee3-ac95-0d1558e22d83?nodeId=17439",
@@ -77,10 +77,11 @@
       "institution": "https://pure.lib.cgu.edu.tw/zh/persons/kun-mu-lee-2/",
       "researchGate": "https://www.researchgate.net/profile/Kun-Mu-Lee",
       "grbProjects": "https://www.grb.gov.tw/advq?queryStr=%E6%9D%8E%E5%9D%A4%E7%A9%86&queryType=GRB05_MEMBER",
-      "cguPure": "https://pure.lib.cgu.edu.tw/en/persons/kun-mu-lee-2/"
+      "cguPure": "https://pure.lib.cgu.edu.tw/en/persons/kun-mu-lee-2/",
+      "openAlex": "https://openalex.org/A5101685351"
     },
     "status": "verified",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://orcid.org/0000-0002-5911-9386",
       "https://www.frontiergroup.tw/",
@@ -125,7 +126,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5109226325",
       "https://doi.org/10.1016/j.cej.2026.177494"
@@ -159,7 +160,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5032000460",
       "https://orcid.org/0009-0003-3751-8583",
@@ -193,7 +194,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5102526432",
       "https://doi.org/10.1016/j.cej.2026.177494"
@@ -225,7 +226,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5136426351",
       "https://doi.org/10.1016/j.cej.2026.177494"
@@ -258,7 +259,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101469932",
       "https://orcid.org/0000-0003-3865-0896",
@@ -294,7 +295,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5102853858",
       "https://orcid.org/0009-0009-7913-4397",
@@ -318,8 +319,8 @@
       "M C Wu",
       "M WU"
     ],
-    "role": "",
-    "currentPosition": "",
+    "role": "Professor",
+    "currentPosition": "Professor",
     "affiliation": "Department of Chemical and Materials Engineering, Chang Gung University",
     "affiliationZh": "",
     "email": [],
@@ -338,7 +339,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5086349184",
       "https://orcid.org/0000-0002-3584-3871",
@@ -382,7 +383,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5056818545",
       "https://orcid.org/0000-0002-6253-576X",
@@ -407,7 +408,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Division of Pediatric Neonatology, Linkou Chang Gung Memorial Hospital",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -418,7 +419,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5054975977",
       "https://orcid.org/0000-0003-0798-5378",
@@ -435,22 +436,24 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Chemical and Materials Engineering, National Central University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
     "orcid": "0000-0002-2569-8535",
     "links": {
       "openAlex": "https://openalex.org/A5001310604",
-      "orcid": "https://orcid.org/0000-0002-2569-8535"
+      "orcid": "https://orcid.org/0000-0002-2569-8535",
+      "grbProjects": "https://www.grb.gov.tw/advq?queryStr=%E5%8A%89%E9%9D%92%E5%8E%9F&queryType=GRB05_MEMBER"
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5001310604",
       "https://orcid.org/0000-0002-2569-8535",
-      "https://doi.org/10.1016/j.solener.2026.114430"
+      "https://doi.org/10.1016/j.solener.2026.114430",
+      "https://www.grb.gov.tw/advq?queryStr=%E5%8A%89%E9%9D%92%E5%8E%9F&queryType=GRB05_MEMBER"
     ]
   },
   {
@@ -463,7 +466,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Chang Gung University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -475,7 +478,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5121757482",
       "https://orcid.org/0009-0000-7193-2962",
@@ -497,10 +500,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5136669543"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1016/j.jpowsour.2025.239216",
       "https://doi.org/10.1016/j.cej.2026.183177"
@@ -527,10 +532,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5067391287"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/asia.70245"
     ],
@@ -556,10 +563,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5112079862"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/asia.70245"
     ],
@@ -588,7 +597,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/asia.70245"
     ],
@@ -620,7 +629,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5090838798",
       "https://orcid.org/0000-0001-6008-2878",
@@ -642,9 +651,9 @@
       "Chia-Yuan Chen",
       "C. Y. Chen"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Assistant Professor",
+    "currentPosition": "Assistant Professor",
+    "affiliation": "Research Center for New Generation Photovoltaics (RCNPV) & Department of Chemistry, National Central University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -657,7 +666,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101418642",
       "https://orcid.org/0000-0002-7935-4076",
@@ -685,7 +694,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5103847969",
       "https://doi.org/10.1002/solr.202500538"
@@ -717,7 +726,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101033238",
       "https://doi.org/10.1002/solr.202500538"
@@ -749,7 +758,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5038281969",
       "https://doi.org/10.1002/solr.202500538"
@@ -781,7 +790,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5015074030",
       "https://doi.org/10.1002/solr.202500538"
@@ -813,7 +822,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5119935360",
       "https://doi.org/10.1002/solr.202500538"
@@ -847,7 +856,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5002357272",
       "https://orcid.org/0000-0002-3387-3516",
@@ -881,7 +890,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111140621",
       "https://doi.org/10.1002/solr.202500538"
@@ -917,7 +926,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5067807539",
       "https://orcid.org/0000-0002-5675-5213",
@@ -951,7 +960,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5032842399",
       "https://orcid.org/0000-0003-4401-3279",
@@ -986,7 +995,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5025209912",
       "https://orcid.org/0000-0002-2682-9007",
@@ -1020,7 +1029,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5014323381",
       "https://doi.org/10.1002/solr.202500538"
@@ -1050,7 +1059,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/solr.202500538"
     ],
@@ -1071,7 +1080,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Institute of Chemistry Academia Sinica",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -1085,7 +1094,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5033313741",
       "https://orcid.org/0000-0002-2822-1185",
@@ -1113,7 +1122,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5077927977",
       "https://doi.org/10.1002/solr.202500538"
@@ -1143,7 +1152,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/solr.202500538"
     ],
@@ -1189,7 +1198,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5050368054",
       "https://orcid.org/0000-0002-5074-8151",
@@ -1225,7 +1234,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5049027375",
       "https://doi.org/10.1002/solr.202500538"
@@ -1255,7 +1264,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/solr.202500538"
     ],
@@ -1289,7 +1298,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5046804162",
       "https://orcid.org/0000-0002-4392-3935",
@@ -1322,7 +1331,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5109623775",
       "https://doi.org/10.1002/solr.202500538"
@@ -1352,7 +1361,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/solr.202500538"
     ],
@@ -1385,7 +1394,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5081698873",
       "https://orcid.org/0000-0001-6807-5832",
@@ -1417,7 +1426,7 @@
     "links": {},
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/solr.202500538"
     ],
@@ -1451,7 +1460,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5044879049",
       "https://orcid.org/0000-0001-6336-6091",
@@ -1487,7 +1496,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5033532448",
       "https://orcid.org/0000-0003-2129-2586",
@@ -1522,7 +1531,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101405348",
       "https://orcid.org/0000-0002-6416-4296",
@@ -1543,8 +1552,8 @@
     "aliases": [
       "Anjali Thakran"
     ],
-    "role": "",
-    "currentPosition": "",
+    "role": "Post-doctoral Fellow",
+    "currentPosition": "Post-doctoral Fellow",
     "affiliation": "Research Center for Applied Sciences, Academia Sinica",
     "affiliationZh": "",
     "email": [],
@@ -1558,7 +1567,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5044541891",
       "https://orcid.org/0000-0003-1250-2166",
@@ -1598,7 +1607,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100436559",
       "https://orcid.org/0000-0001-9525-8407",
@@ -1633,7 +1642,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100614169",
       "https://orcid.org/0000-0002-3404-0807",
@@ -1666,7 +1675,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111199242",
       "https://doi.org/10.1002/solr.202500538"
@@ -1708,7 +1717,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5060441783",
       "https://orcid.org/0000-0003-1203-4227",
@@ -1745,7 +1754,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5040915632",
       "https://orcid.org/0000-0003-1536-6235",
@@ -1785,7 +1794,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5029399992",
       "https://orcid.org/0000-0003-0979-1729",
@@ -1821,7 +1830,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5021834293",
       "https://orcid.org/0000-0002-6368-0141",
@@ -1848,7 +1857,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Department of Chemical Engineering, National Taiwan University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -1863,7 +1872,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5051193004",
       "https://orcid.org/0000-0001-7501-1271",
@@ -1905,7 +1914,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5046634428",
       "https://orcid.org/0000-0002-4131-3893",
@@ -1951,7 +1960,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101571988",
       "https://orcid.org/0000-0001-5219-8221",
@@ -1989,7 +1998,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5058112195",
       "https://orcid.org/0000-0001-7000-6086",
@@ -2010,9 +2019,9 @@
     "aliases": [
       "Chun-Ting Li"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Assistant Professor",
+    "currentPosition": "Assistant Professor",
+    "affiliation": "Chemistry, National Taiwan Normal University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2020,11 +2029,12 @@
     "links": {
       "openAlex": "https://openalex.org/A5016967438",
       "orcid": "https://orcid.org/0000-0002-4848-7335",
-      "grbProjects": "https://www.grb.gov.tw/advq?queryStr=%E6%9D%8E%E5%90%9B%E5%A9%B7&queryType=GRB05_MEMBER"
+      "grbProjects": "https://www.grb.gov.tw/advq?queryStr=%E6%9D%8E%E5%90%9B%E5%A9%B7&queryType=GRB05_MEMBER",
+      "scopus": "https://www.scopus.com/authid/detail.uri?authorId=55507636700"
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5016967438",
       "https://orcid.org/0000-0002-4848-7335",
@@ -2053,7 +2063,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5044725298",
       "https://orcid.org/0000-0002-8343-9179",
@@ -2075,9 +2085,9 @@
       "Chih-Liang Wang",
       "Wang, C. L."
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Associate Professor",
+    "currentPosition": "Associate Professor",
+    "affiliation": "Department of Materials Science and Engineering, National Tsing Hua University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2092,7 +2102,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5023583881",
       "https://orcid.org/0000-0002-0772-4285",
@@ -2113,7 +2123,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Institute of Chemistry, Academia Sinica",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2129,7 +2139,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5010356907",
       "https://orcid.org/0000-0001-5515-5059",
@@ -2162,7 +2172,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5091777458",
       "https://orcid.org/0000-0002-8424-1914",
@@ -2188,7 +2198,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Materials Engineering, Ming Chi University of Technology",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2202,12 +2212,24 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5033862057",
       "https://orcid.org/0000-0003-4772-8050",
       "https://doi.org/10.1002/solr.202500538",
       "https://www.grb.gov.tw/advq?queryStr=%E9%BB%83%E8%A3%95%E6%B8%85&queryType=GRB05_MEMBER"
+    ],
+    "affiliations": [
+      "Materials Engineering, Ming Chi University of Technology",
+      "Department of Materials Engineering, Ming Chi University of Technology",
+      "Organic Electronics Research Center, Ming Chi University of Technology",
+      "Department of Chemical and Materials Engineering, College of Engineering, Chang Gung University"
+    ],
+    "affiliationsZh": [
+      "",
+      "明志科技大學 材料工程系",
+      "明志科技大學 有機電子研究中心",
+      "長庚大學 工學院化工與材料工程學系"
     ]
   },
   {
@@ -2242,7 +2264,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5032004836",
       "https://orcid.org/0000-0002-8925-7747",
@@ -2276,7 +2298,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5113538540",
       "https://doi.org/10.1002/solr.202500538"
@@ -2313,7 +2335,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5079624088",
       "https://orcid.org/0000-0001-8540-5602",
@@ -2345,10 +2367,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5091705345"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/asia.202500719"
     ],
@@ -2380,7 +2404,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5059357498",
       "https://doi.org/10.1002/asia.202500719"
@@ -2413,7 +2437,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5103379062",
       "https://doi.org/10.1002/asia.202500719"
@@ -2445,7 +2469,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111612323",
       "https://doi.org/10.1002/asia.202500719"
@@ -2477,7 +2501,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100882960",
       "https://doi.org/10.1002/asia.202500719",
@@ -2512,7 +2536,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5082345844",
       "https://orcid.org/0000-0001-7508-2088",
@@ -2536,7 +2560,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Department of Materials Science and Engineering, National Taiwan University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2548,7 +2572,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5110454629",
       "https://orcid.org/0000-0002-4213-8580",
@@ -2566,9 +2590,9 @@
       "C HU",
       "C. W. Hu"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Researcher",
+    "currentPosition": "Researcher",
+    "affiliation": "Structural Materials Research Institute, National Institute of Advanced Industrial Science and Technology",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -2583,7 +2607,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5027963671",
       "https://orcid.org/0000-0001-9200-4444",
@@ -2614,7 +2638,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100759684",
       "https://orcid.org/0000-0002-8308-8946",
@@ -2648,7 +2672,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5110847715",
       "https://doi.org/10.1002/asia.202500719"
@@ -2680,7 +2704,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5050364464",
       "https://doi.org/10.1002/asia.202500719",
@@ -2713,7 +2737,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5109677492",
       "https://doi.org/10.1002/asia.202500719"
@@ -2759,7 +2783,7 @@
     },
     "status": "verified",
     "verificationLevel": "Official Soochow University faculty page + ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://web-ch.scu.edu.tw/chem/web_page/11775",
       "https://scholar.google.com/citations?user=v4m0FJUAAAAJ&hl=zh-TW",
@@ -2795,7 +2819,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5049118103",
       "https://orcid.org/0000-0002-5257-0238",
@@ -2832,7 +2856,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5012152145",
       "https://orcid.org/0000-0003-1253-685X",
@@ -2860,10 +2884,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5048671077"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.202410666"
     ],
@@ -2894,7 +2920,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5057420331",
       "https://doi.org/10.1002/advs.202410666"
@@ -2928,7 +2954,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5031589756",
       "https://doi.org/10.1002/advs.202410666"
@@ -2966,7 +2992,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5088139396",
       "https://orcid.org/0000-0003-4507-0419",
@@ -3001,7 +3027,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5108488453",
       "https://doi.org/10.1016/j.mtchem.2024.102329"
@@ -3034,7 +3060,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101699881",
       "https://orcid.org/0000-0002-6076-7129",
@@ -3070,7 +3096,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5028335338",
       "https://orcid.org/0000-0002-0709-7306",
@@ -3092,9 +3118,9 @@
     "aliases": [
       "Hsiao-Chien Chen"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Assistant professor",
+    "currentPosition": "Assistant professor",
+    "affiliation": "Center for Reliability Sciences and Technologies, Chang Gung University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -3108,12 +3134,24 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5023282498",
       "https://orcid.org/0000-0001-6222-5393",
       "https://doi.org/10.1016/j.jece.2023.111741",
       "https://pure.lib.cgu.edu.tw/en/persons/hsiao-chien-chen/"
+    ],
+    "affiliations": [
+      "Center for Reliability Sciences and Technologies, Chang Gung University",
+      "Center for Reliability Science and Technologies, Chang Gung University",
+      "Kidney Research Center, Department of Nephrology, Chang Gung Memorial Hospital",
+      "Center for Sustainability and Energy Technologies, Chang Gung University"
+    ],
+    "affiliationsZh": [
+      "",
+      "長庚大學 可靠度科學技術研究中心",
+      "長庚紀念醫院 腎臟科",
+      "長庚大學 永續發展與能源科技研究中心"
     ]
   },
   {
@@ -3138,7 +3176,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5016345772",
       "https://orcid.org/0000-0002-4631-6786",
@@ -3185,7 +3223,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5056020685",
       "https://orcid.org/0000-0002-7146-4481",
@@ -3225,7 +3263,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5045004316",
       "https://orcid.org/0000-0002-6330-3899",
@@ -3265,7 +3303,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111094725",
       "https://doi.org/10.1016/j.jece.2023.111741"
@@ -3301,7 +3339,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5092640461",
       "https://doi.org/10.1016/j.jece.2023.111741"
@@ -3337,7 +3375,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5086482996",
       "https://orcid.org/0000-0003-0217-6205",
@@ -3372,7 +3410,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5113191589",
       "https://doi.org/10.1002/solr.202300988"
@@ -3394,7 +3432,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Department of Chemistry, Soochow University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -3405,7 +3443,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5081836582",
       "https://doi.org/10.1002/solr.202300988",
@@ -3434,7 +3472,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5036987336",
       "https://orcid.org/0000-0001-9683-965X",
@@ -3463,10 +3501,12 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5147522619"
+    },
     "status": "verified",
     "verificationLevel": "Crossref DOI author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1016/j.jpowsour.2023.233496"
     ],
@@ -3497,7 +3537,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5092280508",
       "https://doi.org/10.1016/j.jpowsour.2023.233496"
@@ -3531,7 +3571,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5028985032",
       "https://orcid.org/0000-0002-1857-9810",
@@ -3552,9 +3592,9 @@
     "aliases": [
       "Hsien-Hsin Chou"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Associate Professor",
+    "currentPosition": "Associate Professor",
+    "affiliation": "Department of Applied Chemistry, Providence University",
     "affiliationZh": "",
     "email": [
       {
@@ -3574,7 +3614,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5065689738",
       "https://orcid.org/0000-0003-1374-2284",
@@ -3606,7 +3646,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5009272753",
       "https://orcid.org/0000-0001-9642-6302",
@@ -3644,7 +3684,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100412901",
       "https://orcid.org/0000-0002-8014-8296",
@@ -3677,7 +3717,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5102554286",
       "https://doi.org/10.1002/asia.202300681"
@@ -3700,7 +3740,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Center for Micro/Nano Science and Technology, National Cheng Kung University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -3714,7 +3754,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5103077826",
       "https://orcid.org/0000-0002-6025-0154",
@@ -3747,7 +3787,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5042890065",
       "https://orcid.org/0000-0003-1123-3291",
@@ -3781,7 +3821,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5063854259",
       "https://doi.org/10.1002/adfm.202306367"
@@ -3817,7 +3857,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5101562056",
       "https://orcid.org/0000-0003-1038-0871",
@@ -3838,9 +3878,9 @@
     "aliases": [
       "Seid Yimer Abate"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Research Scientist",
+    "currentPosition": "Research Scientist",
+    "affiliation": "Verde Technologies Inc.",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -3854,7 +3894,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5036381098",
       "https://orcid.org/0000-0002-1183-0806",
@@ -3884,7 +3924,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5112760217",
       "https://doi.org/10.3390/nano12152651",
@@ -3919,7 +3959,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5047353842",
       "https://doi.org/10.3390/nano12152651"
@@ -3952,7 +3992,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5014654794",
       "https://orcid.org/0000-0002-5527-1962",
@@ -3985,7 +4025,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5109959152",
       "https://doi.org/10.1016/j.cej.2021.131609"
@@ -4017,7 +4057,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5065479165",
       "https://doi.org/10.1016/j.cej.2021.131609"
@@ -4040,7 +4080,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Feng Chia University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -4053,7 +4093,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5103278966",
       "https://orcid.org/0000-0002-8948-6988",
@@ -4069,9 +4109,9 @@
     "aliases": [
       "Chien-Lin Huang"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Associate Professor",
+    "currentPosition": "Associate Professor",
+    "affiliation": "Fiber and Composite Material, Feng Chia University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -4084,7 +4124,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5060455058",
       "https://orcid.org/0000-0002-4987-9429",
@@ -4112,7 +4152,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5055638448",
       "https://doi.org/10.3390/polym13234246"
@@ -4144,7 +4184,7 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5005069594",
       "https://doi.org/10.3390/polym13234246"
@@ -4164,9 +4204,9 @@
     "aliases": [
       "Yin-Hsuan Chang"
     ],
-    "role": "",
-    "currentPosition": "",
-    "affiliation": "",
+    "role": "Postdoctoral Researcher",
+    "currentPosition": "Postdoctoral Researcher",
+    "affiliation": "Department of Chemical and MAterials Engineering, Chang Gung University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -4178,7 +4218,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5090182923",
       "https://orcid.org/0000-0002-3452-8108",
@@ -4195,8 +4235,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Institute of Chemistry, Academia Sinica",
+    "affiliationZh": "中央研究院 化學研究所",
     "email": [
       {
         "address": "tccnchsu@yahoo.com.tw",
@@ -4221,12 +4261,18 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111688404",
       "https://orcid.org/0000-0003-1074-8170",
       "https://doi.org/10.1016/j.jpowsour.2012.05.079",
       "https://www.researchgate.net/profile/Chih-Yu-Hsu-2"
+    ],
+    "affiliations": [
+      "Institute of Chemistry, Academia Sinica"
+    ],
+    "affiliationsZh": [
+      "中央研究院 化學研究所"
     ]
   },
   {
@@ -4239,7 +4285,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Industrial Technology Research Institute",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -4252,7 +4298,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5001300090",
       "https://orcid.org/0000-0003-4229-3027",
@@ -4271,8 +4317,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Green Energy & Environment Research Laboratories, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 綠能與環境研究所",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4281,10 +4327,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5043390506",
       "https://doi.org/10.1016/j.jpowsour.2011.06.049"
+    ],
+    "affiliations": [
+      "Green Energy & Environment Research Laboratories, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 綠能與環境研究所"
     ]
   },
   {
@@ -4317,7 +4369,7 @@
     },
     "status": "verified",
     "verificationLevel": "Official NYCU faculty page + DOI-constrained author match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5108372667",
       "https://doi.org/10.1016/j.jpowsour.2011.06.049",
@@ -4325,6 +4377,16 @@
       "https://openalex.org/A5028020777",
       "https://dop.nycu.edu.tw/ch/people_ii.html?tID=112",
       "https://www.grb.gov.tw/advq?queryStr=%E8%AC%9D%E6%96%87%E5%B3%B0&queryType=GRB05_MEMBER"
+    ],
+    "affiliations": [
+      "Department of Photonics, National Yang Ming Chiao Tung University",
+      "Department of Photonics & Institute of Electro-Optical Engineering, National Chiao Tung University",
+      "Department of Photonics & Institute of Electro-Optical Science and Engineering, National Cheng Kung University"
+    ],
+    "affiliationsZh": [
+      "國立陽明交通大學 光電工程學系",
+      "國立交通大學 光電工程學系暨光電工程研究所",
+      "國立成功大學 光電科學與工程學系暨研究所"
     ]
   },
   {
@@ -4337,8 +4399,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Department of Materials Science and Engineering, National Tsing Hua University",
+    "affiliationZh": "國立清華大學 材料科學工程學系",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4347,10 +4409,17 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5109944881",
-      "https://doi.org/10.1039/c0jm04099a"
+      "https://doi.org/10.1039/c0jm04099a",
+      "https://doi.org/10.1039/C0JM04099A"
+    ],
+    "affiliations": [
+      "Department of Materials Science and Engineering, National Tsing Hua University"
+    ],
+    "affiliationsZh": [
+      "國立清華大學 材料科學工程學系"
     ]
   },
   {
@@ -4363,8 +4432,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Green Energy and Environment Research Laboratories, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 綠能與環境研究所",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4373,10 +4442,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5012093855",
       "https://doi.org/10.1016/j.electacta.2010.07.061"
+    ],
+    "affiliations": [
+      "Green Energy and Environment Research Laboratories, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 綠能與環境研究所"
     ]
   },
   {
@@ -4389,8 +4464,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Material and Chemical Research Laboratories, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 材料與化工研究所",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4399,10 +4474,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5100842499",
       "https://doi.org/10.1016/j.electacta.2010.07.061"
+    ],
+    "affiliations": [
+      "Material and Chemical Research Laboratories, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 材料與化工研究所"
     ]
   },
   {
@@ -4415,8 +4496,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Institute of Polymer Science and Engineering, National Taiwan University",
+    "affiliationZh": "國立臺灣大學 高分子科學與工程學研究所",
     "email": [],
     "telephone": "",
     "orcid": "0000-0002-3116-306X",
@@ -4429,12 +4510,18 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5045339787",
       "https://orcid.org/0000-0002-3116-306X",
       "https://doi.org/10.1016/j.tsf.2009.11.058",
       "https://www.ee.ntu.edu.tw/publist1.php?teacher_id=675"
+    ],
+    "affiliations": [
+      "Institute of Polymer Science and Engineering, National Taiwan University"
+    ],
+    "affiliationsZh": [
+      "國立臺灣大學 高分子科學與工程學研究所"
     ]
   },
   {
@@ -4447,8 +4534,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Photovoltaics Technology Center, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 太陽光電科技中心",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4457,10 +4544,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5071290260",
       "https://doi.org/10.1016/j.solmat.2009.07.017"
+    ],
+    "affiliations": [
+      "Photovoltaics Technology Center, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 太陽光電科技中心"
     ]
   },
   {
@@ -4473,8 +4566,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Photovoltaics Technology Center, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 太陽光電科技中心",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4483,10 +4576,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5110056189",
       "https://doi.org/10.1016/j.solmat.2009.07.017"
+    ],
+    "affiliations": [
+      "Photovoltaics Technology Center, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 太陽光電科技中心"
     ]
   },
   {
@@ -4501,8 +4600,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Photovoltaics Technology Center, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 太陽光電科技中心",
     "email": [],
     "telephone": "",
     "orcid": "0000-0001-6039-242X",
@@ -4512,11 +4611,17 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5085196803",
       "https://orcid.org/0000-0001-6039-242X",
       "https://doi.org/10.1016/j.solmat.2009.07.017"
+    ],
+    "affiliations": [
+      "Photovoltaics Technology Center, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 太陽光電科技中心"
     ]
   },
   {
@@ -4529,8 +4634,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Material and Chemical Research Laboratories, Industrial Technology Research Institute",
+    "affiliationZh": "工業技術研究院 材料與化工研究所",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4539,10 +4644,17 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5102121934",
-      "https://doi.org/10.1039/b902595m"
+      "https://doi.org/10.1039/b902595m",
+      "https://doi.org/10.1039/B902595M"
+    ],
+    "affiliations": [
+      "Material and Chemical Research Laboratories, Industrial Technology Research Institute"
+    ],
+    "affiliationsZh": [
+      "工業技術研究院 材料與化工研究所"
     ]
   },
   {
@@ -4555,7 +4667,7 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
+    "affiliation": "Department of Electrophysics, National Chiayi University",
     "affiliationZh": "",
     "email": [],
     "telephone": "",
@@ -4568,7 +4680,7 @@
     },
     "status": "verified",
     "verificationLevel": "ORCID + DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5048067834",
       "https://orcid.org/0000-0002-1966-2931",
@@ -4588,8 +4700,8 @@
     ],
     "role": "",
     "currentPosition": "",
-    "affiliation": "",
-    "affiliationZh": "",
+    "affiliation": "Department of Photonics and Institute of Electro-Optical Engineering, National Chiao Tung University",
+    "affiliationZh": "國立交通大學 光電工程學系暨光電工程研究所",
     "email": [],
     "telephone": "",
     "orcid": "",
@@ -4598,10 +4710,16 @@
     },
     "status": "verified",
     "verificationLevel": "DOI-constrained OpenAlex match",
-    "lastVerified": "2026-07-23",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://openalex.org/A5111648315",
       "https://doi.org/10.1016/j.optcom.2004.10.003"
+    ],
+    "affiliations": [
+      "Department of Photonics and Institute of Electro-Optical Engineering, National Chiao Tung University"
+    ],
+    "affiliationsZh": [
+      "國立交通大學 光電工程學系暨光電工程研究所"
     ]
   },
   {
@@ -4624,7 +4742,7 @@
     },
     "status": "verified",
     "verificationLevel": "User-provided ORCID",
-    "lastVerified": "2026-07-28",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://patents.google.com/patent/TWI851990B/zh",
       "https://patents.google.com/patent/TWI816357B/zh",
@@ -4922,9 +5040,11 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5011305749"
+    },
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1016/j.cej.2026.183177"
     ],
@@ -4948,9 +5068,11 @@
     "email": [],
     "telephone": "",
     "orcid": "",
-    "links": {},
+    "links": {
+      "openAlex": "https://openalex.org/A5034281992"
+    },
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1016/j.cej.2026.183177"
     ],
@@ -5265,12 +5387,14 @@
     "telephone": "",
     "orcid": "",
     "links": {
-      "institution": "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw"
+      "institution": "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw",
+      "grbProjects": "https://www.grb.gov.tw/advq?queryStr=%E5%8A%89%E9%9D%92%E5%8E%9F&queryType=GRB05_MEMBER"
     },
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
-      "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw"
+      "https://www.cme.ncu.edu.tw/p/405-1015-7106,c870.php?Lang=zh-tw",
+      "https://www.grb.gov.tw/advq?queryStr=%E5%8A%89%E9%9D%92%E5%8E%9F&queryType=GRB05_MEMBER"
     ]
   },
   {
@@ -5342,7 +5466,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5368,7 +5492,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5394,7 +5518,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5420,7 +5544,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5446,7 +5570,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5472,7 +5596,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/advs.77623"
     ],
@@ -5498,7 +5622,7 @@
     "orcid": "",
     "links": {},
     "status": "pending",
-    "lastVerified": "",
+    "lastVerified": "2026-12-15",
     "sources": [
       "https://doi.org/10.1002/adfm.202306367"
     ],
