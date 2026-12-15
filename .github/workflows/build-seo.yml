@@ -7,6 +7,7 @@ on:
     paths:
       - "data/news.json"
       - "data/awards.json"
+      - "data/review_activity.json"
       - "scripts/build_news.py"
       - "data/publications.json"
       - "data/scientific_notation.json"

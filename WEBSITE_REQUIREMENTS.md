@@ -274,6 +274,12 @@ Mobile centers the widget pair and opens PlumX popovers above the graphic; Altme
 - Show the society's official logo on this card, preserving the complete artwork and its proportions, with descriptive alt text and responsive sizing.
 - Link `Visit TPS website ↗` to `https://www.photonics.org.tw/en/` in a new tab.
 
+## About 審稿期刊（2026-12-15）
+
+- Review Activity 只出現在 About 的兩張 Guest Editor 卡片下方、Education 之前。卡片與頁面內容同寬，桌機目前一排顯示 11 本，手機每排 3 本。期刊增加時自動換行。
+- 按英文刊名排序，每本期刊只顯示一張等比例縮放的本機 logo。保留完整刊名作為替代文字，圖片載入失敗時顯示刊名。不另列刊名、次數、年份或 ORCID 連結。
+- 以電子 ISSN 去重。首次核對的 9 本來自 ORCID，Web of Science 另補 Condensed Matter（`2410-3896`）與 Journal of Materials Chemistry C（`2050-7534`）。ORCID 的每日比對由站外檢查負責。遇到未知 ISSN，先停止寫入並回報，待本人確認後再新增。保留人工確認的期刊，瀏覽器不查詢 ORCID。
+
 ## 作者目錄、分析與連結（2026-12-10）
 
 - Publication Insights 的 Collaborator 與 Pending 統計使用作者 id，透過 `authors.json` 的姓名、中文姓名及別名對應。姓名正規化必須保留 Unicode 字母；同一作者在同一篇出現不同寫法時只計一次。姓名衝突不得自動判為同一人。保留作者卡、CSV、搜尋、年份與主題篩選及學位論文排除規則。

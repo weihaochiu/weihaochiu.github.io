@@ -1,0 +1,77 @@
+[
+  {
+    "journal": "Applied Sciences",
+    "issn": "2076-3417",
+    "logo": "assets/images/institutions/applied-sciences.png",
+    "source": "ORCID"
+  },
+  {
+    "journal": "Coatings",
+    "issn": "2079-6412",
+    "logo": "assets/images/institutions/coatings.png",
+    "source": "ORCID",
+    "logoTrimRight": 36
+  },
+  {
+    "journal": "Condensed Matter",
+    "issn": "2410-3896",
+    "logo": "assets/images/institutions/condensed-matter.png",
+    "source": "Web of Science",
+    "logoTrimRight": 8
+  },
+  {
+    "journal": "Crystals",
+    "issn": "2073-4352",
+    "logo": "assets/images/institutions/crystals.png",
+    "source": "ORCID",
+    "logoTrimRight": 40
+  },
+  {
+    "journal": "Energies",
+    "issn": "1996-1073",
+    "logo": "assets/images/institutions/energies.png",
+    "source": "ORCID",
+    "logoTrimRight": 37
+  },
+  {
+    "journal": "Inorganics",
+    "issn": "2304-6740",
+    "logo": "assets/images/institutions/inorganics.png",
+    "source": "ORCID",
+    "logoTrimRight": 26
+  },
+  {
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7534",
+    "logo": "assets/images/institutions/journal-of-materials-chemistry-c.png",
+    "source": "Web of Science"
+  },
+  {
+    "journal": "Materials",
+    "issn": "1996-1944",
+    "logo": "assets/images/institutions/materials.png",
+    "source": "ORCID",
+    "logoTrimRight": 32
+  },
+  {
+    "journal": "Micromachines",
+    "issn": "2072-666X",
+    "logo": "assets/images/institutions/micromachines.png",
+    "source": "ORCID",
+    "logoTrimRight": 18
+  },
+  {
+    "journal": "Nanomaterials",
+    "issn": "2079-4991",
+    "logo": "assets/images/institutions/nanomaterials.png",
+    "source": "ORCID",
+    "logoTrimRight": 8
+  },
+  {
+    "journal": "Polymers",
+    "issn": "2073-4360",
+    "logo": "assets/images/institutions/polymers.png",
+    "source": "ORCID",
+    "logoTrimRight": 31
+  }
+]

@@ -206,6 +206,37 @@ def replace_emails(text):
   text=text.replace('weihchiu@mail.cgu.edu.tw','weihao.chiu@gmail.com')
   return text
 
+def replace_review_activity(text, rows):
+  start = '<!-- REVIEW_ACTIVITY_START -->'
+  end = '<!-- REVIEW_ACTIVITY_END -->'
+  if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+    raise ValueError('Expected one Review Activity block in about.html')
+
+  journals = {}
+  for row in rows:
+    issn = row['issn'].strip().upper()
+    title = row['journal'].strip()
+    logo = row['logo']
+    trim = row.get('logoTrimRight', 0)
+    if not re.fullmatch(r'[0-9]{4}-[0-9]{3}[0-9X]', issn) or not title:
+      raise ValueError(f'Invalid review journal or ISSN: {issn}')
+    if not re.fullmatch(r'assets/images/institutions/[a-z0-9-]+\.(?:png|jpg|svg)', logo) or not 0 <= trim < 100:
+      raise ValueError(f'Invalid review logo for {title}')
+    entry = (title, logo, trim)
+    if issn in journals and journals[issn] != entry:
+      raise ValueError(f'Conflicting review journals for ISSN {issn}')
+    journals[issn] = entry
+
+  items = []
+  for title, logo, trim in sorted(journals.values(), key=lambda item: item[0].casefold()):
+    style = f' style="--trim-right:{trim / 100:g}"' if trim else ''
+    items.append(f'  <li><img src="{esc(logo)}" alt="{esc(title)}" title="{esc(title)}" '
+                 f'loading="lazy" decoding="async" onerror="this.replaceWith(this.alt)"{style}/></li>')
+  block = '\n'.join([start, '<article class="card service-card" id="review-activity">',
+                     '<h3>Review Activity</h3>', '<ul class="review-journals" role="list">',
+                     *items, '</ul>', '</article>', end])
+  return text.split(start)[0] + block + text.split(end)[1]
+
 def conference_info_html(p, prefix=''):
   c=p.get('conference') or {}
   if p.get('publicationType')!='conference' or not c: return ''
@@ -606,6 +637,8 @@ def main():
     if path.name == 'publications.html':
       continue
     text = navigation(replace_emails(replace_person_schema(path.read_text(encoding='utf-8'))), '', sections)
+    if path.name == 'about.html':
+      text = replace_review_activity(text, json.loads((ROOT/'data/review_activity.json').read_text(encoding='utf-8')))
     if path.stem in ('projects','patents'):
       text = update_filter_bar(text, path.stem)
     path.write_text(text, encoding='utf-8')

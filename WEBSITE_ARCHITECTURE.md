@@ -31,7 +31,7 @@ flowchart TD
 | 檔案 | 網址 | 功能 | 主要資料／程式依賴 |
 |---|---|---|---|
 | `index.html` | `/`、`/index.html` | 首頁、個人簡介、主要統計、精選研究與入口 | `assets/css/styles.css`、`assets/js/app.js`、多個 `data/*.json` |
-| `about.html` | `/about.html` | About、Experience、Education、Awards 等整合內容 | `app.js`、`awards.json` |
+| `about.html` | `/about.html` | Experience（含 Review Activity）、Education、Awards | `build_seo.py`、`review_activity.json`、`app.js`、`awards.json` |
 | `research.html` | `/research.html` | 研究主題、研究領域與代表成果 | `research.css`、`research.js`、`research_areas.json`、`publications.json` |
 | `publications.html` | `/publications.html` | 出版品分類入口、舊分類與單篇書籤轉址 | `build_seo.py` 產生分類連結與舊錨點對照 |
 | `publications/<category>/index.html` | `/publications/international-journals/`、`chinese-journals/`、`conferences/`、`theses/`（同層） | 各分類的靜態清單、專屬篩選與排序 | `collection_pages.py`、`app.js`、`publications.json`、`conference_series.json`、taxonomy 與各引用來源 |
@@ -121,8 +121,15 @@ Patent filters apply to enriched document rows before family grouping. Family da
 | `data/patents.json` | 14 筆專利；含中英文名稱、發明人、assignee、jurisdiction、number、status、date、URL。 | Patents、首頁統計 |
 | `data/projects.json` | 5 筆計畫；含中英文標題、機構、計畫編號、期間、角色、scope、URL 與已確認經費。 | Projects、首頁統計 |
 | `data/awards.json` | 11 筆獎項；含中英文標題、機構、獲獎人、作品、日期、type、URL。 | About/Awards、首頁統計 |
+| `data/review_activity.json` | 每本審稿期刊一筆，記錄完整刊名 `journal`、電子 ISSN `issn`、本機圖檔 `logo` 與查核來源 `source`。 | `build_seo.py` 產生 About 的 Review Activity |
 | `data/research_areas.json` | Research 頁的研究領域、內容與代表論文設定。 | `research.js` |
 | `data/site_meta.json` | 網站 version、lastUpdated 與 notes。 | footer、SEO build |
+
+#### About 審稿期刊
+
+維護清單時，先按 [ORCID 公開審稿紀錄](https://pub.orcid.org/v3.0/0000-0003-4484-3117/peer-reviews) 的 `review-group-id` 核對 ISSN。Web of Science 補列的期刊依本人提供的名單手動維護。兩者都存入 `data/review_activity.json`，與出版品使用的 `journals.json` 分開。
+
+`build-seo.yml` 監看清單異動。`scripts/build_seo.py` 離線依 ISSN 去重，按刊名字母排序，只替換 `about.html` 的 `REVIEW_ACTIVITY_START` 與 `REVIEW_ACTIVITY_END` 之間的卡片。卡片在 `.profile-grid` 內橫跨兩欄。圖檔存放在 `assets/images/institutions/`，Energies 沿用 Guest Editor 的原圖。選填的 `logoTrimRight` 是右側透明留白占圖寬的百分比，供 CSS 置中圖案，原檔保持不變。
 
 ### 6.2 自動或半自動更新的 metrics
 
@@ -336,13 +343,15 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 ### `data/`
 
-`README_KEEP_EXISTING_JSON.txt`、`awards.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
+`README_KEEP_EXISTING_JSON.txt`、`awards.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`review_activity.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
 
 ### `scripts/`
 
 `build_seo.py`、`validate_publications.py`、`export_ga4_summary.py`、`wait_for_pages_deployment.py`、`requirements.txt`、`test_mendeley_api.py`、`update_crossref_publications.py`、`update_google_scholar_citation_history.py`、`update_journals.py`、`update_mendeley.py`、`update_openalex_citation_history.py`、`update_openalex_publications.py`、`update_openalex_stats.py`、`update_scholar.py`、`update_unpaywall.py`，以及非必要 cache `__pycache__/update_openalex_publications.cpython-313.pyc`。
 
 ### `tests/`
+
+`test_review_activity.py` 檢查 About 審稿清單、圖檔、排序、ISSN 去重與重建結果。
 
 `test_generated_publication_validation.py` 覆蓋 research-publication、thesis、affiliation、author-role 與未知 scholarly output type 的 generated-page regression cases。
 
