@@ -11,6 +11,7 @@ from build_news import main as build_news
 from build_site_metrics import publication_years, sync_site_metrics
 from collection_pages import index_page, landing_body, list_body, update_filter_bar
 from site_navigation import PUBLICATION_SECTIONS, navigation, section_path, sections_for
+from sync_publication_authors import build_name_index, normalize_name as normalize_author_name
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = 'https://weihaochiu.github.io'
@@ -24,7 +25,7 @@ GA_TAG = '''<!-- Google tag (gtag.js) -->
   gtag('js', new Date());
   gtag('config', 'G-G82XWMCJDE');
 </script>'''
-PRIVATE_PATHS = ('bems-fe5049fb.html', 'website-insight-ea929558.html', 'publication-insights-4d8c7a.html')
+PRIVATE_PATHS = ('bems-fe5049fb.html', 'website-insight-ea929558.html', 'publication-insights-4d8c7a.html', 'author-list-4d8c7a.html')
 CITATION_META_START = '<!-- SEO_CITATION_META_START -->'
 CITATION_META_END = '<!-- SEO_CITATION_META_END -->'
 PATENT_LLMS_START = '<!-- PATENT_LLMS_START -->'
@@ -68,12 +69,9 @@ def publication_type_label(p):
     'thesis':'Ph.D. Dissertation' if p.get('documentType') == 'doctoral-thesis' else 'M.S. Thesis',
   }.get(publication_type(p),'Scholarly Output')
 AUTHOR_MAP = {}
-def normalize_author_name(name): return re.sub(r'[^a-z0-9]+', '', str(name or '').lower())
-def author_has_information(author):
-  return bool(author and (author.get('role') or author.get('affiliation') or author.get('email') or author.get('orcid') or any((author.get('links') or {}).values())))
 def author_html(name):
   author = AUTHOR_MAP.get(normalize_author_name(name))
-  if not author_has_information(author):
+  if not author:
     return '<strong class="me">'+esc(name)+'</strong>' if name in ('Chiu, Wei-Hao','Wei-Hao Chiu') else esc(name)
   me = ' me' if name in ('Chiu, Wei-Hao','Wei-Hao Chiu') else ''
   return '<button class="author-trigger'+me+'" type="button" data-author-name="'+esc(name)+'" aria-haspopup="dialog" aria-expanded="false">'+esc(name)+'</button>'
@@ -621,7 +619,8 @@ def main():
   expected_files={publication_slug(p)+'.html' for p in pubs}
   authors_path=ROOT/'data/authors.json'
   author_rows=json.loads(authors_path.read_text(encoding='utf-8')) if authors_path.exists() else []
-  AUTHOR_MAP={normalize_author_name(name):author for author in author_rows if author_has_information(author) for name in [author.get('name'),author.get('displayName'),author.get('nameZh'),*(author.get('aliases') or [])] if name}
+  # A known author's card can show shared publications even without profile links.
+  AUTHOR_MAP=build_name_index(author_rows)
   openalex_path=ROOT/'data/openalex_publication_metrics.json'
   openalex_records=json.loads(openalex_path.read_text(encoding='utf-8')).get('records',{}) if openalex_path.exists() else {}
   openalex_history_path=ROOT/'data/openalex_citation_history.json'

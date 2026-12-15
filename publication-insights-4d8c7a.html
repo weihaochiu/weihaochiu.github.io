@@ -156,7 +156,7 @@
 </main>
 <footer class="site-footer"><div class="shell footer-grid"><div><strong>Wei-Hao Chiu, Ph.D.</strong><p>Associate Researcher<br>Center for Sustainability and Energy Technologies<br>Chang Gung University</p></div><div class="update-block"><span>Site version</span><strong data-site-version>v26</strong><span>Website updated</span><strong data-site-updated>15 December 2026</strong><span>Scholar metrics updated</span><strong data-scholar-updated>15 December 2026</strong></div></div></footer>
 <script src="assets/js/app.js?v=nav-news-20261023"></script>
-<script src="assets/js/publication-author-identity.js?v=20261210"></script>
+<script src="assets/js/publication-author-identity.js?v=20261215"></script>
 <script>
 (() => {
 'use strict';
@@ -323,7 +323,7 @@ function buildCollaboration(pubs,authors){
 }
 document.addEventListener('DOMContentLoaded',async()=>{
  try{
- const [pubs,jpayload,oaMetrics,crMetrics,gsHist,oaHist,authors,taxonomy]=await Promise.all([loadJson('data/publications.json'),loadJson('data/journals.json'),loadJson('data/openalex_publication_metrics.json').catch(()=>({records:{}})),loadJson('data/crossref_publication_metrics.json').catch(()=>({records:{}})),loadJson('data/google_scholar_citation_history.json').catch(()=>({})),loadJson('data/openalex_citation_history.json').catch(()=>({})),loadJson('data/authors.json').catch(()=>[]),loadJson('data/publication_taxonomy.json').catch(()=>({}))]);
+ const [pubs,jpayload,oaMetrics,crMetrics,gsHist,oaHist,authors,taxonomy]=await Promise.all([loadData('publications'),loadJson('data/journals.json'),loadJson('data/openalex_publication_metrics.json').catch(()=>({records:{}})),loadJson('data/crossref_publication_metrics.json').catch(()=>({records:{}})),loadJson('data/google_scholar_citation_history.json').catch(()=>({})),loadJson('data/openalex_citation_history.json').catch(()=>({})),loadData('authors').catch(()=>[]),loadJson('data/publication_taxonomy.json').catch(()=>({}))]);
  const includedInResearchAnalytics=p=>p?.analytics?.excludeFromResearchAnalytics!==true;
  const researchPublications=pubs.filter(includedInResearchAnalytics);
  const allOutputs=researchPublications;
@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const journalMetricPublications=researchPublications.filter(p=>p.analytics?.journalMetrics===true);
  const citationPublications=researchPublications.filter(p=>p.analytics?.citationMetrics===true);
  const typeCounts=researchPublications.reduce((counts,p)=>{const key=p.publicationType||'unclassified';counts[key]=(counts[key]||0)+1;return counts},{});
- window.AuthorCards?.build(authors);window.AuthorCards?.init();
+ await window.AuthorCards?.ready;
  buildPendingAuthors(researchPublications,authors);
  buildCollaboration(researchPublications,authors);
  const gaResults=await Promise.all(researchPublications.map(hasGraphicalAbstract));
@@ -390,8 +390,6 @@ document.addEventListener('DOMContentLoaded',async()=>{
   if (window.__publicationAuthorshipInsightsLoaded) return;
   window.__publicationAuthorshipInsightsLoaded = true;
 
-  const scriptUrl = document.currentScript?.src || '';
-  const publicationsUrl = scriptUrl ? new URL('../../data/publications.json', scriptUrl).toString() : new URL('data/publications.json', document.baseURI).toString();
   const ME_ORCID = '0000-0003-4484-3117';
   const normalize = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -490,9 +488,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
 
   async function init() {
     try {
-      const response = await fetch(publicationsUrl, {cache:'no-store'});
-      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
-      const publications = (await response.json()).filter(publication => publication?.analytics?.excludeFromResearchAnalytics !== true);
+      const publications = (await loadData('publications')).filter(publication => publication?.analytics?.excludeFromResearchAnalytics !== true);
       const rows = publications.map(derive).filter(Boolean);
       const existing = document.getElementById('authorship-analysis');
       existing?.remove();

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <title>作者列表 | BEMS</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/academic-monitor.css">
+  <link rel="stylesheet" href="assets/css/author-list.css">
+  <script defer src="assets/js/publication-author-identity.js?v=20261215"></script>
+  <script defer src="assets/js/app.js?v=20261215" data-author-cards-only="true"></script>
+  <script defer src="assets/js/author-list.js"></script>
+<script type="application/ld+json" id="person-schema">{"@context":"https://schema.org","@type":"Person","@id":"https://weihaochiu.github.io/#person","name":"Wei-Hao Chiu","alternateName":["邱偉豪","Chiu, Wei-Hao"],"honorificSuffix":"Ph.D.","url":"https://weihaochiu.github.io/","image":"https://weihaochiu.github.io/assets/images/profile.jpg","jobTitle":"Associate Researcher","email":["mailto:weihao.chiu@gmail.com","mailto:d000019005@cgu.edu.tw"],"affiliation":{"@type":"Organization","name":"Chang Gung University","url":"https://www.cgu.edu.tw/"},"worksFor":{"@type":"Organization","name":"Center for Sustainability and Energy Technologies, Chang Gung University"},"knowsAbout":["Perovskite solar cells","Tin and tin-lead perovskite photovoltaics","Scalable photovoltaic manufacturing","Vacuum-flash crystallization","Blade coating","Slot-die coating","Charge-transport layers","Self-assembled monolayers","Photoluminescence and electroluminescence","Quasi-Fermi level splitting","Photovoltaic reliability","Space photovoltaics","Tandem solar cells","Vanadium redox flow batteries"],"sameAs":["https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en","https://orcid.org/0000-0003-4484-3117","https://www.scopus.com/authid/detail.uri?authorId=7201503537","https://www.webofscience.com/wos/author/record/JCE-6812-2023","https://pure.lib.cgu.edu.tw/en/persons/wei-hao-chiu/publications/","https://www.cgu.edu.tw/cset-en/FullTimeProfessorManagement/Detail/e3d82caf-b69a-4ee3-ac95-0d1558e22d83?nodeId=17439","https://www.researchgate.net/profile/Wei-Hao-Chiu","https://www.linkedin.com/in/wei-hao-chiu-a208a9b0/","https://openalex.org/works?filter=authorships.author.id:a5007707999"]}</script><link rel="stylesheet" href="assets/css/scientific-notation.css?v=scientific-notation-20261212"><script src="assets/js/scientific-notation.js?v=scientific-notation-20261212"></script></head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-shell">
+      <a class="brand" href="index.html"><span>Wei-Hao Chiu</span><small>Academic Profile</small></a>
+      <a class="monitor-button" href="bems-fe5049fb.html">返回 BEMS</a>
+    </div>
+  </header>
+  <nav class="admin-nav" aria-label="後台導覽">
+    <div class="shell admin-nav-inner">
+      <a href="bems-fe5049fb.html">Admin overview</a>
+      <a href="actions-monitor-4d8c7a.html">Actions monitor</a>
+      <a href="publication-insights-4d8c7a.html">Publication analytics</a>
+      <a href="author-list-4d8c7a.html" aria-current="page">作者列表</a>
+    </div>
+  </nav>
+  <main class="shell monitor-main">
+    <div class="directory-heading">
+      <div>
+        <h1>作者列表</h1>
+        <p>列出與邱偉豪共同署名的論文篇數及專利件數。論文不含學位論文，專利按文件計算。</p>
+      </div>
+      <button id="exportCsv" type="button" class="monitor-button primary" disabled>匯出 CSV</button>
+    </div>
+    <p id="loadStatus" role="status">正在讀取作者、論文與專利資料…</p>
+    <div id="directory" hidden>
+      <details class="monitor-panel coverage" open>
+        <summary>欄位覆蓋率 <span id="coverageScope"></span></summary>
+        <p>中文單位至少填一項就計入覆蓋率。篩選缺少中文單位時，也會列出部分單位缺譯的作者。</p>
+        <div id="coverageGrid"></div>
+      </details>
+      <section class="monitor-panel" aria-label="作者資料">
+        <div class="monitor-toolbar">
+          <label class="search">姓名搜尋
+            <input type="search" id="authorSearch" placeholder="輸入姓名或別名" autocomplete="off">
+          </label>
+          <label>只看缺少
+            <select id="missingField"><option value="">不限欄位</option></select>
+          </label>
+          <label class="check"><input id="pendingOnly" type="checkbox">只看 pending</label>
+          <button class="monitor-button" id="resetFilters" type="button">重設</button>
+        </div>
+        <div class="table-meta">
+          <strong id="rowCount" role="status"></strong>
+          <span>點欄名選擇排序或篩選，點姓名開啟作者卡。灰色「—」表示缺少資料。</span>
+        </div>
+        <div id="activeFilters"></div>
+        <div class="directory-scroll" tabindex="0" role="region" aria-label="作者表格，可左右捲動">
+          <table id="authorTable">
+            <caption class="sr-only">作者、共同發表篇數、專利、單位與聯絡資料</caption>
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="emptyResults" hidden>沒有符合條件的作者。請調整篩選條件或按「重設」。</p>
+      </section>
+    </div>
+  </main>
+  <div id="columnMenu" role="dialog" aria-labelledby="menuTitle" hidden>
+    <strong id="menuTitle"></strong>
+    <button type="button" data-sort="asc">↑ 升冪排序</button>
+    <button type="button" data-sort="desc">↓ 降冪排序</button>
+    <button type="button" id="clearColumn">清除此欄篩選</button>
+    <input type="search" id="valueSearch" aria-label="搜尋欄內值" placeholder="搜尋欄內值">
+    <label><input type="checkbox" id="selectAll">全選搜尋結果</label>
+    <div id="valueOptions"></div>
+    <div class="menu-actions">
+      <button class="monitor-button" type="button" id="cancelColumn">取消</button>
+      <button class="monitor-button primary" type="button" id="applyColumn">套用</button>
+    </div>
+  </div>
+</body>
+</html>

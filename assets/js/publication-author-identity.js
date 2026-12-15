@@ -39,6 +39,47 @@
     return[...people.values()];
   }
 
+  const ownerId='wei-hao-chiu';
+  const publicationTypes=new Map([
+    ['international-journal','international'],
+    ['chinese-journal','chinese'],
+    ['conference','conference']
+  ]);
+
+  function collaborationCounts(authors,publications,patents=[]){
+    const directory=createDirectory(authors);
+    const counts=new Map();
+    directory.byId.forEach((_,id)=>counts.set(id,{
+      total:0,international:0,chinese:0,conference:0,
+      documents:new Set(),families:new Set()
+    }));
+    for(const paper of publications){
+      const type=publicationTypes.get(paper.publicationType);
+      if(!type||paper.analytics?.excludeFromResearchAnalytics===true)continue;
+      // publicationAuthors resolves aliases and returns each author ID once per paper.
+      const people=publicationAuthors(paper,directory);
+      if(!people.some(person=>person.id===ownerId))continue;
+      for(const {id} of people){
+        if(id===ownerId||!counts.has(id))continue;
+        const entry=counts.get(id);
+        entry[type]++;
+        entry.total++;
+      }
+    }
+    for(const patent of patents){
+      const inventors=patent.inventors||[];
+      const documentId=patent.canonicalId||patent.number;
+      if(!documentId||!inventors.some(person=>person.personId===ownerId))continue;
+      for(const {personId} of inventors){
+        const entry=counts.get(personId);
+        if(!entry)continue;
+        entry.documents.add(documentId);
+        entry.families.add(patent.familyId||documentId);
+      }
+    }
+    return counts;
+  }
+
   function pendingAuthors(publications,directory){
     const rows=new Map();
     publications.forEach(publication=>publicationAuthors(publication,directory).forEach(person=>{
@@ -82,5 +123,5 @@
     return{nodeMap,edgeMap};
   }
 
-  return{normalizeName,createDirectory,publicationAuthors,pendingAuthors,collaborationGraph};
+  return{normalizeName,createDirectory,publicationAuthors,pendingAuthors,collaborationGraph,collaborationCounts,ownerId};
 });

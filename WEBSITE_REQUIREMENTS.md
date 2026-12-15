@@ -83,7 +83,9 @@ Verified collection files in `data/` remain authoritative. Do not replace them w
 <!-- PUBLICATION_AUTHORSHIP_REQUIREMENTS_START -->
 ## Publication authorship and affiliation metadata
 
-- `data/authors.json` stores an author's current profile and current affiliation.
+- `data/authors.json` stores author profiles. Keep `affiliation` and `affiliationZh` as strings. New profiles may omit the optional `affiliations` and `affiliationsZh` arrays. When present, the arrays have the same length, with the primary affiliation first and an empty string for each unavailable Chinese name.
+- Label publication-based affiliations as such. For multiple units, display each English name followed by its Chinese name when available. For a single unit or no array, use the two original strings. Preserve verified current positions and leave conflicting records for manual review.
+- A profile link or a shared publication alone makes the author card available. Show ORCID, Google Scholar, ResearchGate, OpenAlex, Scopus, Web of Science, LinkedIn, GRB Projects, CGU Pure, Institution and Personal website in that order. Skip missing links. `links.researchGate` and `links.cguPure` open individual profiles. `links.grbProjects` opens a name search that can include other researchers with the same name.
 - `data/publications.json` stores the affiliation and author role associated with the specific publication.
 - Keep the existing `authors` string array for backward compatibility and store structured details in `authorships`, `affiliations`, and `authorshipMetadata`.
 - Source priority is manually verified data, Europe PMC/JATS, Crossref, OpenAlex, and explicitly enabled publisher HTML metadata.
@@ -303,6 +305,14 @@ Mobile centers the widget pair and opens PlumX popovers above the graphic; Altme
 - 作者合併須保留已確認資料與來源，更新 publication 參照後才移除重複條目。只依人工報告的 exact 值更新驗證狀態、日期與個人識別資料；不得用預期統計反推身分或補入同名者的 ORCID。
 - 指定的四個 MDPI PDF 移除 `version` query 參數；Unpaywall 更新須保留此修正及其他 query 參數。SDSE 2025 的活動連結使用 `https://www.mcut.edu.tw/p/404-1000-75620.php?Lang=zh-tw`。首頁服務 logo 使用無空白檔名。
 - `10.1021/jp805239k` 與 `10.1002/advs.77623` 的人工 `domestic` 判定保留 `manualOverride: true`，不得因錯誤 OpenAlex 機構資料重新分類。國際合作統計讀取已保存的判定，人工校正保留來源與評估日期。
+
+### 共同發表與 BEMS 作者列表（2026-12-15）
+
+- 作者卡與列表共用同一份計數。每篇須有 `wei-hao-chiu` 共同署名，每位作者依 ID 計一次。總篇數為國際期刊（`international-journal`）、中文期刊（`chinese-journal`）和研討會（`conference`）之和。略過學位論文及 `analytics.excludeFromResearchAnalytics` 為真的紀錄。
+- 作者卡在單位下方並列總篇數及三類篇數，保留 0。邱偉豪本人的卡片略過這四格。共同發明的專利依文件識別碼去重，卡片另列家族數。專利說明在論文之後，聯絡方式和外部連結放在最後。
+- 從 BEMS 及後台導覽開啟「作者列表」。維持隱藏網址與 `noindex`，不加公開入口。欄位覆蓋率以全庫為分母，列表及 CSV 排除本人。中文單位有一項即計入覆蓋率，有任何一項缺譯時也列入缺項篩選。計數為 0 仍屬有效值。
+- 預設按共同發表總篇數降冪排列。點欄名可選升冪或降冪、搜尋及勾選值或空白，可跨欄篩選並搭配姓名、別名、pending 及缺少欄位。缺值顯示灰色「—」。手機可在表格內左右捲動。
+- CSV 保留畫面上的欄位順序、篩選條件和排序，以 UTF-8 BOM 輸出。勾選符號匯出為實際網址，單位、電子郵件及電話保留內容。缺值留空，不新增評分或待裁決表。
 
 ## 計畫紀錄（2026-12-11）
 

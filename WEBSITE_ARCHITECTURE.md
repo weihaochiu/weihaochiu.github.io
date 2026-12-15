@@ -24,7 +24,7 @@ flowchart TD
   H --> D
 ```
 
-本次盤點有 149 個 HTML、32 個 JSON、54 個 Python、15 個 JavaScript、7 個 CSS 與 16 個 workflow YAML，包含測試與其資料，排除本機備份和暫存目錄。
+本次盤點有 150 個 HTML、32 個 JSON、54 個 Python、16 個 JavaScript、8 個 CSS 與 16 個 workflow YAML，包含測試與其資料，排除本機備份和暫存目錄。
 
 ## 2. 公開頁面與站內路由
 
@@ -53,7 +53,11 @@ flowchart TD
 |---|---|---|
 | `publication-insights-4d8c7a.html` | Publication Insights：內容完整度、年度論文與引用、JCR／IF、共同作者網路、國際合作摘要、年度趨勢、合作國家／機構、影響力比較與逐篇查核表；支援 CSV／PNG | `publications.json`、`journals.json`、OpenAlex/Crossref metrics、`international-collaboration-insights.js` |
 | `website-insight-ea929558.html` | Website Insights：GA4 流量摘要、Traffic channels、Top traffic sources，以及 DOI、OA PDF、Google Scholar、OpenAlex、Crossref、ORCID、Email、CV、Share、Patent 等互動事件 | `assets/data/ga-summary.json`、`app.js` |
-| `bems-fe5049fb.html` | BEMS 專用 GA4／網站分析頁 | `assets/data/ga-summary.json` 或頁面內指定資料 |
+| `bems-fe5049fb.html` | BEMS 後台入口，提供監測、分析及作者列表的連結 | 各後台模組 |
+| `actions-monitor-4d8c7a.html` | 監看工作流程。後台導覽可開啟作者列表 | `assets/css/styles.css` 的 `.admin-nav` |
+| `author-list-4d8c7a.html` | 作者列表，顯示欄位覆蓋率，支援欄名排序、篩選及 CSV 匯出 | `app.js`、`publication-author-identity.js`、`author-list.js`、`author-list.css` |
+
+作者列表沿用 BEMS 的隱藏網址與 `noindex` 設定。公開導覽、`sitemap.xml` 和 `llms.txt` 不列出此頁。`scripts/build_seo.py` 依 `PRIVATE_PATHS` 產生 `robots.txt` 的排除規則。
 
 隱藏網址只能降低被一般訪客發現的機率，不能視為真正的存取控制。不要在這些頁面或 JSON 放置密碼、API secret、service-account private key 或其他敏感資料。
 
@@ -67,6 +71,7 @@ flowchart TD
 | `assets/css/research.css` | Research 頁的研究領域、卡片、featured publications 與專屬響應式樣式。 |
 | `assets/css/openalex-metrics.css` | OpenAlex metrics 元件樣式；與 `openalex-metrics.js` 搭配。 |
 | `assets/css/international-collaboration.css` | Publication Insights 國際合作摘要、篩選器、狀態標籤、圖表與查核表的響應式樣式。 |
+| `assets/css/author-list.css` | 沿用後台面板樣式，設定覆蓋率、固定表頭與姓名欄、橫向捲動和欄名選單。 |
 
 ### 4.2 JavaScript
 
@@ -77,7 +82,10 @@ flowchart TD
 | `assets/js/openalex-metrics.js` | 讀取作者層級 OpenAlex metrics，顯示 citations、h-index、i10-index 與更新狀態。 |
 | `assets/js/openalex-publications.js` | 將每篇論文對應 OpenAlex work、citation count 與連結；需避免與 HTML/server-generated 按鈕重複渲染。 |
 | `assets/js/international-collaboration-insights.js` | 只讀取每篇已保存的 `internationalCollaboration` 判定，產生摘要、年度趨勢、合作國家／機構、影響力比較及可下載逐篇查核表。 |
-| `assets/js/publication-author-identity.js` | Publication Insights 的作者對應與統計：保留 Unicode 姓名，依 authors.json 的 id、nameZh 與 aliases 合併每篇作者，供 Pending 表與合作網路共用。 |
+| `assets/js/publication-author-identity.js` | 依作者 ID、Unicode 姓名與別名對應每篇作者。Publication Insights 用於 Pending 表和合作網路。作者卡和後台列表共用 `collaborationCounts()`。 |
+| `assets/js/author-list.js` | 從 `AuthorCards.ready` 取得作者與計數，產生覆蓋率及列表。CSV 依畫面篩選和排序後的資料產生。 |
+
+`app.js` 在同一頁共用 `authors.json`、`publications.json`、`patents.json` 的讀取結果。一般頁面按需載入作者對應模組，作者列表和 Publication Insights 直接引用它。列表頁透過 `data-author-cards-only` 啟用作者卡，保留後台導覽。任一資料來源讀取失敗時，列表提示重新載入並停用匯出。
 
 `scripts/site_navigation.py` defines category paths, labels and the shared desktop/mobile navigation for the SEO, news and patent generators. `scripts/collection_pages.py` builds the category index HTML and filter controls. `build_seo.py` writes a canonical, static list with citation metadata for each category, the category directory and legacy bookmark map, individual detail links and discovery files. The three generators share the list/detail asset version.
 
@@ -116,6 +124,7 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 | 檔案 | 結構／用途 | 主要消費者 |
 |---|---|---|
+| `data/authors.json` | 作者姓名、別名、個人資料、單位與外部連結。以 `id` 區分作者，保留人工核對的資料。 | `app.js` 的 `AuthorCards`、Publication Insights、論文與專利頁面產生器、作者和發明人同步腳本 |
 | `data/publications.json` | 學術成果的單一資料源。除出版與作者欄位外，每筆保存 `internationalCollaboration` 狀態、國家、合作機構、證據、信心、人工鎖定與輸入指紋。 | Publications、Research、首頁、個別論文頁、Insights、所有 citation/OA 更新 scripts、SEO build |
 | `data/publication_taxonomy.json` | category labels、theme options 與每篇 publication 分類 mapping。 | Publications filter、分類一致性 |
 | `data/patents.json` | 專利文件的中英文名稱、發明人、權利人、國別、號碼、階段、日期及連結。 | Patents、首頁統計 |
@@ -349,7 +358,7 @@ Scholar 與 OpenAlex 讀取各自的作者指標。Crossref 只加總 `verified`
 
 ### Root
 
-`.nojekyll`、`404.html`、`about.html`、`awards.html`、`bems-fe5049fb.html`、`education.html`、`experience.html`、`google3c47e58680c26ffa.html`、`index.html`、`llms.txt`、`patents.html`、`projects.html`、`publication-insights-4d8c7a.html`、`publications.html`、`research.html`、`robots.txt`、`site.webmanifest`、`sitemap.xml`、`website-insight-ea929558.html`。
+`.nojekyll`、`404.html`、`about.html`、`actions-monitor-4d8c7a.html`、`author-list-4d8c7a.html`、`awards.html`、`bems-fe5049fb.html`、`education.html`、`experience.html`、`google3c47e58680c26ffa.html`、`index.html`、`llms.txt`、`patents.html`、`projects.html`、`publication-insights-4d8c7a.html`、`publications.html`、`research.html`、`robots.txt`、`site.webmanifest`、`sitemap.xml`、`website-insight-ea929558.html`。
 
 說明文件：`README.md`、`README_v22.txt`、`README_v23.txt`、`BEMS_GA4_SETUP.md`、`OPENALEX_PUBLICATION_CITATIONS_SETUP.md`、`OPENALEX_STATS_SETUP.md`、`RESEARCH_UPDATE_README.md`、`UNPAYWALL_SHARE_SETUP.md`、`V20_CHANGELOG.md`、`V21_CHANGELOG.md`、`V23_CHANGELOG.md`、`WEBSITE_REQUIREMENTS.md`、本文件 `WEBSITE_ARCHITECTURE.md`。
 
@@ -359,14 +368,14 @@ Scholar 與 OpenAlex 讀取各自的作者指標。Crossref 只加總 `verified`
 
 ### `assets/`
 
-- CSS：`assets/css/styles.css`、`assets/css/research.css`、`assets/css/openalex-metrics.css`、`assets/css/academic-monitor.css`
-- JavaScript：`assets/js/app.js`、`assets/js/research.js`、`assets/js/openalex-metrics.js`、`assets/js/openalex-publications.js`、`assets/js/academic-monitor.js`
+- CSS 包含 `assets/css/styles.css`、`assets/css/research.css`、`assets/css/openalex-metrics.css`、`assets/css/academic-monitor.css`、`assets/css/author-list.css`。
+- JavaScript 包含 `assets/js/app.js`、`assets/js/research.js`、`assets/js/openalex-metrics.js`、`assets/js/openalex-publications.js`、`assets/js/academic-monitor.js`、`assets/js/publication-author-identity.js`、`assets/js/author-list.js`。
 - Data：`assets/data/ga-summary.json`
 - Images：`assets/images/profile.webp`、`assets/images/profile.jpg`、`assets/images/og-profile.jpg`、`assets/images/apple-touch-icon.png`、`assets/images/favicon.svg`
 
 ### `data/`
 
-`README_KEEP_EXISTING_JSON.txt`、`awards.json`、`industry_experience.json`、`patent_families.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`review_activity.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
+`README_KEEP_EXISTING_JSON.txt`、`authors.json`、`awards.json`、`industry_experience.json`、`patent_families.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`review_activity.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
 
 ### `scripts/`
 
@@ -425,6 +434,7 @@ Scholar 與 OpenAlex 讀取各自的作者指標。Crossref 只加總 `verified`
 - `scripts/publication_scope.py` is the Python source of truth for analytics inclusion and automation protection. Browser analytics use the same `excludeFromResearchAnalytics !== true` predicate.
 - `scripts/build_seo.py` generates `publications/phd-thesis-2011.html` and `publications/ms-thesis-2005.html` from JSON. Thesis detail pages use Schema.org `CreativeWork`, include bilingual titles, abstracts and keywords plus degree metadata, and omit DOI, citation, OpenAlex, Crossref, Mendeley, journal metric and FWCI components.
 - Every generated scholarly-output detail page, including both thesis pages, renders known authors through the shared `author_html()` / `publication_authors_html()` path. The resulting `author-trigger` markup is activated by the existing `assets/js/app.js` `AuthorCards` implementation backed by `data/authors.json`; it is not type-specific.
+- `authorCardHtml()` lists bilingual affiliations, co-publication counts, patent documents and families, then contact and profile links. The optional `affiliations` and `affiliationsZh` arrays describe units listed on a verified publication. Each publication retains its own author order and affiliation references in `data/publications.json`. The SEO build uses the author sync script's Unicode name index so coauthors with only a paper count can open their cards.
 - `scripts/validate_publications.py` is also the generated-page validation source of truth used locally and by `update-publication-authorships.yml`. Research publications (`international-journal`, `chinese-journal`, and `conference`) require `publication-authors` plus applicable affiliation/equal-contributor/corresponding-author markup; theses instead require `thesis-detail`, static Basic Information facts, shared author-card markup, and `CreativeWork` JSON-LD. Unhandled types fail explicitly.
 - The same SEO build adds thesis URLs to `sitemap.xml` and `llms.txt` while preserving patent URLs and the marked patent section maintained by `scripts/build_patent_pages.py`.
 - Thesis records use `metadataSource: "manual_verified"` and `automationProtection.protected: true`. Scholar, OpenAlex, Crossref, Mendeley, Unpaywall and publication-authorship updaters must skip them and must not add a DOI or replace manually verified fields.

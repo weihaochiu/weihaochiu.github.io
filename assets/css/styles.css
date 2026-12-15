@@ -159,22 +159,39 @@
 .graphical-abstract figcaption{text-align:center;margin-top:8px;color:var(--muted);font-size:.72rem}
 @media(max-width:760px){.publication-detail{padding:22px 18px}.publication-detail-section{margin-top:27px;padding-top:22px}.thesis-facts{grid-template-columns:1fr}.thesis-fact:nth-child(odd){border-right:0}.thesis-fact:nth-last-child(2){border-bottom:1px solid var(--line)}}
 
+/* Navigation within the unlisted dashboards */
+.admin-nav{border-bottom:1px solid var(--line);background:#fff}
+.admin-nav-inner{display:flex;gap:8px;overflow:auto;padding:10px 0}
+.admin-nav a{flex:0 0 auto;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--brand);font-size:.72rem;font-weight:700;text-decoration:none}
+.admin-nav a:hover,.admin-nav a[aria-current=page]{background:#eef4fa;border-color:#b8cce0}
+
 /* Click-only author information cards */
 .author-trigger{display:inline;padding:0;border:0;border-bottom:1px solid currentColor;background:transparent;color:inherit;font:inherit;line-height:inherit;cursor:pointer;text-align:inherit}
 .author-trigger:hover,.author-trigger:focus-visible{color:var(--brand);border-bottom-width:2px;outline:none}
 .author-trigger.me{font-weight:700;color:var(--ink)}
-.author-popover{position:absolute;z-index:1000;box-sizing:border-box;padding:22px 44px 20px 22px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 16px 42px rgba(25,48,67,.2)}
+.author-popover{position:absolute;z-index:1000;display:flex;flex-direction:column;max-height:calc(100vh - 24px);padding:20px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 16px 42px rgba(25,48,67,.2);overflow-wrap:anywhere}
 .author-popover[hidden]{display:none}
-.author-popover h2{margin:0;font-family:"Source Serif 4",serif;font-size:1.25rem;line-height:1.25}
+.author-popover h2{margin:0 44px 0 22px;font-family:"Source Serif 4",serif;font-size:1.25rem;line-height:1.25}
+.author-popover-content{overflow:auto;overscroll-behavior:contain;padding:0 22px 20px}
 .author-popover p{margin:5px 0;font-size:.78rem;color:var(--muted)}
 .author-popover .author-name-zh{color:var(--ink);font-weight:650}
 .author-popover .author-role{font-weight:700;color:#374957}
+.author-popover .author-affiliation-label{margin-top:12px;font-size:.72rem;font-weight:700;color:var(--brand)}
+.author-affiliation-pair + .author-affiliation-pair{border-top:1px solid var(--line);margin-top:8px;padding-top:3px}
+.author-affiliation-pair .author-affiliation{line-height:1.45}
+.author-publications{margin-top:13px}
+.author-publications p{font-weight:700;color:var(--brand);font-size:.73rem}
+.author-publications dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:6px 0}
+.author-publications dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;align-items:center;gap:3px;padding:8px 1px;background:#f2f6fa;border:1px solid var(--line);border-radius:6px;text-align:center}
+.author-publications dt{font-size:.65rem;line-height:1.25;color:#475f74}
+.author-publications dd{margin:0;color:var(--brand);font-size:1.12rem;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}
+@media(max-width:370px){.author-publications{margin-inline:-10px}.author-publications dt{font-size:.6rem}}
 .author-popover-close{position:absolute;top:8px;right:10px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#536674;font-size:1.45rem;line-height:1;cursor:pointer}
 .author-popover-close:hover,.author-popover-close:focus-visible{background:#edf2f6;color:var(--ink);outline:2px solid transparent}
 .author-popover-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .author-popover-links a{padding:5px 9px;border:1px solid var(--line);border-radius:5px;color:var(--brand);font-size:.7rem;font-weight:700;text-decoration:none}
 .author-popover-links a:hover,.author-popover-links a:focus-visible{background:#edf2f6}
-@media(max-width:760px){.author-popover{position:fixed!important;left:12px!important;right:12px!important;bottom:12px!important;top:auto!important;width:auto!important;max-height:70vh;overflow:auto}}
+@media(max-width:760px){.author-popover{position:fixed!important;left:12px!important;right:12px!important;bottom:12px!important;top:auto!important;width:auto!important;max-height:80vh;max-height:80dvh}}
 
 /* Patent portfolio, family grouping and automatically refreshed metadata */
 .patent-summary-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 10px}

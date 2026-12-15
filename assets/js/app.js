@@ -4,6 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const sci=(value,record)=>window.ScientificNotation?window.ScientificNotation.html(value,record):esc(value);
 const sciText=(value,record)=>window.ScientificNotation?window.ScientificNotation.text(value,record):String(value??'');
 const appScriptUrl=document.currentScript?.src||new URL('assets/js/app.js',document.baseURI).toString();
+const authorCardsOnly=document.currentScript?.dataset?.authorCardsOnly==='true';
 const siteRootUrl=new URL('../../',appScriptUrl);
 const siteDataBaseUrl=new URL('../../data/',appScriptUrl);
 
@@ -37,9 +38,17 @@ function analyticsEventFor(target){
   return name?{name,element}:null;
 }
 
-async function loadData(name){
+// Share one snapshot across the author cards, collection and publication detail enhancer.
+const sharedData=new Map();
+function loadData(name){
+  if(!['authors','publications','patents'].includes(name))return fetchData(name);
+  if(!sharedData.has(name))sharedData.set(name,fetchData(name));
+  return sharedData.get(name);
+}
+async function fetchData(name){
   const local=new URL(`${name}.json`,siteDataBaseUrl).toString();
   try{const r=await fetch(local,{cache:'no-store'});if(r.ok)return r.json()}catch(e){}
+  if(authorCardsOnly)throw new Error(`Unable to load ${name}`);
   const remote=`https://weihaochiu.github.io/data/${name}.json`;
   const r=await fetch(remote,{cache:'no-store'});
   if(!r.ok)throw new Error(`Unable to load ${name}`);
@@ -50,12 +59,25 @@ function yearOf(x){return Number(x.year||x.startYear||String(x.sortDate||x.date|
 function highlightAuthor(name){return /Chiu, Wei-Hao|Wei-Hao Chiu/.test(name)?`<strong class="me">${esc(name)}</strong>`:esc(name)}
 const authorDirectory=new Map();
 const authorIdDirectory=new Map();
-const patentContributionDirectory=new Map();
+let authorContributions=new Map();
+let publicationCountsAvailable=false;
 let resolveAuthorCardsReady;
 const authorCardsReady=new Promise(resolve=>{resolveAuthorCardsReady=resolve});
 function normalizeAuthorName(name){return String(name||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'').trim()}
-function authorHasInformation(author){return Boolean(author&&(author.role||author.currentPosition||author.affiliation||author.affiliationZh||(author.email||[]).length||author.telephone||author.orcid||Object.values(author.links||{}).some(Boolean)||(author.contributionTypes||[]).length))}
-function buildAuthorDirectory(authors=[]){
+function authorHasInformation(author){
+  if(!author)return false;
+  const counts=authorContributions.get(author.id);
+  return Boolean(author.role||author.currentPosition||author.affiliation||author.affiliationZh||
+    author.affiliations?.some(Boolean)||author.email?.length||author.telephone||author.orcid||
+    Object.values(author.links||{}).some(Boolean)||author.contributionTypes?.length||
+    counts?.total||counts?.documents.size);
+}
+function buildAuthorDirectory(authors=[],publications,patents){
+  const identity=window.PublicationAuthors;
+  if(!Array.isArray(authors))authors=[];
+  const hasPatents=Array.isArray(patents);
+  publicationCountsAvailable=Boolean(identity?.collaborationCounts&&Array.isArray(publications));
+  authorContributions=identity?.collaborationCounts?.(authors,publicationCountsAvailable?publications:[],hasPatents?patents:[])||new Map();
   authorDirectory.clear();
   authorIdDirectory.clear();
   authors.forEach(author=>{
@@ -63,10 +85,12 @@ function buildAuthorDirectory(authors=[]){
     if(author.id)authorIdDirectory.set(String(author.id),author);
     [author.name,author.displayName,author.nameZh,...(author.aliases||[])].filter(Boolean).forEach(name=>{
       const key=normalizeAuthorName(name);
-      if(key)authorDirectory.set(key,author);
+      if(!key)return;
+      if(!authorDirectory.has(key))authorDirectory.set(key,author);
+      else if(authorDirectory.get(key)?.id!==author.id)authorDirectory.set(key,null);
     });
   });
-  resolveAuthorCardsReady?.();
+  resolveAuthorCardsReady?.({authors,counts:authorContributions,complete:publicationCountsAvailable&&hasPatents&&authors.length>0});
   resolveAuthorCardsReady=null;
 }
 function renderAuthor(name){
@@ -81,27 +105,76 @@ function renderPersonReference(personId,name){
   const me=personId==='wei-hao-chiu'?' me':'';
   return `<button class="author-trigger${me}" type="button" data-author-id="${esc(personId)}" data-author-name="${esc(name)}" aria-haspopup="dialog" aria-expanded="false">${esc(name)}</button>`;
 }
-function buildPatentContributions(rows=[]){
-  patentContributionDirectory.clear();
-  rows.forEach(patent=>(patent.inventors||[]).forEach(inventor=>{
-    const personId=String(inventor.personId||'');
-    if(!personId)return;
-    const entry=patentContributionDirectory.get(personId)||{documents:new Set(),families:new Set()};
-    entry.documents.add(patent.canonicalId||patent.number);
-    entry.families.add(patent.familyId||patent.canonicalId||patent.number);
-    patentContributionDirectory.set(personId,entry);
-  }));
+async function initAuthorCards(){
+  const [authors,publications,patents]=await Promise.all([
+    loadData('authors').catch(()=>[]),
+    loadData('publications').catch(()=>null),
+    loadData('patents').catch(()=>null),
+    window.PublicationAuthors||import(new URL('publication-author-identity.js?v=20261215',appScriptUrl).href)
+      .catch(error=>console.warn('Author statistics could not be loaded.',error))
+  ]);
+  buildAuthorDirectory(authors,publications,patents);
+  initAuthorPopover();
+}
+function authorPublicationCountsHtml(author,counts){
+  if(!publicationCountsAvailable||!counts||author.id===window.PublicationAuthors.ownerId)return '';
+  const fields=[['Total',counts.total],['Intl. journals',counts.international],['Chinese journals',counts.chinese],['Conferences',counts.conference]];
+  return `<section class="author-publications"><p>Co-publications with Wei-Hao Chiu</p>
+    <dl>${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>`;
+}
+function authorAffiliationsHtml(author){
+  const lines=(en,zh)=>[
+    en?`<p class="author-affiliation">${esc(en)}</p>`:'',
+    zh?`<p class="author-affiliation" lang="zh-Hant">${esc(zh)}</p>`:''
+  ].join('');
+  if(!Array.isArray(author.affiliations)||author.affiliations.length<2){
+    return lines(author.affiliation||author.affiliations?.[0],author.affiliationZh||author.affiliationsZh?.[0]);
+  }
+  const namesZh=Array.isArray(author.affiliationsZh)?author.affiliationsZh:[];
+  return author.affiliations.map((name,index)=>
+    `<div class="author-affiliation-pair">${lines(name,namesZh[index])}</div>`
+  ).join('');
 }
 function authorCardHtml(author){
   const emails=(author.email||[]).map(item=>typeof item==='string'?{address:item,label:'Email'}:item).filter(item=>item.address);
   const telephone=typeof author.telephone==='string'?{display:author.telephone}:author.telephone;
   const phoneAction=telephone?.display?`<a${telephone.href?` href="${esc(telephone.href)}"`:''}>Phone: ${esc(telephone.display)}</a>`:'';
-  const links={ORCID:author.links?.orcid||(author.orcid?`https://orcid.org/${author.orcid}`:''),LinkedIn:author.links?.linkedin,'Google Scholar':author.links?.googleScholar,OpenAlex:author.links?.openAlex,Scopus:author.links?.scopus,'Web of Science':author.links?.webOfScience,Institution:author.links?.institution,'Personal website':author.links?.personalWebsite};
-  const actions=[...emails.map(item=>`<a href="mailto:${esc(item.address)}">${esc(item.label||'Email')}</a>`),phoneAction,...Object.entries(links).filter(([,url])=>url).map(([label,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`)].filter(Boolean).join('');
+  const links={
+    ORCID:author.links?.orcid||(author.orcid?`https://orcid.org/${author.orcid}`:''),
+    'Google Scholar':author.links?.googleScholar,
+    ResearchGate:author.links?.researchGate,
+    OpenAlex:author.links?.openAlex,
+    Scopus:author.links?.scopus,
+    'Web of Science':author.links?.webOfScience,
+    LinkedIn:author.links?.linkedin,
+    'GRB Projects':author.links?.grbProjects,
+    'CGU Pure':author.links?.cguPure,
+    Institution:author.links?.institution,
+    'Personal website':author.links?.personalWebsite
+  };
+  const externalLinks=Object.entries(links).filter(([,url])=>url?.trim()).map(([label,url])=>{
+    const hint=label==='GRB Projects'?' title="GRB searches by name. Results may include other researchers with the same name."':'';
+    return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer"${hint}>${esc(label)} ↗</a>`;
+  });
+  const actions=[
+    ...emails.map(item=>`<a href="mailto:${esc(item.address)}">${esc(item.label||'Email')}</a>`),
+    phoneAction,
+    ...externalLinks
+  ].join('');
   const position=author.currentPosition&&author.currentPosition!==author.role?`<p class="author-role">Current position: ${esc(author.currentPosition)}</p>`:'';
-  const patents=patentContributionDirectory.get(String(author.id||''));
-  const patentSummary=patents?`<p class="author-contribution">Patent inventor · ${patents.documents.size} document${patents.documents.size===1?'':'s'} · ${patents.families.size} famil${patents.families.size===1?'y':'ies'}</p>`:'';
-  return `<button class="author-popover-close" type="button" aria-label="Close author information">×</button><h2>${esc(author.displayName||author.name)}</h2>${author.nameZh?`<p class="author-name-zh">${esc(author.nameZh)}</p>`:''}${author.role?`<p class="author-role">${esc(author.role)}</p>`:''}${position}${author.affiliation?`<p class="author-affiliation">${esc(author.affiliation)}</p>`:''}${author.affiliationZh?`<p class="author-affiliation">${esc(author.affiliationZh)}</p>`:''}${patentSummary}${actions?`<div class="author-popover-links">${actions}</div>`:''}`;
+  const counts=authorContributions.get(author.id);
+  const patentSummary=counts?.documents.size?`<p class="author-contribution">Patent inventor · ${counts.documents.size} document${counts.documents.size===1?'':'s'} · ${counts.families.size} famil${counts.families.size===1?'y':'ies'}</p>`:'';
+  const affiliations=authorAffiliationsHtml(author);
+  const published=Array.isArray(author.affiliations)&&author.affiliations.length>0;
+  return `<button class="author-popover-close" type="button" aria-label="Close author information">×</button>
+    <h2>${esc(author.displayName||author.name)}</h2>
+    <div class="author-popover-content">
+      ${author.nameZh?`<p class="author-name-zh" lang="zh-Hant">${esc(author.nameZh)}</p>`:''}
+      ${author.role?`<p class="author-role">${esc(author.role)}</p>`:''}${position}
+      ${published&&affiliations?`<p class="author-affiliation-label">${author.affiliations.length>1?'Affiliations':'Affiliation'} at publication</p>`:''}
+      ${affiliations}${authorPublicationCountsHtml(author,counts)}${patentSummary}
+      ${actions?`<div class="author-popover-links">${actions}</div>`:''}
+    </div>`;
 }
 function initAuthorPopover(){
   if(document.documentElement.dataset.authorPopoverReady==='true')return;
@@ -557,7 +630,7 @@ function enrichPatents(rows,metadata={},families=[]){
   const records=metadata.records||{};
   const familyMap=new Map((families||[]).map(family=>[family.familyId,family]));
   const protectedFields=new Set(['titleEn','titleZh','inventors','assigneeEn','assigneeZh','number','canonicalId','aliases','familyId']);
-  const enriched=rows.map(p=>{
+  return rows.map(p=>{
     const automatic=records[p.canonicalId]||{};
     const merged={...p};
     Object.entries(automatic).forEach(([key,value])=>{
@@ -568,8 +641,6 @@ function enrichPatents(rows,metadata={},families=[]){
     merged.metadataUpdatedAt=automatic.updatedAt||metadata.lastSuccessfulUpdate||'';
     return merged;
   });
-  buildPatentContributions(enriched);
-  return enriched;
 }
 function patentInventors(p){
   const structured=Array.isArray(p.inventors)?p.inventors:[];
@@ -1250,6 +1321,7 @@ let resolvePublicationCollection;
 window.publicationCollectionReady = new Promise(resolve => { resolvePublicationCollection = resolve; });
 document.addEventListener('DOMContentLoaded',async()=>{
   try {
+  if(authorCardsOnly)return await initAuthorCards();
   setNavigation();
   navigationInteractions();
   publicationReturnNavigation();
@@ -1258,10 +1330,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   initOutputCounts().catch(console.error);
   combinedChart().catch(console.error);
   researchCharts().catch(console.error);
-  const [authors,patents]=await Promise.all([loadData('authors').catch(()=>[]),loadData('patents').catch(()=>[])]);
-  buildAuthorDirectory(authors);
-  buildPatentContributions(patents);
-  initAuthorPopover();
+  await initAuthorCards();
   await initCollection();
   } catch (error) { console.error(error); }
   finally { resolvePublicationCollection(); }
@@ -1270,11 +1339,9 @@ document.addEventListener('DOMContentLoaded',async()=>{
 /* PUBLICATION_AUTHORSHIP_APP_START */
 (() => {
   'use strict';
-  if (window.__publicationAuthorshipsLoaded) return;
+  if (authorCardsOnly || window.__publicationAuthorshipsLoaded) return;
   window.__publicationAuthorshipsLoaded = true;
 
-  const scriptUrl = document.currentScript?.src || new URL('assets/js/publication-authorships.js', document.baseURI).toString();
-  const publicationsUrl = new URL('../../data/publications.json', scriptUrl).toString();
   const normalize = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '');
   const slugify = value => String(value || 'publication').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'publication';
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -1390,9 +1457,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   async function load() {
     try {
       await window.AuthorCards?.ready;
-      const response = await fetch(publicationsUrl, {cache:'no-store'});
-      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
-      publications = await response.json();
+      publications = await loadData('publications');
       bySlug = new Map(publications.map(publication => [publicationSlug(publication), publication]));
       for (const publication of publications) {
         if (publication.doi) bySlug.set(slugify(publication.doi), publication);
@@ -1419,7 +1484,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
 /* Official research attention widgets; shared by list and generated detail pages. */
 (() => {
   const source = document.currentScript?.src;
-  if (!source) return;
+  if (authorCardsOnly || !source) return;
   const script = document.createElement('script');
   script.src = new URL('publication-attention.js?v=20261023-4', source).href;
   script.defer = true;
