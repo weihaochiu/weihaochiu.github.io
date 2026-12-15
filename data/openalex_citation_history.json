@@ -2,12 +2,12 @@
   "schemaVersion": 3,
   "source": "OpenAlex Works API",
   "status": "partial",
-  "lastSuccessfulUpdate": "2026-12-14T20:21:17.916934Z",
+  "lastSuccessfulUpdate": "2026-12-15T09:44:34.111680Z",
   "workCount": 41,
   "missingPublicationYearCount": 0,
-  "totalCitationsFromPublicationMetrics": 1103,
-  "rawTotalCitationsFromHistory": 1088,
-  "totalCitationsIncludedInAnnualChart": 1083,
+  "totalCitationsFromPublicationMetrics": 1104,
+  "rawTotalCitationsFromHistory": 1089,
+  "totalCitationsIncludedInAnnualChart": 1084,
   "rawValidationDifference": -15,
   "unassignedCitationCount": 15,
   "excludedInvalidCitationCount": 5,
@@ -68,7 +68,7 @@
     },
     {
       "year": 2011,
-      "citations": 65
+      "citations": 66
     },
     {
       "year": 2012,
@@ -1631,7 +1631,7 @@
       "doi": "10.1016/j.solmat.2009.07.017",
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "publicationYear": 2009,
-      "currentCitationCount": 42,
+      "currentCitationCount": 43,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W2053005710",
       "citationsByYear": [
         {
@@ -1644,7 +1644,7 @@
         },
         {
           "year": 2011,
-          "citations": 6
+          "citations": 7
         },
         {
           "year": 2012,
@@ -1702,7 +1702,7 @@
         },
         {
           "year": 2011,
-          "citations": 6
+          "citations": 7
         },
         {
           "year": 2012,
@@ -1749,12 +1749,12 @@
           "citations": 1
         }
       ],
-      "historyTotal": 42,
-      "rawHistoryTotal": 42,
+      "historyTotal": 43,
+      "rawHistoryTotal": 43,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 42,
+      "citingWorkCount": 43,
       "citingArticlesWithDoiCount": 41,
       "citingArticlesWithDoi": [
         {
@@ -9601,7 +9601,7 @@
           "volume": "",
           "issue": "",
           "pages": "",
-          "type": "article"
+          "type": "dissertation"
         },
         {
           "openAlexId": "W2078062525",
