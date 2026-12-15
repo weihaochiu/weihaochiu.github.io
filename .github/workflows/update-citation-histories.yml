@@ -12,7 +12,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-citation-histories
+  group: website-content-write
+  queue: max
   cancel-in-progress: false
 
 jobs:
@@ -22,6 +23,9 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -45,14 +49,16 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/update_openalex_citation_history.py
 
+      - name: Refresh Scholar metrics and footer dates
+        run: python scripts/build_site_metrics.py
+
       - name: Commit updated citation histories
-        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/google_scholar_citation_history.json 2>/dev/null || true
-          git add data/openalex_citation_history.json 2>/dev/null || true
+          git add -- data/google_scholar_citation_history.json data/scholar_metrics.json \
+            data/openalex_citation_history.json ':(glob)*.html' 'news/*.html' 'publications/*/index.html'
 
           if git diff --cached --quiet; then
             echo "No citation-history changes to commit."
@@ -64,6 +70,11 @@ jobs:
       - name: Report updater failure
         if: steps.google_scholar.outcome == 'failure' || steps.openalex.outcome == 'failure'
         run: |
+          if [ "${{ steps.google_scholar.outcome }}" = "failure" ]; then
+            echo "::warning::Google Scholar profile not updated. Previous profile metrics and their successful-update date were retained."
+            echo "### Google Scholar profile" >> "$GITHUB_STEP_SUMMARY"
+            echo "Not updated: the SerpAPI request or snapshot validation failed. Previous profile metrics and their date were retained." >> "$GITHUB_STEP_SUMMARY"
+          fi
           echo "Google Scholar outcome: ${{ steps.google_scholar.outcome }}"
           echo "OpenAlex outcome: ${{ steps.openalex.outcome }}"
           exit 1

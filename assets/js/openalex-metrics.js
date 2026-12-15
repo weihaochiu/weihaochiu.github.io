@@ -49,7 +49,7 @@
         card.title = `OpenAlex metrics updated ${metrics.lastSuccessfulUpdate}`;
       }
     } catch (error) {
-      // Keep the static em-dash fallback. Other website functions remain unaffected.
+      // Keep the author metrics rendered at build time.
     }
   };
 

@@ -15,8 +15,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-mendeley-reader-metrics
-  cancel-in-progress: true
+  group: website-content-write
+  queue: max
+  cancel-in-progress: false
 
 jobs:
   update-mendeley:
@@ -27,6 +28,9 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -39,11 +43,15 @@ jobs:
           MENDELEY_CLIENT_SECRET: ${{ secrets.MENDELEY_CLIENT_SECRET }}
         run: python scripts/update_mendeley.py
 
+      - name: Refresh homepage and per-publication reader counts
+        run: python scripts/build_seo.py
+
       - name: Commit updated metrics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/mendeley_metrics.json
+          git add -- data/mendeley_metrics.json data/site_meta.json '*.html' publications news \
+            sitemap.xml robots.txt llms.txt
           if git diff --cached --quiet; then
             echo "No Mendeley reader metric changes to commit."
           else

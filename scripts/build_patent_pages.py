@@ -598,11 +598,12 @@ def main() -> None:
     if not re.search(r"</head\s*>", page, flags=re.I):
         page = page.replace(SCHEMA_END, SCHEMA_END + "\n</head>", 1)
     page = re.sub(r"(?:</head>\s*){2,}(?=<body\b)", "</head>\n", page, flags=re.I)
-    totals = {"patentDocumentTotal": len(patents), "patentFamilyTotal": len(groups),
-              "patentGrantedTotal": sum(p.get("documentStage") == "Granted" for p in patents),
-              "patentApplicationTotal": sum(p.get("documentStage") == "Published application" for p in patents)}
+    totals = {"patentDocumentTotal": len(enriched), "patentFamilyTotal": len(groups),
+              "patentGrantedTotal": sum(p.get("documentStage") == "Granted" for p in enriched),
+              "patentApplicationTotal": sum(p.get("documentStage") == "Published application" for p in enriched),
+              "resultCount": len(groups)}
     for ident, total in totals.items():
-        page = re.sub(rf'(<strong id="{ident}">)\d+', lambda m: m[1] + str(total), page)
+        page = re.sub(rf'(<strong id="{ident}">)[^<]*', lambda m: m[1] + str(total), page)
     page_path.write_text(navigation(page, "", sections_nav), encoding="utf-8")
 
     detail_dir = ROOT / "patents"

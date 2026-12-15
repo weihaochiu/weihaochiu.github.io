@@ -8,6 +8,7 @@ from urllib.parse import quote
 from publication_scope import is_research_publication, publication_venue
 from scientific_notation import scientific_html, scientific_text, update_browser_registry
 from build_news import main as build_news
+from build_site_metrics import publication_years, sync_site_metrics
 from collection_pages import index_page, landing_body, list_body, update_filter_bar
 from site_navigation import PUBLICATION_SECTIONS, navigation, section_path, sections_for
 
@@ -677,17 +678,20 @@ def main():
   if patent_llms_block:
     llms_text=llms_text.rstrip()+'\n\n'+patent_llms_block+'\n'
   llms_path.write_text(llms_text,encoding='utf-8')
-  core_count=sum(p.get('analytics',{}).get('coreJournalCount') is True for p in pubs)
+  core_count=sum(publication_years(pubs).values())
   research_count=sum(is_research_publication(p) for p in pubs)
   thesis_count=sum(is_thesis(p) for p in pubs)
-  # Keep the initial/no-JavaScript homepage totals aligned with the same sources.
-  home_path=ROOT/'index.html'
-  home=home_path.read_text(encoding='utf-8')
-  patent_count=len(json.loads((ROOT/'data/patents.json').read_text(encoding='utf-8')))
-  project_count=len(json.loads((ROOT/'data/projects.json').read_text(encoding='utf-8')))
-  for key,count in [('publications',core_count),('scholarly-outputs',research_count),('patents',patent_count),('projects',project_count)]:
-    home=re.sub(r'(data-output-count="'+key+r'">)\d+',lambda match:match[1]+str(count),home)
-  home_path.write_text(home,encoding='utf-8')
-  mp=ROOT/'data/site_meta.json'; meta=json.loads(mp.read_text(encoding='utf-8')); meta.update({'version':'v26','lastUpdated':TODAY,'coreJournalPublications':core_count,'scholarlyOutputs':research_count,'thesesAndDissertations':thesis_count,'notes':f'V26 displays {thesis_count} theses and dissertations separately while retaining {research_count} research publications and {core_count} core international journal publications for publication analytics.'}); mp.write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+  mp=ROOT/'data/site_meta.json'
+  meta=json.loads(mp.read_text(encoding='utf-8'))
+  meta.update({
+    'lastUpdated': TODAY,
+    'coreJournalPublications': core_count,
+    'scholarlyOutputs': research_count,
+    'thesesAndDissertations': thesis_count,
+    'notes': f"{meta['version'].upper()} displays {thesis_count} theses and dissertations separately while retaining {research_count} research publications and {core_count} core international journal publications for publication analytics."
+  })
+  mp.write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+  # News and publication category pages copy their footers before the build date is set.
+  sync_site_metrics(ROOT)
 
 if __name__=='__main__': main()

@@ -7,6 +7,11 @@ on:
     paths:
       - "data/news.json"
       - "data/awards.json"
+      - "data/industry_experience.json"
+      - "data/projects.json"
+      - "data/site_meta.json"
+      - "data/scholar_metrics.json"
+      - "data/openalex_metrics.json"
       - "data/review_activity.json"
       - "scripts/build_news.py"
       - "data/publications.json"
@@ -29,6 +34,9 @@ on:
       - "data/publication_taxonomy.json"
       - "data/conference_series.json"
       - "scripts/build_seo.py"
+      - "scripts/build_site_metrics.py"
+      - "scripts/publication_scope.py"
+      - "tests/test_site_metrics.py"
       - "scripts/collection_pages.py"
       - "scripts/site_navigation.py"
       - "scripts/build_patent_pages.py"
@@ -41,8 +49,11 @@ on:
       - "assets/css/styles.css"
       - "assets/css/international-collaboration.css"
       - "assets/js/app.js"
+      - "assets/js/openalex-metrics.js"
       - "assets/js/international-collaboration-insights.js"
       - "publication-insights-4d8c7a.html"
+      - "index.html"
+      - "about.html"
       - "patents.html"
       - "projects.html"
       - ".github/workflows/build-seo.yml"
@@ -57,6 +68,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -89,6 +101,7 @@ jobs:
           python -m unittest discover -s tests -p test_scientific_notation.py
           python scripts/build_seo.py
           python scripts/build_patent_pages.py
+          python -m unittest discover -s tests -p test_site_metrics.py
           python - <<'PY'
           import json
           import re

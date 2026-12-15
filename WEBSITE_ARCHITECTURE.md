@@ -3,7 +3,7 @@
 > Repository：<https://github.com/weihaochiu/weihaochiu.github.io>  
 > 正式網站：<https://weihaochiu.github.io/>  
 > 預設分支：`main`  
-> 本文件盤點日期：2026-12-12
+> 本文件盤點日期：2026-12-15
 > 本文件用途：作為網站的單一架構索引。每次修改網站、資料格式、自動化流程、外部連結或分析功能時，必須同步更新本文件，並完成第 12 節的回歸檢查，避免原有功能遺失。
 
 ## 1. 網站定位與技術架構
@@ -24,7 +24,7 @@ flowchart TD
   H --> D
 ```
 
-目前 repository 約有 5.3 MB、51 個 HTML、17 個 JSON、12 個 Python、4 個 JavaScript、3 個 CSS、10 個 workflow YAML，以及圖片、說明文件與網站驗證檔。
+本次盤點有 149 個 HTML、32 個 JSON、54 個 Python、15 個 JavaScript、7 個 CSS 與 16 個 workflow YAML，包含測試與其資料，排除本機備份和暫存目錄。
 
 ## 2. 公開頁面與站內路由
 
@@ -116,11 +116,13 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 | 檔案 | 結構／用途 | 主要消費者 |
 |---|---|---|
-| `data/publications.json` | 40 筆成果的單一核心資料源。除出版與作者欄位外，每筆保存 `internationalCollaboration` 狀態、國家、合作機構、證據、信心、人工鎖定與輸入指紋。 | Publications、Research、首頁、個別論文頁、Insights、所有 citation/OA 更新 scripts、SEO build |
+| `data/publications.json` | 學術成果的單一資料源。除出版與作者欄位外，每筆保存 `internationalCollaboration` 狀態、國家、合作機構、證據、信心、人工鎖定與輸入指紋。 | Publications、Research、首頁、個別論文頁、Insights、所有 citation/OA 更新 scripts、SEO build |
 | `data/publication_taxonomy.json` | category labels、theme options 與每篇 publication 分類 mapping。 | Publications filter、分類一致性 |
-| `data/patents.json` | 14 筆專利；含中英文名稱、發明人、assignee、jurisdiction、number、status、date、URL。 | Patents、首頁統計 |
-| `data/projects.json` | 5 筆計畫；含中英文標題、機構、計畫編號、期間、角色、scope、URL 與已確認經費。 | Projects、首頁統計 |
-| `data/awards.json` | 11 筆獎項；含中英文標題、機構、獲獎人、作品、日期、type、URL。 | About/Awards、首頁統計 |
+| `data/patents.json` | 專利文件的中英文名稱、發明人、權利人、國別、號碼、階段、日期及連結。 | Patents、首頁統計 |
+| `data/patent_families.json` | 每個專利家族及其文件清單。 | Patents、首頁家族數 |
+| `data/projects.json` | 計畫的中英文標題、機構、編號、期間、角色、範圍、連結與已確認經費。 | Projects、首頁統計 |
+| `data/awards.json` | 獎項的中英文標題、機構、獲獎人、作品、日期、類別與連結。 | About/Awards、首頁統計 |
+| `data/industry_experience.json` | 新日光與聯合再生的合併任職期間。`startMonth` 與 `endMonth` 採 `YYYY-MM`。 | 首頁業界年資與 About 任職期間 |
 | `data/review_activity.json` | 每本審稿期刊一筆，記錄完整刊名 `journal`、電子 ISSN `issn`、本機圖檔 `logo` 與查核來源 `source`。 | `build_seo.py` 產生 About 的 Review Activity |
 | `data/research_areas.json` | Research 頁的研究領域、內容與代表論文設定。 | `research.js` |
 | `data/site_meta.json` | 網站 version、lastUpdated 與 notes。 | footer、SEO build |
@@ -135,8 +137,8 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 | 檔案 | 資料內容 | 產生程式／來源 |
 |---|---|---|
-| `data/scholar_metrics.json` | Google Scholar 作者層級 citations、h-index、i10-index、狀態與更新時間。 | `update_scholar.py`；Google Scholar profile |
-| `data/google_scholar_citation_history.json` | Google Scholar 年度引用歷史與總指標。 | `update_google_scholar_citation_history.py` |
+| `data/scholar_metrics.json` | Google Scholar 作者層級 citations、h-index、i10-index、來源與成功快照時間。 | `update_google_scholar_citation_history.py`；同一份已驗證 SerpAPI author 快照 |
+| `data/google_scholar_citation_history.json` | Google Scholar 年度引用歷史與總指標；也是首頁指標的快照來源。 | `update_google_scholar_citation_history.py`；既有 SerpAPI author 查詢 |
 | `data/openalex_metrics.json` | OpenAlex 作者層級 citations、h-index、i10-index。 | `update_openalex_stats.py`；OpenAlex author `A5007707999` |
 | `data/openalex_publication_metrics.json` | DOI 對應 OpenAlex work、每篇 cited-by count、verified/not-found 狀態。 | `update_openalex_publications.py` |
 | `data/openalex_citation_history.json` | 依年份彙整 OpenAlex 引用、validation difference、無法分配與排除資料；每篇 work 另含僅保留 DOI 的 citing articles（標題、作者、期刊、年卷期頁碼與 DOI URL）。 | `update_openalex_citation_history.py` |
@@ -148,14 +150,33 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 `data/README_KEEP_EXISTING_JSON.txt` 是資料保留提醒，更新 ZIP 或合併檔案時不可誤刪既有 JSON。
 
+### 6.3 Google Scholar 首頁快照
+
+`update_google_scholar_citation_history.py` 沿用一次既有 SerpAPI author 查詢。回應與快照必須對應 `ZYbNQb8AAAAJ`，並通過來源、完整指標、年度資料與帶時區時間戳記的檢查，才寫入 history JSON。相同快照的 `totalCitations` 對應首頁的 `citations`，`hIndex`、`i10Index`、`source`、profile 資料及 `lastSuccessfulUpdate` 一起寫入 `scholar_metrics.json`。JSON 採 temporary file 加 atomic replace，避免讀到部分欄位。
+
+較舊的快照或同一時間戳記卻有不同數值的快照會被拒絕。API 失敗、作者不符或資料不完整時，保留前次成功的指標與日期；`update-scholar.yml` 以 warning 和 job summary 明確標示本次未更新。手動診斷用的 `update-citation-histories.yml` 也提交同步後的首頁 metrics。
+
+`update_scholar.py` 的一般執行只維護逐篇 Scholar 引用與連結，不寫入首頁 metrics。`python scripts/update_scholar.py --sync-profile-from-history` 可離線驗證保存的 history 並修復首頁 JSON，保留該快照的原始成功日期，不發出任何網路請求或修改逐篇資料。OpenAlex 沿用自己的資料檔與流程。
+
+`app.js` 的 `applyScholarMetrics` 在更新 DOM 前檢查完整數值、Scholar 來源、profile 與日期，並拒絕倒退或衝突的快照；首頁三項指標和頁尾日期同步更新。`tests/test_scholar_profile_sync.py` 與 `tests/scholar_metrics.test.js` 以離線資料驗證新舊快照、錯誤作者、不完整資料、API 失敗及整組顯示。
+
+### 6.4 首頁統計、年度表與頁尾
+
+`build_seo.py` 先產生新聞與出版分類頁，更新 `site_meta.json` 的建置日期及出版統計，保留檔案內的版本號。最後由 `build_site_metrics.py` 同步首頁、About 和所有含 `.update-block` 的頁尾。單獨執行 `python scripts/build_site_metrics.py` 只改 HTML，沿用已存的網站日期。兩種建置方式都不查詢外部服務。
+
+首頁的核心篇數和年度表共用 `analytics.coreJournalCount` 為真的紀錄。年度表從首篇列到末篇，缺年填 0。圖表容器為空時，CSS 顯示這張表。圖表載入後，螢幕閱讀器仍可讀到表格。成果總數沿用 `publication_scope.is_research_publication`。首頁的兩個獎項數和 About 的獎項總數都來自 `awards.json`。
+
+Scholar 與 OpenAlex 讀取各自的作者指標。Crossref 只加總 `verified` 紀錄的非負整數引用數，並以同一組數字算 h-index 和 i10-index。Mendeley 使用 `totalReaders`。頁尾的 Scholar 日期取自 `lastSuccessfulUpdate`，換算為台北時間。`app.js` 與 `openalex-metrics.js` 繼續在瀏覽器讀取 JSON。網路讀取失敗時保留 HTML 的數值。
+
 ## 7. Python scripts
 
 | 檔案 | 功能 | 重要輸入 → 輸出 |
 |---|---|---|
+| `scripts/build_site_metrics.py` | 產生靜態指標、核心期刊年度表、業界年資與共用頁尾。 | 各項成果、引用、讀者、任職期間與網站資料 → HTML |
 | `scripts/build_seo.py` | 全站產生器：統一 GA4、canonical、Open Graph、Twitter、Person/ScholarlyArticle/ItemList JSON-LD、citation meta；產生／更新 publication 個別頁、OpenAlex 靜態逐年圖表與 DOI citing-article 清單、`sitemap.xml`、`robots.txt`、`llms.txt` 與部分 HTML。 | `publications.json` + metrics/OA/site meta → HTML 與 SEO 檔 |
 | `scripts/validate_publications.py` | 學術成果資料與 generated detail page 的單一 validator；依 `publicationType` 分流 research-publication 與 thesis HTML 規則，並對未支援類型明確失敗。 | `publications.json` + taxonomy + `publications/*.html` → validation report |
-| `scripts/update_scholar.py` | 更新 Scholar 作者 metrics，並可能更新 publication citation 欄位／連結。 | Scholar profile + publications → `scholar_metrics.json`、`publications.json` |
-| `scripts/update_google_scholar_citation_history.py` | 抓取／整理 Scholar 年度引用資料。 | Scholar profile → Scholar history JSON |
+| `scripts/update_scholar.py` | 一般執行更新逐篇 Scholar 引用／連結；`--sync-profile-from-history` 離線修復首頁 metrics。 | Scholar HTML → `publications.json`；保存的 history → `scholar_metrics.json` |
+| `scripts/update_google_scholar_citation_history.py` | 以同一次 SerpAPI 回應驗證並同步 Scholar 年度歷史與首頁總指標。 | SerpAPI author → Scholar history 與 metrics JSON |
 | `scripts/update_openalex_stats.py` | 更新 OpenAlex 作者總 citations、h-index、i10-index。 | OpenAlex author API → `openalex_metrics.json` |
 | `scripts/update_openalex_publications.py` | 逐 DOI 對應 OpenAlex work 並驗證 citation 數與 URL。 | publications + OpenAlex API → publication metrics JSON |
 | `scripts/update_openalex_citation_history.py` | 以 cursor 取回各篇全部 citing works，整理逐年 citation histories，排除不合理年份，並建立去重後的 DOI citing-article 清單；寫入採 atomic replace，失敗不覆蓋舊檔。 | publications/OpenAlex metrics/API → history JSON |
@@ -178,18 +199,20 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 | Workflow | 觸發時間 | 執行內容 | 主要輸出 |
 |---|---|---|---|
-| `build-seo.yml` | 相關資料／generator push＋手動 | 執行與驗證 `build_seo.py`，包括 OpenAlex 靜態圖表與 citing lists，提交 HTML、publication pages、app.js、site meta 與 SEO files | 公開頁與 SEO |
+| `build-seo.yml` | 相關資料／generator push＋手動 | 執行 SEO 與專利產生器，核對已產生的數字、年度表、頁尾和學術資料 | 公開頁與 SEO |
 | `update-openalex-stats.yml` | 每日 02:17 UTC（台灣 10:17）＋手動 | 作者與逐篇 OpenAlex metrics | `openalex_metrics.json`、`openalex_publication_metrics.json` |
 | `update-crossref.yml` | 每週一 02:37 UTC（台灣 10:37）＋手動 | 更新 Crossref、重建 SEO/論文頁 | Crossref JSON、publication HTML、SEO files |
 | `update-scholar.yml` | 每週一 04:00 UTC（台灣 12:00）＋手動 | 更新 Scholar 總指標、OpenAlex 逐篇 metrics／逐年 histories／DOI citing lists，並在同一 job 重建靜態 publication pages | Scholar/OpenAlex JSON、`publications.json`、publication HTML、SEO files |
-| `update-mendeley.yml` | 每週一 04:20 UTC（台灣 12:20）＋手動 | 更新 Mendeley readers | Mendeley JSON |
+| `update-mendeley.yml` | 每週一 04:20 UTC（台灣 12:20）＋手動 | 更新讀者數並執行 SEO 建置 | Mendeley JSON、首頁、論文頁與 SEO 檔案 |
 | `update-unpaywall.yml` | 每週日 18:00 UTC（週一台灣 02:00）＋手動 | 更新 OA links | Unpaywall JSON |
-| `update-citation-histories.yml` | 僅手動 | Scholar/OpenAlex citation-history 診斷與臨時重跑；固定週排程已整併至 `update-scholar.yml` | 兩個 history JSON |
+| `update-citation-histories.yml` | 僅手動 | 診斷或重跑 Scholar 和 OpenAlex 年度引用更新 | 兩個 history JSON、同快照的 `scholar_metrics.json`、首頁與頁尾 |
 | `update-ga4-summary.yml` | 每日 01:20 UTC（台灣 09:20）＋手動 | 匯出 GA4 summary；若資料有變更，commit / push 後主動要求 GitHub Pages rebuild，並等待 Pages 部署的 commit 等於 GA4 data commit | `assets/data/ga-summary.json`、對應 GitHub Pages build |
 | `update-journals.yml` | 每月 1 日 03:17 UTC（台灣 11:17）＋手動 | 更新 journal/JCR metadata | `journals.json` |
 | `test-mendeley-api.yml` | 手動 | 只做 Mendeley API 診斷 | 不提交正式資料 |
 
 重要維護規則：只要某個 workflow 更新的 JSON 會影響靜態生成的 publication 頁，就必須在同一 workflow 執行 `build_seo.py` 並把所有生成檔加入 `git add`；否則 JSON 與 HTML 會不同步。
+
+使用 `GITHUB_TOKEN` 推送的提交不會再次觸發 push workflow。Scholar、Crossref、Mendeley 和作者資料更新會在同一個工作中建置並提交相關 HTML。GRB 與手動引用歷史更新直接執行 `build_site_metrics.py`，連同資料一起提交。OpenAlex 沿用明確呼叫 `build-seo.yml` 的流程。SEO 的 bot 檢查只套用於 push，保留 `workflow_dispatch`。
 
 `update-ga4-summary.yml` 的完成條件不只是在 repository 產生 bot commit。當 `assets/data/ga-summary.json` 有變更時，commit step 會輸出實際包含新 JSON 的 commit SHA；workflow 使用內建 `github.token` 與 `contents: write`、`pages: write`、`actions: read` 權限呼叫 `POST /repos/{owner}/{repo}/pages/builds`，再執行 `scripts/wait_for_pages_deployment.py`。檢查器每 5 秒輪詢，最多等待 180 秒；只有相同 data commit 的 Pages build 為 `built`，或 `dynamic/pages/pages-build-deployment` 執行整體為 `completed/success` 才通過。若重複的 Pages 執行被取消並暫時回報 `errored`，會繼續等候同 SHA 的替代部署，避免誤報失敗；其他 workflow 或其他 SHA 的成功不計入。持續失敗、取消或無部署結果都會逾時失敗並列出最後狀態；API 存取錯誤仍直接失敗。`tests/test_pages_deployment.py` 以離線狀態序列驗證取消／替代競速、SHA 與 workflow 篩選、真正失敗及逾時。
 
@@ -332,7 +355,7 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 ### `.github/workflows/`
 
-`build-seo.yml`、`test-mendeley-api.yml`、`update-citation-histories.yml`、`update-crossref.yml`、`update-ga4-summary.yml`、`update-journals.yml`、`update-mendeley.yml`、`update-openalex-stats.yml`、`update-publication-authorships.yml`、`update-scholar.yml`、`update-unpaywall.yml`。
+`build-seo.yml`、`check-academic-monitor.yml`、`run-all-workflows.yml`、`test-mendeley-api.yml`、`update-actions-summary.yml`、`update-grb-projects.yml`、`update-patent-metadata.yml`、`update-citation-histories.yml`、`update-crossref.yml`、`update-ga4-summary.yml`、`update-journals.yml`、`update-mendeley.yml`、`update-openalex-stats.yml`、`update-publication-authorships.yml`、`update-scholar.yml`、`update-unpaywall.yml`。
 
 ### `assets/`
 
@@ -343,13 +366,15 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 ### `data/`
 
-`README_KEEP_EXISTING_JSON.txt`、`awards.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`review_activity.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
+`README_KEEP_EXISTING_JSON.txt`、`awards.json`、`industry_experience.json`、`patent_families.json`、`crossref_publication_metrics.json`、`google_scholar_citation_history.json`、`journals.json`、`mendeley_metrics.json`、`openalex_citation_history.json`、`openalex_metrics.json`、`openalex_publication_metrics.json`、`patents.json`、`projects.json`、`publication_taxonomy.json`、`publications.json`、`research_areas.json`、`review_activity.json`、`scholar_metrics.json`、`site_meta.json`、`unpaywall.json`。
 
 ### `scripts/`
 
-`build_seo.py`、`validate_publications.py`、`export_ga4_summary.py`、`wait_for_pages_deployment.py`、`requirements.txt`、`test_mendeley_api.py`、`update_crossref_publications.py`、`update_google_scholar_citation_history.py`、`update_journals.py`、`update_mendeley.py`、`update_openalex_citation_history.py`、`update_openalex_publications.py`、`update_openalex_stats.py`、`update_scholar.py`、`update_unpaywall.py`，以及非必要 cache `__pycache__/update_openalex_publications.cpython-313.pyc`。
+`build_seo.py`、`build_site_metrics.py`、`build_patent_pages.py`、`validate_publications.py`、`export_ga4_summary.py`、`wait_for_pages_deployment.py`、`requirements.txt`、`test_mendeley_api.py`、`update_crossref_publications.py`、`update_google_scholar_citation_history.py`、`update_journals.py`、`update_mendeley.py`、`update_openalex_citation_history.py`、`update_openalex_publications.py`、`update_openalex_stats.py`、`update_scholar.py`、`update_unpaywall.py`，以及非必要 cache `__pycache__/update_openalex_publications.cpython-313.pyc`。
 
 ### `tests/`
+
+`test_site_metrics.py` 直接比對磁碟上的 HTML 和 JSON，另用臨時資料測試年份延伸、零篇年份、跨日與略過更新的快照。
 
 `test_review_activity.py` 檢查 About 審稿清單、圖檔、排序、ISSN 去重與重建結果。
 
@@ -414,7 +439,7 @@ Patent filters apply to enriched document rows before family grouping. Family da
 
 ## Shared Actions write queue — 23 October 2026
 
-- All nine workflows in the `website-content-write` concurrency group use `queue: max` and `cancel-in-progress: false`: SEO, Crossref, journals, GRB projects, OpenAlex, patent metadata, publication authorships, Scholar and Unpaywall.
+- The `website-content-write` queue now includes Mendeley and manual citation histories because both write shared HTML. All eleven workflows use `queue: max` and `cancel-in-progress: false`.
 - The shared group continues to serialize repository content writers. Every participant opts into the same queue policy so a workflow using the default single pending slot cannot replace other waiting updates. GitHub supports up to 100 queued runs; queue order follows when each run starts waiting, not a guaranteed workflow dependency order.
 - `tests/test_workflow_concurrency.py` guards the complete participant set and requires the shared queue policy at workflow scope. Other concurrency groups and their cancellation policies are unchanged.
 - Reference: https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#example-queueing-multiple-pending-runs

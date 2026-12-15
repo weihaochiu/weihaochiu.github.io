@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "source": "Google Scholar via SerpAPI",
+  "status": "success",
+  "profileId": "ZYbNQb8AAAAJ",
+  "profileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
+  "lastSuccessfulUpdate": "2026-12-07T14:35:16.676157Z",
+  "totalCitations": 1246,
+  "hIndex": 16,
+  "i10Index": 25,
+  "citationsByYear": [
+    {
+      "year": 2008,
+      "citations": 4
+    },
+    {
+      "year": 2009,
+      "citations": 16
+    },
+    {
+      "year": 2010,
+      "citations": 41
+    },
+    {
+      "year": 2011,
+      "citations": 84
+    },
+    {
+      "year": 2012,
+      "citations": 74
+    },
+    {
+      "year": 2013,
+      "citations": 123
+    },
+    {
+      "year": 2014,
+      "citations": 120
+    },
+    {
+      "year": 2015,
+      "citations": 99
+    },
+    {
+      "year": 2016,
+      "citations": 68
+    },
+    {
+      "year": 2017,
+      "citations": 50
+    },
+    {
+      "year": 2018,
+      "citations": 49
+    },
+    {
+      "year": 2019,
+      "citations": 44
+    },
+    {
+      "year": 2020,
+      "citations": 24
+    },
+    {
+      "year": 2021,
+      "citations": 16
+    },
+    {
+      "year": 2022,
+      "citations": 54
+    },
+    {
+      "year": 2023,
+      "citations": 78
+    },
+    {
+      "year": 2024,
+      "citations": 69
+    },
+    {
+      "year": 2025,
+      "citations": 115
+    },
+    {
+      "year": 2026,
+      "citations": 109
+    }
+  ]
+}

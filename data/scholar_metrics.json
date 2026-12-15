@@ -1,10 +1,11 @@
 {
-  "citations": 1232,
-  "hIndex": 15,
+  "citations": 1245,
+  "hIndex": 16,
   "i10Index": 25,
-  "lastSuccessfulUpdate": "2026-10-26T17:36:08+08:00",
-  "source": "Google Scholar",
+  "lastSuccessfulUpdate": "2026-12-14T20:20:31.191040Z",
+  "source": "Google Scholar via SerpAPI",
   "profileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
-  "status": "update skipped; previous valid values retained",
-  "lastAttempt": "2026-12-15T04:20:29+08:00"
+  "status": "success",
+  "lastAttempt": "2026-12-14T20:20:31.191040Z",
+  "profileId": "ZYbNQb8AAAAJ"
 }

@@ -36,14 +36,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r scripts/requirements.txt
 
-      - name: Update Scholar metrics
+      - name: Update per-publication Scholar citations
         run: python scripts/update_scholar.py
 
-      - name: Update Google Scholar profile citation history
+      - name: Update Scholar profile snapshot and homepage metrics
+        id: scholar_profile
         continue-on-error: true
         env:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
         run: python scripts/update_google_scholar_citation_history.py
+
+      - name: Report retained Scholar profile snapshot
+        if: steps.scholar_profile.outcome == 'failure'
+        run: |
+          echo "::warning::Google Scholar profile not updated. Previous citations, h-index, i10-index and successful-update date were retained."
+          echo "### Google Scholar profile" >> "$GITHUB_STEP_SUMMARY"
+          echo "Not updated: the SerpAPI request or snapshot validation failed. All previous profile metrics and their date were retained." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Update OpenAlex publication metrics
         id: openalex_metrics
@@ -173,7 +181,7 @@ jobs:
             data/openalex_publication_metrics.json \
             data/openalex_citation_history.json \
             data/site_meta.json \
-            publications.html publications patents.html patents \
+            '*.html' publications patents news \
             robots.txt sitemap.xml llms.txt
 
           if git diff --cached --quiet; then

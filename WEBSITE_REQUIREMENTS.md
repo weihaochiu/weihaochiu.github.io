@@ -30,6 +30,23 @@
 
 Verified collection files in `data/` remain authoritative. Do not replace them with inferred or generated content.
 
+## Google Scholar profile snapshots
+
+- Use the existing successful SerpAPI author request for `ZYbNQb8AAAAJ` to update both annual history and homepage profile metrics. Keep its request count and API key unchanged. Map `totalCitations` to `citations`, and copy `hIndex`, `i10Index`, source, profile information and `lastSuccessfulUpdate` from the same validated snapshot.
+- Validate the returned author ID, saved profile ID and URL, Scholar source, all three nonnegative integer metrics, annual history and timezone-aware success timestamp before writing. Reject older snapshots and conflicting values with an equal timestamp. On request or validation failure, retain all previous successful metrics and their date, and report that the profile was not updated in Actions warnings and the job summary.
+- The offline repair test uses the 7 December 2026 snapshot with 1,246 citations, h-index 16, i10-index 25 and `2026-12-07T14:35:16.676157Z`. The footer displays `7 December 2026` in Asia/Taipei for that fixture. A repair preserves the original success time and must never replace a newer snapshot.
+- Keep direct HTML scraping limited to per-publication Scholar citations and links. It must not replace homepage profile metrics. Keep OpenAlex metrics separate. Both scheduled and diagnostic history workflows must retain the synchronized Scholar JSON files.
+- Render the homepage's three Scholar values and footer date as one validated group. Incomplete, invalid, older or conflicting data must leave the displayed group intact. Test snapshot acceptance, rejection and rendering locally without external API requests.
+
+## 首頁與共用頁尾的靜態數字（2026-12-15）
+
+- 首頁的成果總數、專利家族數、兩處獎項數及四個來源的研究指標，都由站內 JSON 產生。About 的獎項數、Publications 的分類數和 Patents 的文件、家族、核准及公開申請件數也要能在 JavaScript 載入前讀取。篩選和即時更新沿用現有 JavaScript。
+- 核心期刊年度表與圖表使用相同的 `analytics.coreJournalCount` 條件。年份涵蓋首篇到末篇，中間沒有論文的年份顯示 0。圖表無法載入時，訪客可直接讀表。圖表載入後，表格仍供螢幕閱讀器使用。
+- Google Scholar 和 OpenAlex 各用自己的作者資料。Crossref 的引用總數、h-index 和 i10-index 只計入已驗證的逐篇引用數。Mendeley 顯示各篇讀者數的合計，同一人閱讀多篇會重複計入。
+- 頁尾版本與網站日期取自 `site_meta.json`。Scholar 日期取自 `scholar_metrics.json` 的 `lastSuccessfulUpdate`，以台北時間顯示。略過更新時保留前次成功的數字和日期。資料讀取失敗時保留已產生的值。
+- 業界年資只計 Neo Solar Power 和 United Renewable Energy 的任職期間。首頁顯示完整年數加上「+」和起訖年月，About 使用同一筆期間。2012 年 11 月到 2021 年 2 月顯示為「8+」與「Nov 2012 – Feb 2021」，不計入大學研究工作。
+- 人工推送相關資料時，SEO 工作流程應重新建置。排程更新資料時也要同步產生 HTML，或明確啟動 SEO 工作流程。測試須直接核對已存的 HTML 與來源資料，數字或日期不符時失敗。
+
 ## Publication metric sorting — 1 December 2026
 
 - Publications in the main navigation opens four category pages: International Journal Publications, Chinese Journal Publications, Conference Publications and Theses & Dissertations. Show a separate Other or Unclassified category when it has records. Each category ranks only its own records.

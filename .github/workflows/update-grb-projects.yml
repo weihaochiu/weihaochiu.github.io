@@ -30,6 +30,9 @@ jobs:
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -83,6 +86,7 @@ jobs:
           python -m json.tool data/grb_project_sources.json >/dev/null
           python -m json.tool data/grb_projects_snapshot.json >/dev/null
           python -m json.tool data/grb_projects_pending.json >/dev/null
+          python scripts/build_site_metrics.py
           git diff --check
       - name: Commit GRB updates
         run: |
@@ -92,6 +96,7 @@ jobs:
             assets/js/app.js \
             assets/css/styles.css \
             data/projects.json \
+            ':(glob)*.html' 'news/*.html' 'publications/*/index.html' \
             data/grb_project_sources.json \
             data/site_meta.json \
             data/grb_projects_snapshot.json \

@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Best-effort Google Scholar updater; never replaces valid values with failed or implausible data."""
+"""Update per-publication Scholar citations, or repair profile metrics from a saved snapshot."""
 from pathlib import Path
+import argparse
 import html
 import json
 import re
 import sys
 import time
-from datetime import datetime
 from urllib.parse import urljoin, urlparse, urlunparse
-from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
 
 from publication_scope import is_research_publication
+from update_google_scholar_citation_history import sync_profile_metrics
 
 ROOT = Path(__file__).resolve().parents[1]
 METRICS = ROOT / 'data/scholar_metrics.json'
@@ -92,8 +92,17 @@ def write_publications(publications):
     PUBS.write_text(json.dumps(publications, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
-def main():
-    old = json.loads(METRICS.read_text(encoding='utf-8'))
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--sync-profile-from-history', action='store_true',
+                        help='Synchronize homepage metrics from the validated saved history without network requests.')
+    args = parser.parse_args(argv)
+    if args.sync_profile_from_history:
+        changed = sync_profile_metrics(ROOT / 'data/google_scholar_citation_history.json', METRICS)
+        print('Scholar homepage metrics synchronized from the saved snapshot.' if changed
+              else 'Scholar homepage metrics already match the saved snapshot; not updated.')
+        return
+
     publications = json.loads(PUBS.read_text(encoding='utf-8'))
     repaired = repair_existing_links(publications)
     if repaired:
@@ -101,26 +110,6 @@ def main():
 
     try:
         soup = BeautifulSoup(fetch_html(), 'html.parser')
-        cells = soup.select('#gsc_rsb_st td.gsc_rsb_std')
-        values = [int(cell.get_text(strip=True).replace(',', '')) for cell in cells]
-        if len(values) < 5:
-            raise RuntimeError('Metric table incomplete')
-
-        citations, h_index, i10_index = values[0], values[2], values[4]
-        if citations < int(old.get('citations', 0)) * 0.9:
-            raise RuntimeError('Suspicious total-citation decrease')
-
-        now = datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds')
-        new = {
-            **old,
-            'citations': citations,
-            'hIndex': h_index,
-            'i10Index': i10_index,
-            'lastSuccessfulUpdate': now,
-            'lastAttempt': now,
-            'status': 'success',
-        }
-
         indexed = {
             norm(publication.get('title', '')): publication
             for publication in publications
@@ -163,15 +152,10 @@ def main():
                 match['scholarLinkVerified'] = True
 
         repair_existing_links(publications)
-        METRICS.write_text(json.dumps(new, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         write_publications(publications)
-        print(f'Updated profile: citations={citations}, h={h_index}, i10={i10_index}; matched publications={updated}; repaired links={repaired}')
+        print(f'Updated per-publication Scholar citations: matched publications={updated}; repaired links={repaired}')
     except Exception as exc:
-        attempted = datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds')
-        old['lastAttempt'] = attempted
-        old['status'] = 'update skipped; previous valid values retained'
-        METRICS.write_text(json.dumps(old, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        print(f'Scholar update skipped; previous valid values preserved: {exc}', file=sys.stderr)
+        print(f'Per-publication Scholar update skipped; previous citations retained: {exc}', file=sys.stderr)
         sys.exit(0)
 
 

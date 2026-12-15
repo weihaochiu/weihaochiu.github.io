@@ -207,6 +207,37 @@ function setNavigation(){
   if(menu)menu.classList.toggle('is-current', /\/publications(?:\.html|\/)/.test(pathname));
 }
 
+let renderedScholarSnapshot=null;
+function applyScholarMetrics(snapshot){
+  const fields=['citations','hIndex','i10Index'];
+  if(!snapshot||!fields.every(key=>Number.isSafeInteger(snapshot[key])&&snapshot[key]>=0))return false;
+  if(!['Google Scholar','Google Scholar via SerpAPI'].includes(snapshot.source))return false;
+  const profileId='ZYbNQb8AAAAJ';
+  try{
+    const url=new URL(snapshot.profileUrl);
+    if(url.protocol!=='https:'||url.hostname!=='scholar.google.com'||url.pathname!=='/citations'||
+      url.searchParams.getAll('user').length!==1||url.searchParams.get('user')!==profileId||
+      (snapshot.profileId!==undefined&&snapshot.profileId!==profileId))return false;
+  }catch{return false;}
+  const timestamp=snapshot.lastSuccessfulUpdate;
+  if(typeof timestamp!=='string'||!timestamp.includes('T')||!/(Z|[+-]\d{2}:\d{2})$/.test(timestamp)||
+    Number.isNaN(new Date(timestamp).valueOf()))return false;
+  const parts=timestamp.slice(0,10).split('-').map(Number);
+  const calendar=new Date(Date.UTC(parts[0],parts[1]-1,parts[2]));
+  if(calendar.getUTCFullYear()!==parts[0]||calendar.getUTCMonth()!==parts[1]-1||calendar.getUTCDate()!==parts[2])return false;
+  const time=new Date(timestamp).valueOf();
+  if(time>Date.now()+300000)return false;
+  if(renderedScholarSnapshot&&(time<renderedScholarSnapshot.time||
+    (time===renderedScholarSnapshot.time&&fields.some(key=>snapshot[key]!==renderedScholarSnapshot[key]))))return false;
+  // Validate the whole snapshot before changing any metric or its shared date.
+  $$('[data-scholar-citations]').forEach(e=>e.textContent=snapshot.citations.toLocaleString('en-US'));
+  $$('[data-scholar-h]').forEach(e=>e.textContent=snapshot.hIndex);
+  $$('[data-scholar-i10]').forEach(e=>e.textContent=snapshot.i10Index);
+  $$('[data-scholar-updated]').forEach(e=>e.textContent=formatDate(timestamp));
+  renderedScholarSnapshot={time,...Object.fromEntries(fields.map(key=>[key,snapshot[key]]))};
+  return true;
+}
+
 async function initMeta(){
   const [m,s,md,cr]=await Promise.all([
     loadData('site_meta').catch(()=>({})),
@@ -214,12 +245,11 @@ async function initMeta(){
     loadData('mendeley_metrics').catch(()=>({})),
     loadData('crossref_publication_metrics').catch(()=>({}))
   ]);
-  $$('[data-site-updated]').forEach(e=>e.textContent=formatDate(m.lastUpdated));
-  $$('[data-site-version]').forEach(e=>e.textContent=m.version||'v20');
-  $$('[data-scholar-updated]').forEach(e=>e.textContent=formatDate(s.lastSuccessfulUpdate));
-  if(s.citations!==undefined&&s.citations!==null)$$('[data-scholar-citations]').forEach(e=>e.textContent=Number(s.citations).toLocaleString());
-  if(s.hIndex!==undefined&&s.hIndex!==null)$$('[data-scholar-h]').forEach(e=>e.textContent=s.hIndex);
-  if(s.i10Index!==undefined&&s.i10Index!==null)$$('[data-scholar-i10]').forEach(e=>e.textContent=s.i10Index);
+  if(m?.version && m.lastUpdated && !Number.isNaN(Date.parse(m.lastUpdated))){
+    $$('[data-site-updated]').forEach(e=>e.textContent=formatDate(m.lastUpdated));
+    $$('[data-site-version]').forEach(e=>e.textContent=m.version);
+  }
+  applyScholarMetrics(s);
   if(md.totalReaders!==undefined&&md.totalReaders!==null){
     $$('[data-mendeley-readers]').forEach(e=>e.textContent=Number(md.totalReaders).toLocaleString());
   }
@@ -244,7 +274,7 @@ async function initOutputCounts(){
   const names=['publications','patents','projects','awards'];
   const [rows,families]=await Promise.all([
     Promise.all(names.map(name=>loadData(name).catch(()=>null))),
-    loadData('patent_families').catch(()=>[])
+    loadData('patent_families').catch(()=>null)
   ]);
   rows.forEach((records,index)=>{
     if(!Array.isArray(records))return;

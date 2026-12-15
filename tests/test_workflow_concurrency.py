@@ -14,6 +14,7 @@ class WorkflowConcurrencyTests(unittest.TestCase):
             "update-grb-projects.yml", "update-openalex-stats.yml",
             "update-patent-metadata.yml", "update-publication-authorships.yml",
             "update-scholar.yml", "update-unpaywall.yml",
+            "update-citation-histories.yml", "update-mendeley.yml",
         }
         participants = set()
         for path in WORKFLOWS.glob("*.yml"):
