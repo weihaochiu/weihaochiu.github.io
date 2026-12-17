@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 41,
   "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-16T13:31:38Z",
+  "lastSuccessfulUpdate": "2026-12-17T08:31:18Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -118,8 +118,8 @@
       "openAlexId": "W4415028078",
       "url": "https://openalex.org/W4415028078",
       "citationCount": 2,
-      "fwci": 0.3239,
-      "citationPercentile": 0.41215742,
+      "fwci": 0.3202,
+      "citationPercentile": 0.40905344,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
@@ -365,11 +365,11 @@
       "openAlexId": "W2149766360",
       "url": "https://openalex.org/W2149766360",
       "citationCount": 15,
-      "fwci": 1.1245,
-      "citationPercentile": 0.7489948,
+      "fwci": 1.1261,
+      "citationPercentile": 0.74931926,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1016/j.jpowsour.2012.05.079": {
       "status": "verified",
@@ -378,11 +378,11 @@
       "openAlexId": "W2026340393",
       "url": "https://openalex.org/W2026340393",
       "citationCount": 18,
-      "fwci": 0.5892,
-      "citationPercentile": 0.67226709,
+      "fwci": 0.5859,
+      "citationPercentile": 0.6703341,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-09T08:50:49.936800"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1016/j.jpowsour.2011.06.049": {
       "status": "verified",
@@ -391,11 +391,11 @@
       "openAlexId": "W1970095316",
       "url": "https://openalex.org/W1970095316",
       "citationCount": 42,
-      "fwci": 1.9394,
-      "citationPercentile": 0.84648195,
+      "fwci": 1.9236,
+      "citationPercentile": 0.84509484,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-24T14:10:38.155754"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1016/j.jpowsour.2010.12.063": {
       "status": "verified",
@@ -404,11 +404,11 @@
       "openAlexId": "W2053567920",
       "url": "https://openalex.org/W2053567920",
       "citationCount": 82,
-      "fwci": 2.7479,
-      "citationPercentile": 0.89179539,
+      "fwci": 2.7351,
+      "citationPercentile": 0.89115012,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-30T10:53:49.223530"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1039/c0jm04099a": {
       "status": "verified",
@@ -430,11 +430,11 @@
       "openAlexId": "W2088552273",
       "url": "https://openalex.org/W2088552273",
       "citationCount": 40,
-      "fwci": 1.5909,
-      "citationPercentile": 0.81825476,
+      "fwci": 1.5835,
+      "citationPercentile": 0.81684031,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-25T09:40:18.809321"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1016/j.tsf.2009.11.058": {
       "status": "verified",
@@ -443,11 +443,11 @@
       "openAlexId": "W2055510369",
       "url": "https://openalex.org/W2055510369",
       "citationCount": 97,
-      "fwci": 3.6445,
-      "citationPercentile": 0.92555256,
+      "fwci": 3.6227,
+      "citationPercentile": 0.92466179,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-11-29T10:15:13.290424"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1016/j.solmat.2009.07.017": {
       "status": "verified",
@@ -469,11 +469,11 @@
       "openAlexId": "W2145010429",
       "url": "https://openalex.org/W2145010429",
       "citationCount": 86,
-      "fwci": 5.4774,
-      "citationPercentile": 0.95937544,
+      "fwci": 5.434,
+      "citationPercentile": 0.95917587,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-04T08:57:22.847569"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.1021/jp805239k": {
       "status": "verified",
@@ -495,11 +495,11 @@
       "openAlexId": "W2022329244",
       "url": "https://openalex.org/W2022329244",
       "citationCount": 7,
-      "fwci": 0.2726,
-      "citationPercentile": 0.58225493,
+      "fwci": 0.2727,
+      "citationPercentile": 0.58241834,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-11-16T12:05:36.265796"
+      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
     },
     "10.29803/ce.202108_68(4).0006": {
       "status": "not_found",
