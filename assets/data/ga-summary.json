@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T07:19:14Z",
+  "generatedAt": "2026-12-18T06:37:33Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 516,
-    "activeUsers": 220,
-    "sessions": 269,
-    "engagementRate": 0.26022304832713755
+    "pageViews": 517,
+    "activeUsers": 221,
+    "sessions": 270,
+    "engagementRate": 0.24814814814814815
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 449,
-      "activeUsers": 157
+      "pageViews": 455,
+      "activeUsers": 163
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 141,
-      "activeUsers": 123
+      "pageViews": 142,
+      "activeUsers": 124
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
@@ -105,14 +105,14 @@
       "activeUsers": 3
     },
     {
-      "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
-      "path": "/news/nstc-2025-energy-research-meeting.html",
-      "pageViews": 9,
-      "activeUsers": 4
-    },
-    {
       "title": "Chinese Journal Publications | Wei-Hao Chiu",
       "path": "/publications/chinese-journals/",
+      "pageViews": 10,
+      "activeUsers": 5
+    },
+    {
+      "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
+      "path": "/news/nstc-2025-energy-research-meeting.html",
       "pageViews": 9,
       "activeUsers": 4
     },
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 252,
-      "activeUsers": 212
+      "sessions": 253,
+      "activeUsers": 213
     },
     {
       "channel": "Referral",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 252,
-      "activeUsers": 212
+      "sessions": 253,
+      "activeUsers": 213
     },
     {
       "source": "l.meta.ai",
@@ -204,13 +204,13 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 63,
-      "pageViews": 65
+      "activeUsers": 65,
+      "pageViews": 67
     },
     {
       "country": "China",
-      "activeUsers": 28,
-      "pageViews": 28
+      "activeUsers": 26,
+      "pageViews": 26
     },
     {
       "country": "Brazil",
@@ -219,8 +219,8 @@
     },
     {
       "country": "Taiwan",
-      "activeUsers": 15,
-      "pageViews": 300
+      "activeUsers": 14,
+      "pageViews": 299
     },
     {
       "country": "India",
@@ -238,13 +238,13 @@
       "pageViews": 7
     },
     {
-      "country": "Mexico",
+      "country": "France",
       "activeUsers": 6,
-      "pageViews": 6
+      "pageViews": 7
     },
     {
-      "country": "France",
-      "activeUsers": 5,
+      "country": "Mexico",
+      "activeUsers": 6,
       "pageViews": 6
     },
     {
@@ -260,12 +260,7 @@
     {
       "country": "Germany",
       "activeUsers": 4,
-      "pageViews": 3
-    },
-    {
-      "country": "Japan",
-      "activeUsers": 4,
-      "pageViews": 5
+      "pageViews": 4
     },
     {
       "country": "Romania",
@@ -273,7 +268,12 @@
       "pageViews": 4
     },
     {
-      "country": "Singapore",
+      "country": "Thailand",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
+      "country": "Türkiye",
       "activeUsers": 4,
       "pageViews": 4
     }
@@ -285,7 +285,7 @@
     },
     {
       "device": "mobile",
-      "activeUsers": 6
+      "activeUsers": 7
     }
   ],
   "academicEvents": [
