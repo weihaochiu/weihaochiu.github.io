@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:13:56Z",
+  "generatedAt": "2026-12-20T06:22:46Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 551,
-    "activeUsers": 224,
-    "sessions": 275,
-    "engagementRate": 0.2545454545454545
+    "pageViews": 558,
+    "activeUsers": 231,
+    "sessions": 282,
+    "engagementRate": 0.24468085106382978
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 497,
-      "activeUsers": 174
+      "pageViews": 507,
+      "activeUsers": 184
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 155,
-      "activeUsers": 130
+      "pageViews": 156,
+      "activeUsers": 131
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
@@ -107,14 +107,14 @@
     {
       "title": "Chinese Journal Publications | Wei-Hao Chiu",
       "path": "/publications/chinese-journals/",
-      "pageViews": 10,
-      "activeUsers": 5
+      "pageViews": 11,
+      "activeUsers": 6
     },
     {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
       "path": "/news/nstc-2025-energy-research-meeting.html",
-      "pageViews": 9,
-      "activeUsers": 4
+      "pageViews": 10,
+      "activeUsers": 5
     },
     {
       "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 258,
-      "activeUsers": 216
+      "sessions": 265,
+      "activeUsers": 223
     },
     {
       "channel": "Referral",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 258,
-      "activeUsers": 216
+      "sessions": 265,
+      "activeUsers": 223
     },
     {
       "source": "l.meta.ai",
@@ -204,8 +204,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 72,
-      "pageViews": 74
+      "activeUsers": 75,
+      "pageViews": 77
     },
     {
       "country": "China",
@@ -214,13 +214,13 @@
     },
     {
       "country": "Brazil",
-      "activeUsers": 15,
-      "pageViews": 15
+      "activeUsers": 16,
+      "pageViews": 16
     },
     {
       "country": "Taiwan",
-      "activeUsers": 14,
-      "pageViews": 330
+      "activeUsers": 13,
+      "pageViews": 329
     },
     {
       "country": "India",
@@ -228,14 +228,14 @@
       "pageViews": 16
     },
     {
-      "country": "Hong Kong",
-      "activeUsers": 9,
+      "country": "United Kingdom",
+      "activeUsers": 10,
       "pageViews": 9
     },
     {
-      "country": "United Kingdom",
+      "country": "Hong Kong",
       "activeUsers": 9,
-      "pageViews": 8
+      "pageViews": 9
     },
     {
       "country": "France",
@@ -244,18 +244,13 @@
     },
     {
       "country": "Indonesia",
-      "activeUsers": 5,
-      "pageViews": 5
+      "activeUsers": 6,
+      "pageViews": 6
     },
     {
       "country": "Mexico",
       "activeUsers": 5,
       "pageViews": 5
-    },
-    {
-      "country": "Colombia",
-      "activeUsers": 4,
-      "pageViews": 4
     },
     {
       "country": "Germany",
@@ -264,6 +259,11 @@
     },
     {
       "country": "Canada",
+      "activeUsers": 3,
+      "pageViews": 3
+    },
+    {
+      "country": "Colombia",
       "activeUsers": 3,
       "pageViews": 3
     },
@@ -281,11 +281,11 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 217
+      "activeUsers": 225
     },
     {
       "device": "mobile",
-      "activeUsers": 7
+      "activeUsers": 6
     }
   ],
   "academicEvents": [
