@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T06:22:46Z",
+  "generatedAt": "2026-12-21T07:17:02Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 558,
-    "activeUsers": 231,
-    "sessions": 282,
-    "engagementRate": 0.24468085106382978
+    "pageViews": 579,
+    "activeUsers": 239,
+    "sessions": 292,
+    "engagementRate": 0.24315068493150685
   },
   "monthlyTrend": [
     {
@@ -39,27 +39,27 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 507,
-      "activeUsers": 184
+      "pageViews": 529,
+      "activeUsers": 193
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 156,
-      "activeUsers": 131
+      "pageViews": 162,
+      "activeUsers": 136
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 54,
+      "pageViews": 56,
       "activeUsers": 9
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 39,
+      "pageViews": 40,
       "activeUsers": 14
     },
     {
@@ -77,13 +77,13 @@
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/index.html",
-      "pageViews": 22,
+      "pageViews": 23,
       "activeUsers": 4
     },
     {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
-      "pageViews": 17,
+      "pageViews": 18,
       "activeUsers": 7
     },
     {
@@ -125,7 +125,7 @@
     {
       "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
       "path": "/publications/10-1016-j-cej-2026-183177.html",
-      "pageViews": 8,
+      "pageViews": 9,
       "activeUsers": 4
     },
     {
@@ -138,12 +138,12 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 265,
-      "activeUsers": 223
+      "sessions": 273,
+      "activeUsers": 231
     },
     {
       "channel": "Referral",
-      "sessions": 11,
+      "sessions": 13,
       "activeUsers": 3
     },
     {
@@ -155,19 +155,24 @@
       "channel": "AI Assistant",
       "sessions": 2,
       "activeUsers": 2
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 1,
+      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 265,
-      "activeUsers": 223
+      "sessions": 273,
+      "activeUsers": 231
     },
     {
       "source": "l.meta.ai",
       "medium": "referral",
-      "sessions": 9,
+      "sessions": 10,
       "activeUsers": 1
     },
     {
@@ -181,6 +186,18 @@
       "medium": "ai-assistant",
       "sessions": 2,
       "activeUsers": 2
+    },
+    {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 1,
+      "activeUsers": 1
+    },
+    {
+      "source": "cgu.edu.tw",
+      "medium": "referral",
+      "sessions": 1,
+      "activeUsers": 1
     },
     {
       "source": "cn.bing.com",
@@ -204,8 +221,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 75,
-      "pageViews": 77
+      "activeUsers": 80,
+      "pageViews": 82
     },
     {
       "country": "China",
@@ -220,17 +237,17 @@
     {
       "country": "Taiwan",
       "activeUsers": 13,
-      "pageViews": 329
+      "pageViews": 342
+    },
+    {
+      "country": "United Kingdom",
+      "activeUsers": 12,
+      "pageViews": 11
     },
     {
       "country": "India",
       "activeUsers": 11,
       "pageViews": 16
-    },
-    {
-      "country": "United Kingdom",
-      "activeUsers": 10,
-      "pageViews": 9
     },
     {
       "country": "Hong Kong",
@@ -281,7 +298,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 225
+      "activeUsers": 233
     },
     {
       "device": "mobile",
