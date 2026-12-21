@@ -3,9 +3,9 @@
   "source": "OpenAlex Works API",
   "status": "success",
   "publicationCount": 43,
-  "verifiedCount": 41,
-  "notFoundCount": 2,
-  "lastSuccessfulUpdate": "2026-12-21T09:02:21Z",
+  "verifiedCount": 43,
+  "notFoundCount": 0,
+  "lastSuccessfulUpdate": "2026-12-21T11:28:41Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -131,11 +131,11 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3164,
-      "citationPercentile": 0.40510847,
+      "fwci": 0.3159,
+      "citationPercentile": 0.40505695,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
+      "openAlexUpdatedDate": "2026-12-21T08:40:32.006807"
     },
     "10.1002/advs.202410666": {
       "status": "verified",
@@ -481,12 +481,12 @@
       "title": "Formation of Branched ZnO Nanowires from Solvothermal Method and Dye-Sensitized Solar Cells Applications",
       "openAlexId": "W2055166593",
       "url": "https://openalex.org/W2055166593",
-      "citationCount": 292,
-      "fwci": 11.4211,
-      "citationPercentile": 0.98991958,
+      "citationCount": 293,
+      "fwci": 11.3981,
+      "citationPercentile": 0.98980487,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-11T08:11:17.765722"
+      "openAlexUpdatedDate": "2026-12-21T08:40:32.006807"
     },
     "10.1016/j.optcom.2004.10.003": {
       "status": "verified",
@@ -502,12 +502,30 @@
       "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
     },
     "10.29803/ce.202108_68(4).0006": {
-      "status": "not_found",
-      "doi": "10.29803/ce.202108_68(4).0006"
+      "status": "verified",
+      "doi": "10.29803/ce.202108_68(4).0006",
+      "title": "鈣鈦礦太陽能模組技術現況與展望",
+      "openAlexId": "W7253582885",
+      "url": "https://openalex.org/W7253582885",
+      "citationCount": 0,
+      "fwci": 0.0,
+      "citationPercentile": 0.0,
+      "isTop1Percent": false,
+      "isTop10Percent": false,
+      "openAlexUpdatedDate": "2026-12-21T08:40:32.006807"
     },
     "10.29803/ce.202402_71(1).0002": {
-      "status": "not_found",
-      "doi": "10.29803/ce.202402_71(1).0002"
+      "status": "verified",
+      "doi": "10.29803/ce.202402_71(1).0002",
+      "title": "鈣鈦礦太陽能電池於太空應用的研究與展望",
+      "openAlexId": "W7253561887",
+      "url": "https://openalex.org/W7253561887",
+      "citationCount": 0,
+      "fwci": 0.0,
+      "citationPercentile": 0.0,
+      "isTop1Percent": false,
+      "isTop10Percent": false,
+      "openAlexUpdatedDate": "2026-12-21T08:40:32.006807"
     },
     "10.1557/proc-1121-n14-01": {
       "status": "verified",

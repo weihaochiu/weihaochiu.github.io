@@ -4,8 +4,8 @@
   "status": "success",
   "profileId": "ZYbNQb8AAAAJ",
   "profileUrl": "https://scholar.google.com/citations?user=ZYbNQb8AAAAJ&hl=en",
-  "lastSuccessfulUpdate": "2026-12-15T09:43:35.948902Z",
-  "totalCitations": 1247,
+  "lastSuccessfulUpdate": "2026-12-21T11:28:24.292576Z",
+  "totalCitations": 1250,
   "hIndex": 16,
   "i10Index": 25,
   "citationsByYear": [
@@ -35,11 +35,11 @@
     },
     {
       "year": 2014,
-      "citations": 120
+      "citations": 119
     },
     {
       "year": 2015,
-      "citations": 99
+      "citations": 100
     },
     {
       "year": 2016,
@@ -67,11 +67,11 @@
     },
     {
       "year": 2022,
-      "citations": 54
+      "citations": 56
     },
     {
       "year": 2023,
-      "citations": 78
+      "citations": 76
     },
     {
       "year": 2024,
@@ -83,7 +83,7 @@
     },
     {
       "year": 2026,
-      "citations": 113
+      "citations": 115
     }
   ]
 }

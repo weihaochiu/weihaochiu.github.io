@@ -2,12 +2,12 @@
   "schemaVersion": 3,
   "source": "OpenAlex Works API",
   "status": "partial",
-  "lastSuccessfulUpdate": "2026-12-15T09:44:34.111680Z",
-  "workCount": 41,
+  "lastSuccessfulUpdate": "2026-12-21T11:29:06.319914Z",
+  "workCount": 43,
   "missingPublicationYearCount": 0,
-  "totalCitationsFromPublicationMetrics": 1104,
-  "rawTotalCitationsFromHistory": 1089,
-  "totalCitationsIncludedInAnnualChart": 1084,
+  "totalCitationsFromPublicationMetrics": 1109,
+  "rawTotalCitationsFromHistory": 1094,
+  "totalCitationsIncludedInAnnualChart": 1089,
   "rawValidationDifference": -15,
   "unassignedCitationCount": 15,
   "excludedInvalidCitationCount": 5,
@@ -64,7 +64,7 @@
     },
     {
       "year": 2010,
-      "citations": 37
+      "citations": 38
     },
     {
       "year": 2011,
@@ -80,7 +80,7 @@
     },
     {
       "year": 2014,
-      "citations": 100
+      "citations": 101
     },
     {
       "year": 2015,
@@ -128,7 +128,7 @@
     },
     {
       "year": 2026,
-      "citations": 99
+      "citations": 102
     },
     {
       "year": 2027,
@@ -749,7 +749,7 @@
           "openAlexId": "W2155910557",
           "doi": "10.1111/php.12399",
           "doiUrl": "https://doi.org/10.1111/php.12399",
-          "title": "Improved Efficiency and Stability of Flexible Dye Sensitized Solar Cells on ITO / PEN Substrates Using an Ionic Liquid Electrolyte",
+          "title": "Improved Efficiency and Stability of Flexible Dye Sensitized Solar Cells on ITO/PEN Substrates Using an Ionic Liquid Electrolyte",
           "authors": [
             "Yu Han",
             "Jennifer M. Pringle",
@@ -1631,7 +1631,7 @@
       "doi": "10.1016/j.solmat.2009.07.017",
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "publicationYear": 2009,
-      "currentCitationCount": 43,
+      "currentCitationCount": 44,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W2053005710",
       "citationsByYear": [
         {
@@ -1640,7 +1640,7 @@
         },
         {
           "year": 2010,
-          "citations": 4
+          "citations": 5
         },
         {
           "year": 2011,
@@ -1698,7 +1698,7 @@
         },
         {
           "year": 2010,
-          "citations": 4
+          "citations": 5
         },
         {
           "year": 2011,
@@ -1749,12 +1749,12 @@
           "citations": 1
         }
       ],
-      "historyTotal": 43,
-      "rawHistoryTotal": 43,
+      "historyTotal": 44,
+      "rawHistoryTotal": 44,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 43,
+      "citingWorkCount": 44,
       "citingArticlesWithDoiCount": 41,
       "citingArticlesWithDoi": [
         {
@@ -1790,7 +1790,7 @@
             "V. V. S. Murty",
             "Parasharam Maruti Shirage"
           ],
-          "journal": "Journal of Photochemistry and Photobiology C Photochemistry Reviews",
+          "journal": "Journal of Photochemistry and Photobiology C: Photochemistry Reviews",
           "publicationYear": 2023,
           "publicationDate": "2023-04-12",
           "volume": "55",
@@ -2235,7 +2235,7 @@
             "Federico Bella",
             "Roberta Maria Bongiovanni"
           ],
-          "journal": "Journal of Photochemistry and Photobiology C Photochemistry Reviews",
+          "journal": "Journal of Photochemistry and Photobiology C: Photochemistry Reviews",
           "publicationYear": 2013,
           "publicationDate": "2013-04-04",
           "volume": "16",
@@ -2290,7 +2290,7 @@
             "F. Hamdini",
             "Mohamed Trari"
           ],
-          "journal": "Journal of Photochemistry and Photobiology A Chemistry",
+          "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
           "publicationYear": 2012,
           "publicationDate": "2012-08-30",
           "volume": "248",
@@ -2480,7 +2480,7 @@
             "Keith Promislow",
             "Li Yang"
           ],
-          "journal": "Physica D Nonlinear Phenomena",
+          "journal": "Physica D: Nonlinear Phenomena",
           "publicationYear": 2010,
           "publicationDate": "2010-12-12",
           "volume": "240",
@@ -2800,7 +2800,7 @@
             "Zhenguo Huang",
             "John L. Zhou"
           ],
-          "journal": "Environmental Science Nano",
+          "journal": "Environmental Science: Nano",
           "publicationYear": 2023,
           "publicationDate": "2023-01-01",
           "volume": "10",
@@ -2971,7 +2971,7 @@
             "Andrew J. Pascall",
             "Nikola A. Dudukovic",
             "Marcus Andre Worsley",
-            "Joshua D. Kuntz",
+            "Joshua David Kuntz",
             "Eric B. Duoss",
             "Christopher M. Spadaccini"
           ],
@@ -4232,7 +4232,7 @@
       "doi": "10.1021/jp805239k",
       "title": "Formation of Branched ZnO Nanowires from Solvothermal Method and Dye-Sensitized Solar Cells Applications",
       "publicationYear": 2008,
-      "currentCitationCount": 292,
+      "currentCitationCount": 293,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W2055166593",
       "citationsByYear": [
         {
@@ -4257,7 +4257,7 @@
         },
         {
           "year": 2014,
-          "citations": 31
+          "citations": 32
         },
         {
           "year": 2015,
@@ -4335,7 +4335,7 @@
         },
         {
           "year": 2014,
-          "citations": 31
+          "citations": 32
         },
         {
           "year": 2015,
@@ -4386,8 +4386,8 @@
           "citations": 2
         }
       ],
-      "historyTotal": 285,
-      "rawHistoryTotal": 286,
+      "historyTotal": 286,
+      "rawHistoryTotal": 287,
       "excludedInvalidCitationCount": 1,
       "excludedInvalidCitations": [
         {
@@ -4398,8 +4398,8 @@
         }
       ],
       "unassignedCitationCount": 6,
-      "citingWorkCount": 286,
-      "citingArticlesWithDoiCount": 274,
+      "citingWorkCount": 287,
+      "citingArticlesWithDoiCount": 275,
       "citingArticlesWithDoi": [
         {
           "openAlexId": "W7213267293",
@@ -4509,7 +4509,7 @@
             "Muhammad Zubair Khan",
             "Mohsin Saleem",
             "Abdul Ghaffar",
-            "Muhammad M. Hussain",
+            "Muhammad Nasir Hussain",
             "Abdul Khaliq Jan",
             "Muhammad Humayun",
             "Martin Motola",
@@ -4640,7 +4640,7 @@
             "Komal Bachhav",
             "Arun S. Garde"
           ],
-          "journal": "Materials Today Proceedings",
+          "journal": "Materials Today: Proceedings",
           "publicationYear": 2023,
           "publicationDate": "2023-08-26",
           "volume": "103",
@@ -4906,7 +4906,7 @@
           "title": "Improved ionic solid/viologen hybrid electrochromic device using pre‐bleached Prussian‐blue electrode",
           "authors": [
             "Anjali Chaudhary",
-            "Devesh K. Pathak",
+            "Devesh Kumar Pathak",
             "Manushree Tanwar",
             "Suchita Kandpal",
             "Tanushree Ghosh",
@@ -4930,7 +4930,7 @@
             "Manale Battas",
             "Lahoucine Atourki",
             "Khalid Bouabid",
-            "A. Ihlal",
+            "Ahmed Ihlal",
             "Mohammed ABD-LEFDIL",
             "Mohammed Regragui"
           ],
@@ -4951,7 +4951,7 @@
             "Reddi Srihari Naidu",
             "Gowthaman Swaminathan"
           ],
-          "journal": "Materials Today Proceedings",
+          "journal": "Materials Today: Proceedings",
           "publicationYear": 2020,
           "publicationDate": "2020-12-26",
           "volume": "42",
@@ -5058,7 +5058,7 @@
             "Gerald Ensang Timuda",
             "Keiko Waki"
           ],
-          "journal": "Advances in Natural Sciences Nanoscience and Nanotechnology",
+          "journal": "Advances in Natural Sciences: Nanoscience and Nanotechnology",
           "publicationYear": 2020,
           "publicationDate": "2020-04-27",
           "volume": "11",
@@ -5234,7 +5234,7 @@
           "title": "Prussian Blue-Viologen Inorganic–Organic Hybrid Blend for Improved Electrochromic Performance",
           "authors": [
             "Anjali Chaudhary",
-            "Devesh K. Pathak",
+            "Devesh Kumar Pathak",
             "Manushree Tanwar",
             "Pankaj R. Sagdeo",
             "Rajesh Kumar"
@@ -5382,7 +5382,7 @@
             "Yogesh B. Waghadkar",
             "Manish Shinde",
             "Sunit Rane",
-            "Suresh Gosavi",
+            "Suresh W. Gosavi",
             "Chiaki Terashima",
             "Akira Fujishima",
             "Ratna Chauhan"
@@ -5705,7 +5705,7 @@
             "Sang Sub Kim",
             "Hyoun Woo Kim"
           ],
-          "journal": "Sensors and Actuators B Chemical",
+          "journal": "Sensors and Actuators B: Chemical",
           "publicationYear": 2017,
           "publicationDate": "2017-01-16",
           "volume": "244",
@@ -5725,7 +5725,7 @@
             "Wolfgang Peukert",
             "Gordon G. Wallace",
             "David L. Officer",
-            "Timothy Clark",
+            "Timothy B. Clark",
             "Rubén D. Costa",
             "Dirk Michael Guldi"
           ],
@@ -6181,7 +6181,7 @@
             "Yang‐Ming Lu",
             "Sheng‐Yuan Chu"
           ],
-          "journal": "Sensors and Actuators B Chemical",
+          "journal": "Sensors and Actuators B: Chemical",
           "publicationYear": 2015,
           "publicationDate": "2015-11-30",
           "volume": "225",
@@ -6285,7 +6285,7 @@
             "Hong-Yeon Cho",
             "Chongmu Lee"
           ],
-          "journal": "Sensors and Actuators B Chemical",
+          "journal": "Sensors and Actuators B: Chemical",
           "publicationYear": 2015,
           "publicationDate": "2015-05-20",
           "volume": "219",
@@ -6621,7 +6621,7 @@
           "publicationYear": 2014,
           "publicationDate": "2014-10-29",
           "volume": "",
-          "issue": "",
+          "issue": "35",
           "pages": "59-83",
           "type": "book-chapter"
         },
@@ -6704,7 +6704,7 @@
             "Lei Zhang",
             "Ze-Xian Nicholas Low",
             "Xinyi Zhang",
-            "Fanglin Chen",
+            "Fanglin Frank Chen",
             "Yi Feng",
             "Huanting Wang"
           ],
@@ -6758,7 +6758,7 @@
           "openAlexId": "W2050258088",
           "doi": "10.1002/asia.201402442",
           "doiUrl": "https://doi.org/10.1002/asia.201402442",
-          "title": "Electrochemically Controlled Growth of AuPt Alloy Nanowires and Nanodendrites",
+          "title": "Electrochemically Controlled Growth of Au–Pt Alloy Nanowires and Nanodendrites",
           "authors": [
             "Xiaojun Yi",
             "Gang Yu",
@@ -6791,7 +6791,7 @@
             "Dangsheng Xiong",
             "Ching‐Ping Wong"
           ],
-          "journal": "Materials Science and Engineering C",
+          "journal": "Materials Science and Engineering: C",
           "publicationYear": 2014,
           "publicationDate": "2014-07-10",
           "volume": "43",
@@ -7019,7 +7019,7 @@
             "Alagesan Subramanian",
             "Hong‐Wen Wang"
           ],
-          "journal": "Journal of Photochemistry and Photobiology A Chemistry",
+          "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
           "publicationYear": 2014,
           "publicationDate": "2014-01-31",
           "volume": "279",
@@ -7118,6 +7118,22 @@
           "volume": "2",
           "issue": "2",
           "pages": "54-62",
+          "type": "article"
+        },
+        {
+          "openAlexId": "W1891835440",
+          "doi": "10.6493/smartsci.2014.237",
+          "doiUrl": "https://doi.org/10.6493/smartsci.2014.237",
+          "title": "Review of the Multi-scale Nano-structure Approach to the Development of High Efficiency Solar Cells",
+          "authors": [
+            "Seung Hwan Ko"
+          ],
+          "journal": "Smart Science",
+          "publicationYear": 2014,
+          "publicationDate": "2014-01-01",
+          "volume": "",
+          "issue": "",
+          "pages": "1-9",
           "type": "article"
         },
         {
@@ -7306,7 +7322,7 @@
           "title": "Catalyst-Free Chemical Vapor Deposition for Synthesis of SiC Nanowires with Controlled Morphology",
           "authors": [
             "Jyoti Prakash",
-            "Sunil K. Ghosh",
+            "Sunil Kumar Ghosh",
             "Dakshinamoorthy Sathiyamoorthy"
           ],
           "journal": "Springer series in materials science",
@@ -7500,7 +7516,7 @@
             "Huajun Zhou",
             "Z. Ryan Tian"
           ],
-          "journal": "Progress in Natural Science Materials International",
+          "journal": "Progress in Natural Science: Materials International",
           "publicationYear": 2013,
           "publicationDate": "2013-06-01",
           "volume": "23",
@@ -7598,7 +7614,7 @@
             "Shuzhi Zhao",
             "Zhihao Yuan"
           ],
-          "journal": "Sensors and Actuators B Chemical",
+          "journal": "Sensors and Actuators B: Chemical",
           "publicationYear": 2013,
           "publicationDate": "2013-04-23",
           "volume": "184",
@@ -7680,7 +7696,7 @@
             "Gun-Joo Sun",
             "Sang Sub Kim"
           ],
-          "journal": "Sensors and Actuators B Chemical",
+          "journal": "Sensors and Actuators B: Chemical",
           "publicationYear": 2013,
           "publicationDate": "2013-02-13",
           "volume": "181",
@@ -8405,7 +8421,7 @@
             "Daeho Lee",
             "Koo Hyun Nam",
             "Jun‐Ho Choi",
-            "Won-Hwa Hong",
+            "Won‐Hwa Hong",
             "Dongjin Lee",
             "Costas P. Grigoropoulos",
             "Seung Hwan Ko"
@@ -8687,7 +8703,7 @@
             "Linyu Li",
             "Yue Shen",
             "Guizhi Wu",
-            "Feng Gu",
+            "Feng Long Gu",
             "Meng Cao",
             "Linjun Wang"
           ],
@@ -9024,7 +9040,7 @@
             "Daeho Lee",
             "Hyun Wook Kang",
             "Koo Hyun Nam",
-            "Joon Yeob Yeo",
+            "Junyeob Yeo",
             "Suk Joon Hong",
             "Costas P. Grigoropoulos",
             "Hyung Jin Sung"
@@ -9100,7 +9116,7 @@
           "title": "Help nanorods “stand” on microsubstrate to form hierarchical ZnO nanorod-nanosheet architectures",
           "authors": [
             "Jun Jiang",
-            "Feng Gu",
+            "Feng Long Gu",
             "Wei Shao",
             "Lili Gai",
             "Chunzhong Li",
@@ -9497,7 +9513,7 @@
             "Kwangsuk Park",
             "Christopher S. Dandeneau",
             "Xiaoyuan Zhou",
-            "Wannapong Triampo",
+            "Darapond Triampo",
             "Guozhong Cao"
           ],
           "journal": "Applied Physics Letters",
@@ -9579,7 +9595,7 @@
             "Hong-Li Wang",
             "Xi‐Wen Du"
           ],
-          "journal": "Materials Science and Engineering B",
+          "journal": "Materials Science and Engineering: B",
           "publicationYear": 2009,
           "publicationDate": "2009-11-28",
           "volume": "166",
@@ -10770,7 +10786,7 @@
           "title": "Preparation and characterization of poly(o‐anisidine) with the influence of surfactants on stainless steel by electrochemical polymerization as a counter electrode for dye‐sensitized solar cells",
           "authors": [
             "Chandrasekaran Menaka",
-            "P. Manisankar",
+            "Paramasivam Manisankar",
             "Stalin Thambusamy"
           ],
           "journal": "Journal of Applied Polymer Science",
@@ -10788,7 +10804,7 @@
           "title": "In situ electrochemical synthesis of a poly(o‐anisidine) counter electrode for a dye‐sensitized solar cell",
           "authors": [
             "Chandrasekaran Menaka",
-            "P. Manisankar",
+            "Paramasivam Manisankar",
             "Stalin Thambusamy"
           ],
           "journal": "Journal of Applied Polymer Science",
@@ -11466,7 +11482,7 @@
             "Jyongsik Jang",
             "Yung‐Eun Sung"
           ],
-          "journal": "Journal of Photochemistry and Photobiology A Chemistry",
+          "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
           "publicationYear": 2012,
           "publicationDate": "2012-07-11",
           "volume": "245",
@@ -12414,7 +12430,7 @@
           "doiUrl": "https://doi.org/10.13130/salvinelli-gabriele_phd2015-02-09",
           "title": "PROBING OXIDE HETEROSTRUCTURE INTERFACES THROUGH ANGLE RESOLVED AND RESONANT ELECTRON SPECTROSCOPIES",
           "authors": [
-            "G. Salvinelli"
+            "Gabriele Salvinelli"
           ],
           "journal": "Archivio Istituzionale della Ricerca (Universita Degli Studi Di Milano)",
           "publicationYear": 2015,
@@ -12468,9 +12484,9 @@
           "doiUrl": "https://doi.org/10.1021/am5072018",
           "title": "Stoichiometry Gradient, Cation Interdiffusion, and Band Alignment between a Nanosized TiO2 Blocking Layer and a Transparent Conductive Oxide in Dye-Sensitized Solar Cell Front Contacts",
           "authors": [
-            "G. Salvinelli",
+            "Gabriele Salvinelli",
             "Giovanni Drera",
-            "C. Baratto",
+            "Camilla Baratto",
             "Antonio Braga",
             "L. Sangaletti"
           ],
@@ -12934,8 +12950,8 @@
           "authors": [
             "Shruti A. Agarkar",
             "Vivek V. Dhas",
-            "Subas Muduli",
-            "Satishchandra Ogale"
+            "Subas Kumar Muduli",
+            "Satishchandra B. Ogale"
           ],
           "journal": "RSC Advances",
           "publicationYear": 2012,
@@ -13269,7 +13285,7 @@
             "Vicente de Oliveira Sousa Neto",
             "Gilberto Dantas Saraiva",
             "A.J. Ramiro de Castro",
-            "Paulo Freire",
+            "Paulo de Tarso Cavalcante Freire",
             "Ronaldo Ferreira do Nascimento"
           ],
           "journal": "Journal of Composites and Biodegradable Polymers",
@@ -13329,7 +13345,7 @@
           "authors": [
             "Joana Rodrigues",
             "Nebiha Ben Sedrine",
-            "M. R. Correia",
+            "Maria Rosário Correia",
             "T. Monteiro"
           ],
           "journal": "Materials Today Chemistry",
@@ -13714,7 +13730,7 @@
           "title": "Influence of processing parameters on chemically grown ZnO films with low cost Eosin-Y dye towards efficient dye sensitized solar cell",
           "authors": [
             "Prashant Kishor Baviskar",
-            "A. Ennaoui",
+            "Ahmed Ennaoui",
             "Babasaheb Raghunath Sankapal"
           ],
           "journal": "Solar Energy",
@@ -14177,7 +14193,10 @@
           "doiUrl": "https://doi.org/10.31031/rdms.2021.15.000859",
           "title": "The Influence of the Nanostructures on the Dye Adsorption in Dye Sensitized Solar Cell",
           "authors": [
-            "Paula Maria da Silva"
+            "Paula Maria da Silva",
+            "Marilene Morelli Serna",
+            "Eguiberto Galego",
+            "Rubens Nunes de Faria"
           ],
           "journal": "Research & Development in Material Science",
           "publicationYear": 2021,
@@ -14551,7 +14570,7 @@
             "Nadia Nehaoua",
             "Djamel Eddine Mekki"
           ],
-          "journal": "Research & Reviews Journal of Material Sciences",
+          "journal": "Research & Reviews: Journal of Material Sciences",
           "publicationYear": 2016,
           "publicationDate": "2016-01-01",
           "volume": "01",
@@ -14744,7 +14763,7 @@
           "title": "Influence of processing parameters on chemically grown ZnO films with low cost Eosin-Y dye towards efficient dye sensitized solar cell",
           "authors": [
             "Prashant Kishor Baviskar",
-            "A. Ennaoui",
+            "Ahmed Ennaoui",
             "Babasaheb Raghunath Sankapal"
           ],
           "journal": "Solar Energy",
@@ -14939,7 +14958,7 @@
             "Juan A. Anta",
             "Gerko Oskam"
           ],
-          "journal": "Journal of Photochemistry and Photobiology A Chemistry",
+          "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
           "publicationYear": 2013,
           "publicationDate": "2013-05-01",
           "volume": "264",
@@ -15073,7 +15092,7 @@
             "Prashant Kishor Baviskar",
             "Pratibha R. Nikam",
             "Sandip Shankarrao Gargote",
-            "A. Ennaoui",
+            "Ahmed Ennaoui",
             "Babasaheb Raghunath Sankapal"
           ],
           "journal": "Journal of Alloys and Compounds",
@@ -15251,7 +15270,7 @@
             "Jung‐Kun Lee",
             "Mengjin Yang"
           ],
-          "journal": "Materials Science and Engineering B",
+          "journal": "Materials Science and Engineering: B",
           "publicationYear": 2011,
           "publicationDate": "2011-07-01",
           "volume": "176",
@@ -15329,7 +15348,7 @@
             "Cornelius Thiele",
             "Florian Maier‐Flaig",
             "Johannes Fallert",
-            "H. Kalt",
+            "Heinz Kalt",
             "Reinhard Schneider",
             "Mohammad Fotouhi",
             "P. Pfundstein",
@@ -16577,7 +16596,7 @@
             "Ying-Ying Zhou",
             "Yiming Luo",
             "Yuanyuan Li",
-            "Qiyuan Yang"
+            "Qi‐Yuan Yang"
           ],
           "journal": "Frontiers in Chemistry",
           "publicationYear": 2025,
@@ -16667,7 +16686,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -17099,7 +17118,7 @@
           "openAlexId": "W4380875590",
           "doi": "10.1002/cjoc.202300234",
           "doiUrl": "https://doi.org/10.1002/cjoc.202300234",
-          "title": "Recent Progresses on Dopant‐Free Organic Hole Transport Materials toward Efficient and Stable Perovskite Solar Cells†",
+          "title": "Recent Progresses on Dopant‐Free Organic Hole Transport Materials toward Efficient and Stable Perovskite Solar Cells",
           "authors": [
             "Gang Xie",
             "Jintao Chen",
@@ -18109,7 +18128,7 @@
       "doi": "10.3390/polym13234246",
       "title": "Microstructure and Biological Properties of Electrospun In Situ Polymerization of Polycaprolactone-Graft-Polyacrylic Acid Nanofibers and Its Composite Nanofiber Dressings",
       "publicationYear": 2021,
-      "currentCitationCount": 20,
+      "currentCitationCount": 21,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4200568401",
       "citationsByYear": [
         {
@@ -18127,6 +18146,10 @@
         {
           "year": 2025,
           "citations": 3
+        },
+        {
+          "year": 2026,
+          "citations": 1
         }
       ],
       "rawCitationsByYear": [
@@ -18145,16 +18168,39 @@
         {
           "year": 2025,
           "citations": 3
+        },
+        {
+          "year": 2026,
+          "citations": 1
         }
       ],
-      "historyTotal": 20,
-      "rawHistoryTotal": 20,
+      "historyTotal": 21,
+      "rawHistoryTotal": 21,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 20,
-      "citingArticlesWithDoiCount": 17,
+      "citingWorkCount": 21,
+      "citingArticlesWithDoiCount": 18,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7252741598",
+          "doi": "10.1021/acsapm.6c04628",
+          "doiUrl": "https://doi.org/10.1021/acsapm.6c04628",
+          "title": "UV-Induced Patterned Cross-Linking for Structural Reinforcement and Toughness Enhancement of Elastomers",
+          "authors": [
+            "Wenxuan Zhang",
+            "Fariba Dehghani",
+            "Sina Naficy",
+            "Sepehr Talebian"
+          ],
+          "journal": "ACS Applied Polymer Materials",
+          "publicationYear": 2026,
+          "publicationDate": "2026-12-17",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "article"
+        },
         {
           "openAlexId": "W4416031866",
           "doi": "10.1016/j.mtchem.2025.103172",
@@ -18276,7 +18322,7 @@
             "Tahmasb Hatami",
             "Roniérik Pioli Vieira",
             "Ivanei Ferreira Pinheiro",
-            "Filipe V. Ferreira",
+            "Filipe Vargas Ferreira",
             "Lúcia Helena Innocentini Mei"
           ],
           "journal": "Journal of Materials Science",
@@ -18584,7 +18630,7 @@
           "title": "Improved thermal stability of perovskite solar cells via hole transporting materials design",
           "authors": [
             "Yuna Lee",
-            "Tung T. Dang",
+            "Tung Thanh Dang",
             "Thanh‐Tuân Bui",
             "Hui-Seon Kim"
           ],
@@ -19147,7 +19193,7 @@
             "Ha Huu Do",
             "Vu Khac Hoang Bui"
           ],
-          "journal": "Journal of Science Advanced Materials and Devices",
+          "journal": "Journal of Science: Advanced Materials and Devices",
           "publicationYear": 2026,
           "publicationDate": "2026-02-19",
           "volume": "11",
@@ -19255,7 +19301,7 @@
             "Ying-Ying Zhou",
             "Yiming Luo",
             "Yuanyuan Li",
-            "Qiyuan Yang"
+            "Qi‐Yuan Yang"
           ],
           "journal": "Frontiers in Chemistry",
           "publicationYear": 2025,
@@ -19302,7 +19348,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -19418,7 +19464,7 @@
             "Vytautas Getautis",
             "Rahim Ghadari",
             "Mohammad Khaja Nazeeruddin",
-            "Ahipa Tantri Nagaraja"
+            "T.N. Ahipa"
           ],
           "journal": "Energy & Fuels",
           "publicationYear": 2024,
@@ -19947,7 +19993,7 @@
             "Wei‐Hao Chiu",
             "Wei-Lun Yu",
             "Ming-Chung Wu",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Gao Chen",
             "Ching‐Yuan Liu",
             "Kun‐Mu Lee"
@@ -20037,9 +20083,9 @@
             "Thomas Exlager",
             "Karen Forberich",
             "Alessio Gagliardi",
-            "M Götte",
+            "Michael Götte",
             "Florian Mathies",
-            "Sinclair R. Ratnasingham",
+            "Sinclair Ryley Ratnasingham",
             "Lennart Klaus Reb",
             "Eva Unger",
             "Aldo Di Carlo"
@@ -20306,7 +20352,7 @@
             "Bong‐Jun Chang",
             "Jaewon Lee"
           ],
-          "journal": "Materials Science and Engineering B",
+          "journal": "Materials Science and Engineering: B",
           "publicationYear": 2026,
           "publicationDate": "2026-09-07",
           "volume": "334",
@@ -20345,7 +20391,7 @@
             "Ying-Ying Zhou",
             "Yiming Luo",
             "Yuanyuan Li",
-            "Qiyuan Yang"
+            "Qi‐Yuan Yang"
           ],
           "journal": "Frontiers in Chemistry",
           "publicationYear": 2025,
@@ -20499,7 +20545,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -21345,7 +21391,7 @@
             "Ying-Ying Zhou",
             "Yiming Luo",
             "Yuanyuan Li",
-            "Qiyuan Yang"
+            "Qi‐Yuan Yang"
           ],
           "journal": "Frontiers in Chemistry",
           "publicationYear": 2025,
@@ -21689,7 +21735,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -22167,7 +22213,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -22249,7 +22295,7 @@
       "doi": "10.1016/j.cej.2024.153974",
       "title": "A systematic investigation of PVDF-HFP in perovskite solar cells for improved space mission reliability",
       "publicationYear": 2024,
-      "currentCitationCount": 16,
+      "currentCitationCount": 17,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4400613411",
       "citationsByYear": [
         {
@@ -22262,7 +22308,7 @@
         },
         {
           "year": 2026,
-          "citations": 7
+          "citations": 8
         }
       ],
       "rawCitationsByYear": [
@@ -22276,17 +22322,38 @@
         },
         {
           "year": 2026,
-          "citations": 7
+          "citations": 8
         }
       ],
-      "historyTotal": 16,
-      "rawHistoryTotal": 16,
+      "historyTotal": 17,
+      "rawHistoryTotal": 17,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 16,
-      "citingArticlesWithDoiCount": 16,
+      "citingWorkCount": 17,
+      "citingArticlesWithDoiCount": 17,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7252574047",
+          "doi": "10.1016/j.mtsust.2026.101527",
+          "doiUrl": "https://doi.org/10.1016/j.mtsust.2026.101527",
+          "title": "Tuning triboelectric output of PVDF via FASnI2Br perovskite incorporation: A composition-optimized PVDF/PTFE nanogenerator for self-powered electronics",
+          "authors": [
+            "Md Mafidul Islam",
+            "Md Adil Hossain",
+            "Md Rasidul Islam",
+            "Lukas M. Crockett",
+            "Kristy A. Campbell",
+            "Md. Masud Rana"
+          ],
+          "journal": "Materials Today Sustainability",
+          "publicationYear": 2026,
+          "publicationDate": "2026-12-16",
+          "volume": "37",
+          "issue": "",
+          "pages": "101527",
+          "type": "article"
+        },
         {
           "openAlexId": "W7168190148",
           "doi": "10.1016/j.mtener.2026.102359",
@@ -22418,7 +22485,7 @@
             "Ha Huu Do",
             "Vu Khac Hoang Bui"
           ],
-          "journal": "Journal of Science Advanced Materials and Devices",
+          "journal": "Journal of Science: Advanced Materials and Devices",
           "publicationYear": 2026,
           "publicationDate": "2026-02-19",
           "volume": "11",
@@ -22626,7 +22693,7 @@
       "doi": "10.1016/j.mtchem.2024.102329",
       "title": "Exploring the efficiency enhancement of perovskite solar cells by chemical bath depositing SnO2 on mesoporous TiO2 electrode",
       "publicationYear": 2024,
-      "currentCitationCount": 13,
+      "currentCitationCount": 14,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4402883453",
       "citationsByYear": [
         {
@@ -22635,7 +22702,7 @@
         },
         {
           "year": 2026,
-          "citations": 6
+          "citations": 7
         }
       ],
       "rawCitationsByYear": [
@@ -22645,17 +22712,38 @@
         },
         {
           "year": 2026,
-          "citations": 6
+          "citations": 7
         }
       ],
-      "historyTotal": 12,
-      "rawHistoryTotal": 12,
+      "historyTotal": 13,
+      "rawHistoryTotal": 13,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 1,
-      "citingWorkCount": 12,
-      "citingArticlesWithDoiCount": 12,
+      "citingWorkCount": 13,
+      "citingArticlesWithDoiCount": 13,
       "citingArticlesWithDoi": [
+        {
+          "openAlexId": "W7252604574",
+          "doi": "10.1021/acsaem.6c03080",
+          "doiUrl": "https://doi.org/10.1021/acsaem.6c03080",
+          "title": "Rational Design of Indolocarbazole-Based Hole-Transporting Materials for Efficient and Cost-Effective Perovskite Solar Cells",
+          "authors": [
+            "Meema Rasheed",
+            "Nideesh Perumbalathodi",
+            "Haritha Jalaja Raghavan",
+            "Madambi Kunjukuttan Jayaraj",
+            "Tzu‐Chien Wei",
+            "Narayanapillai Manoj"
+          ],
+          "journal": "ACS Applied Energy Materials",
+          "publicationYear": 2026,
+          "publicationDate": "2026-12-16",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "article"
+        },
         {
           "openAlexId": "W7239373766",
           "doi": "10.1201/9781003663379",
@@ -22742,7 +22830,7 @@
             "Wei‐Hao Chiu",
             "Wei-Lun Yu",
             "Ming-Chung Wu",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Gao Chen",
             "Ching‐Yuan Liu",
             "Kun‐Mu Lee"
@@ -23078,7 +23166,7 @@
             "Ying-Ying Zhou",
             "Yiming Luo",
             "Yuanyuan Li",
-            "Qiyuan Yang"
+            "Qi‐Yuan Yang"
           ],
           "journal": "Frontiers in Chemistry",
           "publicationYear": 2025,
@@ -23274,7 +23362,7 @@
             "Wei‐Hao Chiu",
             "Wei‐Chen Chu",
             "Ya‐Ho Chang",
-            "Jen-Fu Hsu",
+            "Jen‐Fu Hsu",
             "Sie‐Rong Li",
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
@@ -23407,7 +23495,7 @@
             "Bong‐Jun Chang",
             "Jaewon Lee"
           ],
-          "journal": "Materials Science and Engineering B",
+          "journal": "Materials Science and Engineering: B",
           "publicationYear": 2026,
           "publicationDate": "2026-09-07",
           "volume": "334",
@@ -23522,7 +23610,7 @@
             "Manas Pal",
             "Sharath Kandambeth",
             "Nagamalai Vasimalai",
-            "Krunal Modi",
+            "Krunal M. Modi",
             "Akhil Sreevalsan",
             "Ankoji Parvathala",
             "Soumen Giri",
@@ -23790,7 +23878,7 @@
             "P.M.P. Salomé",
             "Joaquim P. Leitão"
           ],
-          "journal": "Journal of Physics Energy",
+          "journal": "Journal of Physics: Energy",
           "publicationYear": 2026,
           "publicationDate": "2026-10-31",
           "volume": "8",
@@ -24009,7 +24097,7 @@
             "Hryhorii P. Parkhomenko",
             "Gulzhan Zhumadil",
             "Damir Aidarkhanov",
-            "Marat Kaikanov",
+            "Marat I. Kaikanov",
             "Timur Elebessov",
             "Taomiao Wang",
             "Alikhan Kalmakhanbet",
@@ -24160,7 +24248,7 @@
             "Labiba Luzain",
             "Monjur Mourshed"
           ],
-          "journal": "Materials Reports Energy",
+          "journal": "Materials Reports: Energy",
           "publicationYear": 2026,
           "publicationDate": "2026-08-01",
           "volume": "6",
@@ -24284,6 +24372,40 @@
       "publicationYear": 2026,
       "currentCitationCount": 0,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W7222468352",
+      "citationsByYear": [],
+      "rawCitationsByYear": [],
+      "historyTotal": 0,
+      "rawHistoryTotal": 0,
+      "excludedInvalidCitationCount": 0,
+      "excludedInvalidCitations": [],
+      "unassignedCitationCount": 0,
+      "citingWorkCount": 0,
+      "citingArticlesWithDoiCount": 0,
+      "citingArticlesWithDoi": []
+    },
+    "W7253561887": {
+      "doi": "10.29803/ce.202402_71(1).0002",
+      "title": "鈣鈦礦太陽能電池於太空應用的研究與展望",
+      "publicationYear": 2024,
+      "currentCitationCount": 0,
+      "sourceUrl": "https://api.openalex.org/works?filter=cites:W7253561887",
+      "citationsByYear": [],
+      "rawCitationsByYear": [],
+      "historyTotal": 0,
+      "rawHistoryTotal": 0,
+      "excludedInvalidCitationCount": 0,
+      "excludedInvalidCitations": [],
+      "unassignedCitationCount": 0,
+      "citingWorkCount": 0,
+      "citingArticlesWithDoiCount": 0,
+      "citingArticlesWithDoi": []
+    },
+    "W7253582885": {
+      "doi": "10.29803/ce.202108_68(4).0006",
+      "title": "鈣鈦礦太陽能模組技術現況與展望",
+      "publicationYear": 2021,
+      "currentCitationCount": 0,
+      "sourceUrl": "https://api.openalex.org/works?filter=cites:W7253582885",
       "citationsByYear": [],
       "rawCitationsByYear": [],
       "historyTotal": 0,
