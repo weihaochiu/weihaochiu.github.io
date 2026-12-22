@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T07:17:02Z",
+  "generatedAt": "2026-12-22T07:34:08Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 579,
-    "activeUsers": 239,
-    "sessions": 292,
-    "engagementRate": 0.24315068493150685
+    "pageViews": 584,
+    "activeUsers": 244,
+    "sessions": 297,
+    "engagementRate": 0.23905723905723905
   },
   "monthlyTrend": [
     {
@@ -39,16 +39,16 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 529,
-      "activeUsers": 193
+      "pageViews": 538,
+      "activeUsers": 202
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 162,
-      "activeUsers": 136
+      "pageViews": 166,
+      "activeUsers": 140
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
@@ -59,8 +59,8 @@
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 40,
-      "activeUsers": 14
+      "pageViews": 39,
+      "activeUsers": 13
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -89,8 +89,8 @@
     {
       "title": "News | Wei-Hao Chiu",
       "path": "/news.html",
-      "pageViews": 16,
-      "activeUsers": 5
+      "pageViews": 17,
+      "activeUsers": 6
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
@@ -99,16 +99,16 @@
       "activeUsers": 11
     },
     {
-      "title": "Research Projects | Wei-Hao Chiu",
-      "path": "/projects.html",
-      "pageViews": 13,
-      "activeUsers": 3
-    },
-    {
       "title": "Chinese Journal Publications | Wei-Hao Chiu",
       "path": "/publications/chinese-journals/",
-      "pageViews": 11,
-      "activeUsers": 6
+      "pageViews": 12,
+      "activeUsers": 7
+    },
+    {
+      "title": "Research Projects | Wei-Hao Chiu",
+      "path": "/projects.html",
+      "pageViews": 12,
+      "activeUsers": 2
     },
     {
       "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 273,
-      "activeUsers": 231
+      "sessions": 278,
+      "activeUsers": 236
     },
     {
       "channel": "Referral",
@@ -155,19 +155,14 @@
       "channel": "AI Assistant",
       "sessions": 2,
       "activeUsers": 2
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": 1,
-      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 273,
-      "activeUsers": 231
+      "sessions": 278,
+      "activeUsers": 236
     },
     {
       "source": "l.meta.ai",
@@ -186,12 +181,6 @@
       "medium": "ai-assistant",
       "sessions": 2,
       "activeUsers": 2
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 1,
-      "activeUsers": 1
     },
     {
       "source": "cgu.edu.tw",
@@ -221,8 +210,8 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 80,
-      "pageViews": 82
+      "activeUsers": 84,
+      "pageViews": 86
     },
     {
       "country": "China",
@@ -231,8 +220,8 @@
     },
     {
       "country": "Brazil",
-      "activeUsers": 16,
-      "pageViews": 16
+      "activeUsers": 18,
+      "pageViews": 18
     },
     {
       "country": "Taiwan",
@@ -241,13 +230,13 @@
     },
     {
       "country": "United Kingdom",
-      "activeUsers": 12,
-      "pageViews": 11
+      "activeUsers": 13,
+      "pageViews": 12
     },
     {
       "country": "India",
-      "activeUsers": 11,
-      "pageViews": 16
+      "activeUsers": 10,
+      "pageViews": 15
     },
     {
       "country": "Hong Kong",
@@ -275,11 +264,6 @@
       "pageViews": 4
     },
     {
-      "country": "Canada",
-      "activeUsers": 3,
-      "pageViews": 3
-    },
-    {
       "country": "Colombia",
       "activeUsers": 3,
       "pageViews": 3
@@ -293,12 +277,17 @@
       "country": "Japan",
       "activeUsers": 3,
       "pageViews": 4
+    },
+    {
+      "country": "Pakistan",
+      "activeUsers": 3,
+      "pageViews": 3
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 233
+      "activeUsers": 238
     },
     {
       "device": "mobile",
