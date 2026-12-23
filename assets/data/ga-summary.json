@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:34:08Z",
+  "generatedAt": "2026-12-23T07:16:51Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 584,
-    "activeUsers": 244,
-    "sessions": 297,
-    "engagementRate": 0.23905723905723905
+    "pageViews": 583,
+    "activeUsers": 242,
+    "sessions": 295,
+    "engagementRate": 0.2305084745762712
   },
   "monthlyTrend": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 538,
-      "activeUsers": 202
+      "pageViews": 550,
+      "activeUsers": 212
     }
   ],
   "topPages": [
@@ -65,8 +65,8 @@
     {
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
-      "pageViews": 29,
-      "activeUsers": 8
+      "pageViews": 28,
+      "activeUsers": 7
     },
     {
       "title": "Conference Publications | Wei-Hao Chiu",
@@ -77,18 +77,18 @@
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/index.html",
-      "pageViews": 23,
-      "activeUsers": 4
-    },
-    {
-      "title": "Patents | Wei-Hao Chiu",
-      "path": "/patents.html",
-      "pageViews": 18,
-      "activeUsers": 7
+      "pageViews": 22,
+      "activeUsers": 3
     },
     {
       "title": "News | Wei-Hao Chiu",
       "path": "/news.html",
+      "pageViews": 17,
+      "activeUsers": 6
+    },
+    {
+      "title": "Patents | Wei-Hao Chiu",
+      "path": "/patents.html",
       "pageViews": 17,
       "activeUsers": 6
     },
@@ -103,6 +103,12 @@
       "path": "/publications/chinese-journals/",
       "pageViews": 12,
       "activeUsers": 7
+    },
+    {
+      "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
+      "path": "/publications/10-1016-j-cej-2026-183177.html",
+      "pageViews": 12,
+      "activeUsers": 5
     },
     {
       "title": "Research Projects | Wei-Hao Chiu",
@@ -123,12 +129,6 @@
       "activeUsers": 3
     },
     {
-      "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
-      "path": "/publications/10-1016-j-cej-2026-183177.html",
-      "pageViews": 9,
-      "activeUsers": 4
-    },
-    {
       "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
       "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
       "pageViews": 7,
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 278,
-      "activeUsers": 236
+      "sessions": 277,
+      "activeUsers": 235
     },
     {
       "channel": "Referral",
@@ -153,16 +153,21 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 2,
-      "activeUsers": 2
+      "sessions": 1,
+      "activeUsers": 1
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 1,
+      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 278,
-      "activeUsers": 236
+      "sessions": 277,
+      "activeUsers": 235
     },
     {
       "source": "l.meta.ai",
@@ -173,14 +178,20 @@
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 3,
-      "activeUsers": 3
-    },
-    {
-      "source": "chatgpt.com",
-      "medium": "ai-assistant",
       "sessions": 2,
       "activeUsers": 2
+    },
+    {
+      "source": "cn.bing.com",
+      "medium": "referral",
+      "sessions": 2,
+      "activeUsers": 2
+    },
+    {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 1,
+      "activeUsers": 1
     },
     {
       "source": "cgu.edu.tw",
@@ -189,8 +200,8 @@
       "activeUsers": 1
     },
     {
-      "source": "cn.bing.com",
-      "medium": "referral",
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
       "sessions": 1,
       "activeUsers": 1
     },
@@ -210,13 +221,13 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 84,
-      "pageViews": 86
+      "activeUsers": 82,
+      "pageViews": 84
     },
     {
       "country": "China",
-      "activeUsers": 26,
-      "pageViews": 26
+      "activeUsers": 27,
+      "pageViews": 29
     },
     {
       "country": "Brazil",
@@ -234,19 +245,19 @@
       "pageViews": 12
     },
     {
-      "country": "India",
-      "activeUsers": 10,
-      "pageViews": 15
-    },
-    {
       "country": "Hong Kong",
       "activeUsers": 9,
       "pageViews": 9
     },
     {
+      "country": "India",
+      "activeUsers": 9,
+      "pageViews": 14
+    },
+    {
       "country": "France",
-      "activeUsers": 7,
-      "pageViews": 8
+      "activeUsers": 8,
+      "pageViews": 9
     },
     {
       "country": "Indonesia",
@@ -256,7 +267,12 @@
     {
       "country": "Mexico",
       "activeUsers": 5,
-      "pageViews": 5
+      "pageViews": 4
+    },
+    {
+      "country": "Ecuador",
+      "activeUsers": 4,
+      "pageViews": 4
     },
     {
       "country": "Germany",
@@ -264,22 +280,17 @@
       "pageViews": 4
     },
     {
-      "country": "Colombia",
-      "activeUsers": 3,
+      "country": "Pakistan",
+      "activeUsers": 4,
       "pageViews": 3
     },
     {
-      "country": "Ecuador",
-      "activeUsers": 3,
-      "pageViews": 3
-    },
-    {
-      "country": "Japan",
-      "activeUsers": 3,
+      "country": "Vietnam",
+      "activeUsers": 4,
       "pageViews": 4
     },
     {
-      "country": "Pakistan",
+      "country": "Argentina",
       "activeUsers": 3,
       "pageViews": 3
     }
@@ -287,7 +298,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 238
+      "activeUsers": 236
     },
     {
       "device": "mobile",
