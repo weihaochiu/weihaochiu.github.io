@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:16:51Z",
+  "generatedAt": "2026-12-24T07:27:14Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 583,
-    "activeUsers": 242,
-    "sessions": 295,
-    "engagementRate": 0.2305084745762712
+    "pageViews": 584,
+    "activeUsers": 245,
+    "sessions": 298,
+    "engagementRate": 0.22818791946308725
   },
   "monthlyTrend": [
     {
@@ -39,15 +39,15 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 550,
-      "activeUsers": 212
+      "pageViews": 558,
+      "activeUsers": 220
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 166,
+      "pageViews": 165,
       "activeUsers": 140
     },
     {
@@ -59,8 +59,8 @@
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 39,
-      "activeUsers": 13
+      "pageViews": 38,
+      "activeUsers": 12
     },
     {
       "title": "Publications | Wei-Hao Chiu",
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 277,
-      "activeUsers": 235
+      "sessions": 280,
+      "activeUsers": 238
     },
     {
       "channel": "Referral",
@@ -155,19 +155,14 @@
       "channel": "AI Assistant",
       "sessions": 1,
       "activeUsers": 1
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": 1,
-      "activeUsers": 1
     }
   ],
   "trafficSources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 277,
-      "activeUsers": 235
+      "sessions": 280,
+      "activeUsers": 238
     },
     {
       "source": "l.meta.ai",
@@ -186,12 +181,6 @@
       "medium": "referral",
       "sessions": 2,
       "activeUsers": 2
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 1,
-      "activeUsers": 1
     },
     {
       "source": "cgu.edu.tw",
@@ -221,28 +210,28 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 82,
-      "pageViews": 84
+      "activeUsers": 83,
+      "pageViews": 85
     },
     {
       "country": "China",
-      "activeUsers": 27,
-      "pageViews": 29
+      "activeUsers": 28,
+      "pageViews": 30
     },
     {
       "country": "Brazil",
-      "activeUsers": 18,
+      "activeUsers": 19,
       "pageViews": 18
     },
     {
-      "country": "Taiwan",
-      "activeUsers": 13,
-      "pageViews": 342
+      "country": "United Kingdom",
+      "activeUsers": 15,
+      "pageViews": 14
     },
     {
-      "country": "United Kingdom",
-      "activeUsers": 13,
-      "pageViews": 12
+      "country": "Taiwan",
+      "activeUsers": 12,
+      "pageViews": 339
     },
     {
       "country": "Hong Kong",
@@ -298,7 +287,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 236
+      "activeUsers": 239
     },
     {
       "device": "mobile",
