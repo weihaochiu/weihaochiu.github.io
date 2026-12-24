@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 43,
   "notFoundCount": 0,
-  "lastSuccessfulUpdate": "2026-12-23T08:51:41Z",
+  "lastSuccessfulUpdate": "2026-12-24T08:56:48Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -18,7 +18,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
+      "openAlexUpdatedDate": "2026-12-23T07:11:59.697180"
     },
     "10.1016/j.cej.2026.177494": {
       "status": "verified",
@@ -31,7 +31,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
+      "openAlexUpdatedDate": "2026-12-23T07:11:59.697180"
     },
     "10.1016/j.mtener.2026.102359": {
       "status": "verified",
@@ -44,7 +44,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
+      "openAlexUpdatedDate": "2026-12-23T07:11:59.697180"
     },
     "10.1016/j.solener.2026.114430": {
       "status": "verified",
@@ -105,8 +105,8 @@
       "openAlexId": "W4411847970",
       "url": "https://openalex.org/W4411847970",
       "citationCount": 9,
-      "fwci": 0.3436,
-      "citationPercentile": 0.28591851,
+      "fwci": 0.3398,
+      "citationPercentile": 0.28162974,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -144,11 +144,11 @@
       "openAlexId": "W4404830134",
       "url": "https://openalex.org/W4404830134",
       "citationCount": 17,
-      "fwci": 1.4176,
-      "citationPercentile": 0.79610396,
+      "fwci": 1.4127,
+      "citationPercentile": 0.7952689,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
+      "openAlexUpdatedDate": "2026-12-24T06:58:32.768515"
     },
     "10.1016/j.mtchem.2024.102329": {
       "status": "verified",
@@ -209,8 +209,8 @@
       "openAlexId": "W4388655704",
       "url": "https://openalex.org/W4388655704",
       "citationCount": 11,
-      "fwci": 0.6879,
-      "citationPercentile": 0.6048576,
+      "fwci": 0.6805,
+      "citationPercentile": 0.60183372,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -222,8 +222,8 @@
       "openAlexId": "W4385773304",
       "url": "https://openalex.org/W4385773304",
       "citationCount": 10,
-      "fwci": 0.6254,
-      "citationPercentile": 0.57708325,
+      "fwci": 0.6187,
+      "citationPercentile": 0.57410197,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -247,12 +247,12 @@
       "title": "Enhancing efficiency and stability of perovskite solar cells through two-step deposition method with the addition of cesium halides to PbI2 precursor",
       "openAlexId": "W4376619834",
       "url": "https://openalex.org/W4376619834",
-      "citationCount": 11,
-      "fwci": 0.6879,
-      "citationPercentile": 0.6048576,
+      "citationCount": 12,
+      "fwci": 0.7424,
+      "citationPercentile": 0.62591583,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
+      "openAlexUpdatedDate": "2026-12-24T06:58:32.768515"
     },
     "10.1002/adfm.202306367": {
       "status": "verified",
@@ -261,8 +261,8 @@
       "openAlexId": "W4385381207",
       "url": "https://openalex.org/W4385381207",
       "citationCount": 40,
-      "fwci": 2.5015,
-      "citationPercentile": 0.90545076,
+      "fwci": 2.4747,
+      "citationPercentile": 0.90407554,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -512,7 +512,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-22T07:20:16.147310"
+      "openAlexUpdatedDate": "2026-12-23T07:11:59.697180"
     },
     "10.29803/ce.202402_71(1).0002": {
       "status": "verified",
@@ -525,7 +525,7 @@
       "citationPercentile": 0.0,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-22T07:20:16.147310"
+      "openAlexUpdatedDate": "2026-12-23T07:11:59.697180"
     },
     "10.1557/proc-1121-n14-01": {
       "status": "verified",
