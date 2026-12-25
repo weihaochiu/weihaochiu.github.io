@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:27:14Z",
+  "generatedAt": "2026-12-25T07:40:54Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 584,
-    "activeUsers": 245,
-    "sessions": 298,
-    "engagementRate": 0.22818791946308725
+    "pageViews": 588,
+    "activeUsers": 247,
+    "sessions": 300,
+    "engagementRate": 0.23
   },
   "monthlyTrend": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 558,
-      "activeUsers": 220
+      "pageViews": 565,
+      "activeUsers": 225
     }
   ],
   "topPages": [
@@ -138,8 +138,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 280,
-      "activeUsers": 238
+      "sessions": 281,
+      "activeUsers": 239
     },
     {
       "channel": "Referral",
@@ -148,8 +148,8 @@
     },
     {
       "channel": "Organic Search",
-      "sessions": 4,
-      "activeUsers": 4
+      "sessions": 5,
+      "activeUsers": 5
     },
     {
       "channel": "AI Assistant",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 280,
-      "activeUsers": 238
+      "sessions": 281,
+      "activeUsers": 239
     },
     {
       "source": "l.meta.ai",
@@ -173,8 +173,8 @@
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 2,
-      "activeUsers": 2
+      "sessions": 3,
+      "activeUsers": 3
     },
     {
       "source": "cn.bing.com",
@@ -210,13 +210,13 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 83,
-      "pageViews": 85
+      "activeUsers": 82,
+      "pageViews": 84
     },
     {
       "country": "China",
-      "activeUsers": 28,
-      "pageViews": 30
+      "activeUsers": 29,
+      "pageViews": 31
     },
     {
       "country": "Brazil",
@@ -230,23 +230,23 @@
     },
     {
       "country": "Taiwan",
-      "activeUsers": 12,
-      "pageViews": 339
+      "activeUsers": 13,
+      "pageViews": 342
     },
     {
       "country": "Hong Kong",
-      "activeUsers": 9,
-      "pageViews": 9
+      "activeUsers": 10,
+      "pageViews": 10
     },
     {
       "country": "India",
-      "activeUsers": 9,
-      "pageViews": 14
+      "activeUsers": 10,
+      "pageViews": 15
     },
     {
       "country": "France",
-      "activeUsers": 8,
-      "pageViews": 9
+      "activeUsers": 9,
+      "pageViews": 10
     },
     {
       "country": "Indonesia",
@@ -287,7 +287,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 239
+      "activeUsers": 241
     },
     {
       "device": "mobile",
