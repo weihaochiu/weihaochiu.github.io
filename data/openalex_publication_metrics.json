@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 43,
   "notFoundCount": 0,
-  "lastSuccessfulUpdate": "2026-12-25T09:06:31Z",
+  "lastSuccessfulUpdate": "2026-12-26T08:44:29Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -391,11 +391,11 @@
       "openAlexId": "W1970095316",
       "url": "https://openalex.org/W1970095316",
       "citationCount": 42,
-      "fwci": 1.9237,
-      "citationPercentile": 0.84511064,
+      "fwci": 1.9263,
+      "citationPercentile": 0.84525582,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
+      "openAlexUpdatedDate": "2026-12-26T06:59:12.361373"
     },
     "10.1016/j.jpowsour.2010.12.063": {
       "status": "verified",
