@@ -12378,7 +12378,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-26",
       "sources": [
         "crossref",
         "openalex"
@@ -12446,7 +12446,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-19",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "cb9b786771da7e1909e8"
     },
     "highlights": [
@@ -12674,7 +12674,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-26",
       "sources": [
         "crossref",
         "openalex"
@@ -12735,7 +12735,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-19",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "4d4599af6b4adf921fda"
     },
     "highlights": [
@@ -13814,7 +13814,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-26",
       "sources": [
         "crossref",
         "openalex"
@@ -13874,7 +13874,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-19",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "7a8110569239686bcb7b"
     }
   },
@@ -14485,7 +14485,7 @@
     ],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-26",
       "sources": [
         "crossref",
         "openalex"
@@ -14545,7 +14545,7 @@
       "requiresManualReview": false,
       "warnings": [],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-19",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "f5018d2affca6a20b0fb"
     }
   },
@@ -15425,52 +15425,57 @@
     "authorships": [
       {
         "name": "Chiu, Wei-Hao",
+        "orcid": "",
+        "openAlexId": "A5170170257",
         "authorOrder": 1,
         "authorPosition": "first",
         "affiliationIds": [],
         "isEqualContributor": false,
         "equalContributionGroup": "",
-        "isCorresponding": null,
+        "isCorresponding": false,
         "correspondingEmail": "",
         "sources": [
-          "bibliographic-record"
+          "bibliographic-record",
+          "openalex"
         ]
       },
       {
         "name": "Lee, Kun-Mu",
+        "orcid": "",
+        "openAlexId": "A5016689854",
         "authorOrder": 2,
         "authorPosition": "last",
         "affiliationIds": [],
         "isEqualContributor": false,
         "equalContributionGroup": "",
-        "isCorresponding": null,
+        "isCorresponding": false,
         "correspondingEmail": "",
         "sources": [
-          "bibliographic-record"
+          "bibliographic-record",
+          "openalex"
         ]
       }
     ],
     "affiliations": [],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-08-03",
+      "lastChecked": "2026-12-26",
       "sources": [
         "Airiti Library",
-        "National Central Library"
+        "National Central Library",
+        "openalex"
       ],
       "sourceUrls": {
-        "airiti": "https://www.airitilibrary.com/Article/Detail/10158359-202108-202109170004-202109170004-48-59",
-        "ncl": "https://tpl.ncl.edu.tw/NclService/JournalContent?cn%5B0%5D=468&directQuery=true&nestedSearch=false&py%5B0%5D=2021"
+        "openalex": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.29803%2Fce.202108_68%284%29.0006"
       },
       "requiresManualReview": true,
       "missingFields": [
-        "abstract",
-        "keywords",
-        "affiliations",
-        "correspondingAuthor"
+        "affiliations"
       ],
       "warnings": [
-        "Crossref record unavailable; bibliographic data verified from Airiti Library and the National Central Library."
+        "Crossref record unavailable; bibliographic data verified from Airiti Library and the National Central Library.",
+        "europe-pmc: No DOI match",
+        "crossref: Unable to fetch https://api.crossref.org/works/10.29803%2Fce.202108_68%284%29.0006: HTTP Error 404: Not Found"
       ]
     },
     "id": "10.29803/ce.202108_68(4).0006",
@@ -15498,11 +15503,11 @@
       "confidence": "incomplete",
       "sources": [
         "Airiti Library",
-        "National Central Library"
+        "National Central Library",
+        "openalex"
       ],
       "evidenceUrls": {
-        "airiti": "https://www.airitilibrary.com/Article/Detail/10158359-202108-202109170004-202109170004-48-59",
-        "ncl": "https://tpl.ncl.edu.tw/NclService/JournalContent?cn%5B0%5D=468&directQuery=true&nestedSearch=false&py%5B0%5D=2021"
+        "openalex": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.29803%2Fce.202108_68%284%29.0006"
       },
       "requiresManualReview": true,
       "warnings": [
@@ -15511,7 +15516,7 @@
         "No usable author-address country data"
       ],
       "manualOverride": false,
-      "lastEvaluated": "2026-08-03",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "dc40e97dbbc7dd214684"
     }
   },
@@ -15562,53 +15567,59 @@
       {
         "name": "Chiu, Wei-Hao",
         "orcid": "0000-0003-4484-3117",
+        "openAlexId": "A5170170257",
         "authorOrder": 1,
         "authorPosition": "first",
         "affiliationIds": [],
         "isEqualContributor": null,
         "equalContributionGroup": "",
-        "isCorresponding": null,
+        "isCorresponding": false,
         "correspondingEmail": "",
         "sources": [
           "orcid",
-          "bibliographic-record"
+          "bibliographic-record",
+          "openalex"
         ]
       },
       {
         "name": "Lee, Kun-Mu",
+        "orcid": "",
+        "openAlexId": "A5016689854",
         "authorOrder": 2,
         "authorPosition": "last",
         "affiliationIds": [],
         "isEqualContributor": null,
         "equalContributionGroup": "",
-        "isCorresponding": null,
+        "isCorresponding": false,
         "correspondingEmail": "",
         "sources": [
-          "bibliographic-record"
+          "bibliographic-record",
+          "openalex"
         ]
       }
     ],
     "affiliations": [],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-08-03",
+      "lastChecked": "2026-12-26",
       "sources": [
         "Airiti Library",
         "ORCID",
-        "Chang Gung University"
+        "Chang Gung University",
+        "openalex"
       ],
       "sourceUrls": {
-        "airiti": "https://www.airitilibrary.com/Article/Detail/10158359-N202403060002-00002",
-        "orcid": "https://orcid.org/0000-0003-4484-3117",
-        "cgu": "https://www.cgu.edu.tw/cset/Subject/Detail/70836?nodeId=13671"
+        "openalex": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.29803%2Fce.202402_71%281%29.0002"
       },
       "requiresManualReview": true,
       "missingFields": [
-        "affiliations",
-        "correspondingAuthor"
+        "equalContribution",
+        "affiliations"
       ],
       "warnings": [
-        "Crossref record unavailable; bibliographic data verified from Airiti Library."
+        "Crossref record unavailable; bibliographic data verified from Airiti Library.",
+        "europe-pmc: No DOI match",
+        "crossref: Unable to fetch https://api.crossref.org/works/10.29803%2Fce.202402_71%281%29.0002: HTTP Error 404: Not Found"
       ]
     },
     "id": "10.29803/ce.202402_71(1).0002",
@@ -15637,12 +15648,11 @@
       "sources": [
         "Airiti Library",
         "ORCID",
-        "Chang Gung University"
+        "Chang Gung University",
+        "openalex"
       ],
       "evidenceUrls": {
-        "airiti": "https://www.airitilibrary.com/Article/Detail/10158359-N202403060002-00002",
-        "orcid": "https://orcid.org/0000-0003-4484-3117",
-        "cgu": "https://www.cgu.edu.tw/cset/Subject/Detail/70836?nodeId=13671"
+        "openalex": "https://api.openalex.org/works/https%3A%2F%2Fdoi.org%2F10.29803%2Fce.202402_71%281%29.0002"
       },
       "requiresManualReview": true,
       "warnings": [
@@ -15651,7 +15661,7 @@
         "No usable author-address country data"
       ],
       "manualOverride": false,
-      "lastEvaluated": "2026-08-03",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "dc40e97dbbc7dd214684"
     }
   },
@@ -15792,7 +15802,7 @@
     "affiliations": [],
     "authorshipMetadata": {
       "status": "partial",
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-26",
       "sources": [
         "Crossref",
         "OpenAlex",
@@ -15857,7 +15867,7 @@
         "No usable author-address country data"
       ],
       "manualOverride": false,
-      "lastEvaluated": "2026-12-19",
+      "lastEvaluated": "2026-12-26",
       "inputSignature": "de4bab5ed0b91be06006"
     }
   },
