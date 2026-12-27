@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 43,
   "notFoundCount": 0,
-  "lastSuccessfulUpdate": "2026-12-26T08:44:29Z",
+  "lastSuccessfulUpdate": "2026-12-27T08:56:23Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -66,8 +66,8 @@
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
       "citationCount": 7,
-      "fwci": 6.2891,
-      "citationPercentile": 0.96380688,
+      "fwci": 6.2166,
+      "citationPercentile": 0.96319719,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
