@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T07:17:48Z",
+  "generatedAt": "2026-12-27T07:17:34Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 582,
-    "activeUsers": 242,
-    "sessions": 295,
-    "engagementRate": 0.2305084745762712
+    "pageViews": 609,
+    "activeUsers": 240,
+    "sessions": 294,
+    "engagementRate": 0.23469387755102042
   },
   "monthlyTrend": [
     {
@@ -39,21 +39,21 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 567,
-      "activeUsers": 227
+      "pageViews": 601,
+      "activeUsers": 232
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 160,
-      "activeUsers": 135
+      "pageViews": 156,
+      "activeUsers": 130
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 56,
+      "pageViews": 76,
       "activeUsers": 9
     },
     {
@@ -63,16 +63,16 @@
       "activeUsers": 11
     },
     {
+      "title": "Conference Publications | Wei-Hao Chiu",
+      "path": "/publications/conferences/",
+      "pageViews": 34,
+      "activeUsers": 5
+    },
+    {
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
       "pageViews": 28,
       "activeUsers": 7
-    },
-    {
-      "title": "Conference Publications | Wei-Hao Chiu",
-      "path": "/publications/conferences/",
-      "pageViews": 26,
-      "activeUsers": 5
     },
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
@@ -129,17 +129,17 @@
       "activeUsers": 3
     },
     {
-      "title": "Fabrication of high quality TiO2 thin films for high conversion efficiency dye-sensitized solar cells by multiple electrophoresis depositions | Wei-Hao Chiu",
-      "path": "/publications/10-7567-ssdm-2010-p-14-13.html",
-      "pageViews": 7,
-      "activeUsers": 4
+      "title": "Impact of proton radiation on the performance of single-junction perovskite solar cells for space applications | Wei-Hao Chiu",
+      "path": "/publications/10-1016-j-solmat-2025-114015.html",
+      "pageViews": 8,
+      "activeUsers": 8
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 276,
-      "activeUsers": 234
+      "sessions": 274,
+      "activeUsers": 231
     },
     {
       "channel": "Referral",
@@ -148,8 +148,8 @@
     },
     {
       "channel": "Organic Search",
-      "sessions": 5,
-      "activeUsers": 5
+      "sessions": 6,
+      "activeUsers": 6
     },
     {
       "channel": "AI Assistant",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 276,
-      "activeUsers": 234
+      "sessions": 274,
+      "activeUsers": 231
     },
     {
       "source": "l.meta.ai",
@@ -173,8 +173,8 @@
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 3,
-      "activeUsers": 3
+      "sessions": 4,
+      "activeUsers": 4
     },
     {
       "source": "cn.bing.com",
@@ -210,18 +210,18 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 80,
-      "pageViews": 82
+      "activeUsers": 78,
+      "pageViews": 80
     },
     {
       "country": "China",
-      "activeUsers": 29,
-      "pageViews": 31
+      "activeUsers": 31,
+      "pageViews": 33
     },
     {
       "country": "Brazil",
-      "activeUsers": 18,
-      "pageViews": 17
+      "activeUsers": 16,
+      "pageViews": 15
     },
     {
       "country": "United Kingdom",
@@ -230,13 +230,13 @@
     },
     {
       "country": "Taiwan",
-      "activeUsers": 12,
-      "pageViews": 340
+      "activeUsers": 13,
+      "pageViews": 370
     },
     {
       "country": "Hong Kong",
-      "activeUsers": 11,
-      "pageViews": 11
+      "activeUsers": 10,
+      "pageViews": 10
     },
     {
       "country": "India",
@@ -254,24 +254,24 @@
       "pageViews": 6
     },
     {
+      "country": "Ecuador",
+      "activeUsers": 5,
+      "pageViews": 5
+    },
+    {
       "country": "Mexico",
       "activeUsers": 5,
       "pageViews": 4
     },
     {
-      "country": "Ecuador",
-      "activeUsers": 4,
-      "pageViews": 4
+      "country": "Pakistan",
+      "activeUsers": 5,
+      "pageViews": 3
     },
     {
       "country": "Germany",
       "activeUsers": 4,
       "pageViews": 4
-    },
-    {
-      "country": "Pakistan",
-      "activeUsers": 4,
-      "pageViews": 3
     },
     {
       "country": "Vietnam",
@@ -287,7 +287,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 237
+      "activeUsers": 235
     },
     {
       "device": "mobile",
