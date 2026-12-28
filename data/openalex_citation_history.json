@@ -2,12 +2,12 @@
   "schemaVersion": 3,
   "source": "OpenAlex Works API",
   "status": "partial",
-  "lastSuccessfulUpdate": "2026-12-21T11:29:06.319914Z",
+  "lastSuccessfulUpdate": "2026-12-28T12:46:32.308981Z",
   "workCount": 43,
   "missingPublicationYearCount": 0,
-  "totalCitationsFromPublicationMetrics": 1109,
-  "rawTotalCitationsFromHistory": 1094,
-  "totalCitationsIncludedInAnnualChart": 1089,
+  "totalCitationsFromPublicationMetrics": 1110,
+  "rawTotalCitationsFromHistory": 1095,
+  "totalCitationsIncludedInAnnualChart": 1090,
   "rawValidationDifference": -15,
   "unassignedCitationCount": 15,
   "excludedInvalidCitationCount": 5,
@@ -112,11 +112,11 @@
     },
     {
       "year": 2022,
-      "citations": 45
+      "citations": 46
     },
     {
       "year": 2023,
-      "citations": 64
+      "citations": 63
     },
     {
       "year": 2024,
@@ -128,7 +128,7 @@
     },
     {
       "year": 2026,
-      "citations": 102
+      "citations": 103
     },
     {
       "year": 2027,
@@ -184,8 +184,12 @@
           "citations": 1
         },
         {
+          "year": 2022,
+          "citations": 1
+        },
+        {
           "year": 2023,
-          "citations": 4
+          "citations": 3
         },
         {
           "year": 2024,
@@ -238,8 +242,12 @@
           "citations": 1
         },
         {
+          "year": 2022,
+          "citations": 1
+        },
+        {
           "year": 2023,
-          "citations": 4
+          "citations": 3
         },
         {
           "year": 2024,
@@ -328,33 +336,13 @@
             "Poonam Subudhi",
             "Deepak Punetha"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2023,
           "publicationDate": "2023-05-30",
           "volume": "31",
           "issue": "8",
           "pages": "753-789",
           "type": "article"
-        },
-        {
-          "openAlexId": "W4376118264",
-          "doi": "10.46254/ap03.20220683",
-          "doiUrl": "https://doi.org/10.46254/ap03.20220683",
-          "title": "The Quantum Dot-sensitized Solar Cells (QDSSCs): A Review on Recent Achievements (2010-2021)",
-          "authors": [
-            "Layla Haythoor Kharboot",
-            "Nor Akmal Fadil",
-            "Tuty Asma Abu Baker",
-            "Abdilla Sani Mohd. Najib",
-            "Norhuda Hidayah Nordin"
-          ],
-          "journal": "International Conference on Industrial Engineering and Operations Management (IEOM)",
-          "publicationYear": 2023,
-          "publicationDate": "2023-05-10",
-          "volume": "",
-          "issue": "",
-          "pages": "4144-4160",
-          "type": "conference-paper"
         },
         {
           "openAlexId": "W4318189584",
@@ -372,6 +360,26 @@
           "issue": "1",
           "pages": "013001",
           "type": "article"
+        },
+        {
+          "openAlexId": "W4376118264",
+          "doi": "10.46254/ap03.20220683",
+          "doiUrl": "https://doi.org/10.46254/ap03.20220683",
+          "title": "The Quantum Dot-sensitized Solar Cells (QDSSCs): A Review on Recent Achievements (2010-2021)",
+          "authors": [
+            "Layla Haythoor Kharboot",
+            "Nor Akmal Fadil",
+            "Tuty Asma Abu Baker",
+            "Abdilla Sani Mohd. Najib",
+            "Norhuda Hidayah Nordin"
+          ],
+          "journal": "International Conference on Industrial Engineering and Operations Management (IEOM)",
+          "publicationYear": 2022,
+          "publicationDate": "2022-09-13",
+          "volume": "",
+          "issue": "",
+          "pages": "4144-4160",
+          "type": "conference-paper"
         },
         {
           "openAlexId": "W4200201794",
@@ -1339,7 +1347,7 @@
           "authors": [
             "Naveen Kumar"
           ],
-          "journal": "Materials research foundations",
+          "journal": "Materials Research Foundations",
           "publicationYear": 2023,
           "publicationDate": "2023-06-05",
           "volume": "",
@@ -1836,7 +1844,7 @@
             "M. Kovendhan",
             "D. Paul Joseph"
           ],
-          "journal": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+          "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
           "publicationYear": 2019,
           "publicationDate": "2019-10-23",
           "volume": "228",
@@ -1936,7 +1944,7 @@
             "Pravin S. Walke",
             "Natarajan Muthukumarasamy"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2017,
           "publicationDate": "2017-03-23",
           "volume": "28",
@@ -2106,7 +2114,7 @@
             "Yichuan Rui",
             "Li Zhang"
           ],
-          "journal": "Nanostructure science and technology",
+          "journal": "Nanostructure Science and Technology",
           "publicationYear": 2014,
           "publicationDate": "2014-03-18",
           "volume": "",
@@ -2189,7 +2197,7 @@
             "Chen-Yu Chou",
             "Chia‐Yuan Chen",
             "Min‐Hsin Yeh",
-            "Lu-Yin Lin",
+            "Lu‐Yin Lin",
             "R. Vittal",
             "Chun‐Guey Wu",
             "Kuo–Chuan Ho"
@@ -2513,7 +2521,7 @@
           "title": "The Effects of Co-Sensitization and Electronic Structure of Nanocrystalline N/TiO2 Anode on the Performance of Dye-Sensitized Solar Cells",
           "authors": [
             "Jingchang Zhang",
-            "Xin Liang Zheng",
+            "Xin Zheng",
             "Xiuying Yang",
             "Weiliang Cao"
           ],
@@ -2553,7 +2561,7 @@
             "Avi Shalav",
             "Santosh K. Shrestha"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2009,
           "publicationDate": "2009-11-25",
           "volume": "17",
@@ -2906,7 +2914,7 @@
             "Siti Nur Azella Zaine",
             "Farman Ullah"
           ],
-          "journal": "Springer proceedings in complexity",
+          "journal": "Springer Proceedings in Complexity",
           "publicationYear": 2021,
           "publicationDate": "2021-01-01",
           "volume": "",
@@ -3047,7 +3055,7 @@
           "title": "Electrophoretic Deposition of TiO2 Thin Films for Photocatalytic Degradation of Organic Pollutants in Water",
           "authors": [
             "Francis Wanjala Nyongesa",
-            "Bernard O. Aduda",
+            "Bernard Odhiambo Aduda",
             "Wilson G Nyaga"
           ],
           "journal": "Tanzania Journal of Science",
@@ -3202,7 +3210,7 @@
           "title": "Electrophoretic Deposition of Titanium Dioxide Thin Films for Photocatalytic Water Purification Systems",
           "authors": [
             "Francis Wanjala Nyongesa",
-            "Bernard O. Aduda"
+            "Bernard Odhiambo Aduda"
           ],
           "journal": "Advances in Materials",
           "publicationYear": 2017,
@@ -3445,7 +3453,7 @@
           ],
           "journal": "Russian Journal of Physical Chemistry A",
           "publicationYear": 2015,
-          "publicationDate": "2015-07-01",
+          "publicationDate": "2015-07-09",
           "volume": "89",
           "issue": "7",
           "pages": "1189-1194",
@@ -4739,7 +4747,7 @@
             "Forat Hamzah Alsultany",
             "M. H. A. Wahid"
           ],
-          "journal": "Key engineering materials",
+          "journal": "Key Engineering Materials",
           "publicationYear": 2022,
           "publicationDate": "2022-12-14",
           "volume": "936",
@@ -4874,7 +4882,7 @@
           ],
           "journal": "Battery energy",
           "publicationYear": 2022,
-          "publicationDate": "2022-01-01",
+          "publicationDate": "2022-01-30",
           "volume": "1",
           "issue": "1",
           "pages": "20210008",
@@ -5142,7 +5150,7 @@
             "Tingkai Zhao",
             "M. Mâaza"
           ],
-          "journal": "Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms",
+          "journal": "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms",
           "publicationYear": 2019,
           "publicationDate": "2019-08-08",
           "volume": "458",
@@ -5221,7 +5229,7 @@
           ],
           "journal": "International Journal of Nanoscience",
           "publicationYear": 2019,
-          "publicationDate": "2019-06-01",
+          "publicationDate": "2019-06-24",
           "volume": "18",
           "issue": "03n04",
           "pages": "1940056",
@@ -5738,6 +5746,23 @@
           "type": "article"
         },
         {
+          "openAlexId": "W2562217174",
+          "doi": "10.1142/s2010135x16500302",
+          "doiUrl": "https://doi.org/10.1142/s2010135x16500302",
+          "title": "Morphology-dependent space charge polarization and dielectric relaxation of CdO nanomorphotypes",
+          "authors": [
+            "Paulose Thomas",
+            "K. E. Abraham"
+          ],
+          "journal": "Journal of Advanced Dielectrics",
+          "publicationYear": 2016,
+          "publicationDate": "2016-12-30",
+          "volume": "06",
+          "issue": "04",
+          "pages": "1650030",
+          "type": "article"
+        },
+        {
           "openAlexId": "W2566985976",
           "doi": "10.1016/j.surfcoat.2016.12.071",
           "doiUrl": "https://doi.org/10.1016/j.surfcoat.2016.12.071",
@@ -5758,23 +5783,6 @@
           "volume": "310",
           "issue": "",
           "pages": "113-121",
-          "type": "article"
-        },
-        {
-          "openAlexId": "W2562217174",
-          "doi": "10.1142/s2010135x16500302",
-          "doiUrl": "https://doi.org/10.1142/s2010135x16500302",
-          "title": "Morphology-dependent space charge polarization and dielectric relaxation of CdO nanomorphotypes",
-          "authors": [
-            "Paulose Thomas",
-            "K. E. Abraham"
-          ],
-          "journal": "Journal of Advanced Dielectrics",
-          "publicationYear": 2016,
-          "publicationDate": "2016-12-01",
-          "volume": "06",
-          "issue": "04",
-          "pages": "1650030",
           "type": "article"
         },
         {
@@ -5855,7 +5863,7 @@
             "Ting Lv",
             "Chunkui Zhu"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2016,
           "publicationDate": "2016-07-25",
           "volume": "27",
@@ -6385,7 +6393,7 @@
             "Ping Song",
             "Shuqing Hu"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2015,
           "publicationDate": "2015-03-11",
           "volume": "26",
@@ -7036,7 +7044,7 @@
             "Sadia Ameen",
             "Mohammad Shaheer Akhtar",
             "Hyung‐Kee Seo",
-            "Hyung Shik Shin"
+            "Hyung–Shik Shin"
           ],
           "journal": "Wiley eBooks",
           "publicationYear": 2014,
@@ -7307,7 +7315,7 @@
             "Manveen Kaur",
             "Narendra Kumar Verma"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2013,
           "publicationDate": "2013-10-04",
           "volume": "24",
@@ -7325,7 +7333,7 @@
             "Sunil Kumar Ghosh",
             "Dakshinamoorthy Sathiyamoorthy"
           ],
-          "journal": "Springer series in materials science",
+          "journal": "Springer Series in Materials Science",
           "publicationYear": 2013,
           "publicationDate": "2013-10-02",
           "volume": "",
@@ -7340,7 +7348,7 @@
           "title": "Preparation and hydrophobicities of biomorphic ZnO based on carbon derived from indicalamus leaf template",
           "authors": [
             "Chang Lu",
-            "T Wang",
+            "Tianchi Wang",
             "Jian Kong",
             "Y Zhou",
             "Qin-Kun Yu",
@@ -7438,7 +7446,7 @@
             "L. V. Podrezova",
             "Samuele Porro",
             "Valentina Cauda",
-            "Marco Fontana",
+            "Marco P. Fontana",
             "Giancarlo Cicero"
           ],
           "journal": "Applied Physics A",
@@ -7556,7 +7564,7 @@
             "Manveen Kaur",
             "Narendra Kumar Verma"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2013,
           "publicationDate": "2013-05-22",
           "volume": "24",
@@ -8207,7 +8215,7 @@
             "Joan Ramon Morante",
             "Andreu Cabot"
           ],
-          "journal": "Journal of Physics D Applied Physics",
+          "journal": "Journal of Physics D: Applied Physics",
           "publicationYear": 2012,
           "publicationDate": "2012-09-27",
           "volume": "45",
@@ -8289,7 +8297,7 @@
             "Elena Maria Tresso",
             "Candido Fabrizio Pirri"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2012,
           "publicationDate": "2012-06-22",
           "volume": "22",
@@ -8382,7 +8390,7 @@
             "Dong Sub Kwak",
             "Hyoun Woo Kim"
           ],
-          "journal": "Journal of Physics D Applied Physics",
+          "journal": "Journal of Physics D: Applied Physics",
           "publicationYear": 2012,
           "publicationDate": "2012-05-01",
           "volume": "45",
@@ -8441,7 +8449,7 @@
           "title": "Nanoscale Chemical Imaging of Zinc Oxide Nanowire Corrosion",
           "authors": [
             "Katherine Leslee A. Cimatu",
-            "Shannon M. Mahurin",
+            "Shannon Mark Mahurin",
             "Kent A. Meyer",
             "R.W. Shaw"
           ],
@@ -8723,7 +8731,7 @@
           "authors": [
             "Tao Xu"
           ],
-          "journal": "Green energy and technology",
+          "journal": "Green Energy and Technology",
           "publicationYear": 2011,
           "publicationDate": "2011-09-04",
           "volume": "",
@@ -8759,7 +8767,7 @@
           "title": "Zero-dimensional, one-dimensional, two-dimensional and three-dimensional nanostructured materials for advanced electrochemical energy devices",
           "authors": [
             "Jitendra N. Tiwari",
-            "Rajanish N. Tiwari",
+            "Rajanish Nath Tiwari",
             "Kwang S. Kim"
           ],
           "journal": "Progress in Materials Science",
@@ -9041,7 +9049,7 @@
             "Hyun Wook Kang",
             "Koo Hyun Nam",
             "Junyeob Yeo",
-            "Suk Joon Hong",
+            "Sukjoon Hong",
             "Costas P. Grigoropoulos",
             "Hyung Jin Sung"
           ],
@@ -9061,9 +9069,9 @@
           "authors": [
             "Cheng Chao Li",
             "Xiao Ming Yin",
-            "Qiu Hong Li",
+            "Qiuhong Li",
             "Li Bao Chen",
-            "Tai Hong Wang"
+            "Taihong Wang"
           ],
           "journal": "Chemistry - A European Journal",
           "publicationYear": 2011,
@@ -9082,7 +9090,7 @@
             "Cheng Chao Li",
             "Xiao Ming Yin",
             "Qiu Hong Li",
-            "Tai Hong Wang"
+            "Taihong Wang"
           ],
           "journal": "CrystEngComm",
           "publicationYear": 2011,
@@ -9611,7 +9619,7 @@
           "authors": [
             "Benoit N. Illy"
           ],
-          "journal": "",
+          "journal": "Spiral (Imperial College London)",
           "publicationYear": 2009,
           "publicationDate": "2009-11-01",
           "volume": "",
@@ -9628,7 +9636,7 @@
             "Zhenzhen Yang",
             "Tao Xu",
             "Yasuo Ito",
-            "U. Welp",
+            "Ulrich Welp",
             "W. K. Kwok"
           ],
           "journal": "The Journal of Physical Chemistry C",
@@ -9676,7 +9684,7 @@
             "Shengliang Zhong",
             "Hanzeyu Xu"
           ],
-          "journal": "Journal of Physics Conference Series",
+          "journal": "Journal of Physics: Conference Series",
           "publicationYear": 2009,
           "publicationDate": "2009-09-01",
           "volume": "188",
@@ -9767,7 +9775,7 @@
             "Wang Guo",
             "Jingkui Liang"
           ],
-          "journal": "Journal of Physics D Applied Physics",
+          "journal": "Journal of Physics D: Applied Physics",
           "publicationYear": 2009,
           "publicationDate": "2009-07-16",
           "volume": "42",
@@ -9783,7 +9791,7 @@
           "authors": [
             "Avi Shalav"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2009,
           "publicationDate": "2009-02-16",
           "volume": "17",
@@ -9821,7 +9829,7 @@
           "authors": [
             "Zhenzhen Yang",
             "Tao Xu",
-            "U. Welp",
+            "Ulrich Welp",
             "W. K. Kwok"
           ],
           "journal": "MRS Proceedings",
@@ -11322,7 +11330,7 @@
             "Sadia Ameen",
             "Mohammad Shaheer Akhtar",
             "Minwu Song",
-            "Hyung Shik Shin"
+            "Hyung–Shik Shin"
           ],
           "journal": "InTech eBooks",
           "publicationYear": 2013,
@@ -11786,7 +11794,7 @@
             "Chang Neng Zhang",
             "Huan Jun Tian"
           ],
-          "journal": "Key engineering materials",
+          "journal": "Key Engineering Materials",
           "publicationYear": 2010,
           "publicationDate": "2010-11-01",
           "volume": "451",
@@ -12488,7 +12496,7 @@
             "Giovanni Drera",
             "Camilla Baratto",
             "Antonio Braga",
-            "L. Sangaletti"
+            "Luigi Sangaletti"
           ],
           "journal": "ACS Applied Materials & Interfaces",
           "publicationYear": 2014,
@@ -13010,7 +13018,7 @@
             "Sheng‐Jye Cherng",
             "Shing‐Yi Suen"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2011,
           "publicationDate": "2011-09-22",
           "volume": "21",
@@ -13068,7 +13076,7 @@
             "Lin Wu",
             "Jianping Zheng",
             "Xinli Jia",
-            "D. Roy",
+            "Dipankar Roy",
             "John B. McLaughlin",
             "Sitaraman Krishnan"
           ],
@@ -13241,7 +13249,7 @@
           "authors": [
             "Corina Orha",
             "Mircea Nicolaescu",
-            "Mina-Ionela Morariu",
+            "Mina Ionela Popescu",
             "Tatiana Galatonova",
             "Simon Busuioc",
             "Carmen Lazău",
@@ -13364,7 +13372,7 @@
           "authors": [
             "Bayram Kılıç"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2019,
           "publicationDate": "2019-01-02",
           "volume": "30",
@@ -13579,7 +13587,7 @@
             "Miao Zhang",
             "Zhaoqi Sun"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2015,
           "publicationDate": "2015-12-30",
           "volume": "27",
@@ -13825,7 +13833,7 @@
           ],
           "journal": "Nanoscale Research Letters",
           "publicationYear": 2012,
-          "publicationDate": "2012-12-01",
+          "publicationDate": "2012-12-28",
           "volume": "7",
           "issue": "1",
           "pages": "688",
@@ -13863,7 +13871,7 @@
             "R. Vittal",
             "Kuo–Chuan Ho"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2012,
           "publicationDate": "2012-09-26",
           "volume": "22",
@@ -14120,7 +14128,7 @@
           "authors": [
             "Corina Orha",
             "Mircea Nicolaescu",
-            "Mina-Ionela Morariu",
+            "Mina Ionela Popescu",
             "Tatiana Galatonova",
             "Simon Busuioc",
             "Carmen Lazău",
@@ -14144,7 +14152,7 @@
             "Norasikin Ahmad Ludin",
             "Nur Ezyanie Safie"
           ],
-          "journal": "Sustainable materials and technology",
+          "journal": "Sustainable Materials and Technology",
           "publicationYear": 2023,
           "publicationDate": "2023-05-13",
           "volume": "",
@@ -14275,7 +14283,7 @@
           ],
           "journal": "Chemistry of Heterocyclic Compounds",
           "publicationYear": 2019,
-          "publicationDate": "2019-11-01",
+          "publicationDate": "2019-11-26",
           "volume": "55",
           "issue": "11",
           "pages": "1013-1034",
@@ -14316,7 +14324,7 @@
           ],
           "journal": "Journal of Semiconductors",
           "publicationYear": 2018,
-          "publicationDate": "2018-03-01",
+          "publicationDate": "2018-03-27",
           "volume": "39",
           "issue": "3",
           "pages": "033005",
@@ -14409,7 +14417,7 @@
           ],
           "journal": "Journal of the Korean Physical Society",
           "publicationYear": 2017,
-          "publicationDate": "2017-08-01",
+          "publicationDate": "2017-08-12",
           "volume": "71",
           "issue": "3",
           "pages": "171-177",
@@ -14529,7 +14537,7 @@
             "Sahbudin B. Shaari",
             "Azimah Omar"
           ],
-          "journal": "Materials science forum",
+          "journal": "Materials Science Forum",
           "publicationYear": 2016,
           "publicationDate": "2016-03-04",
           "volume": "846",
@@ -14590,7 +14598,7 @@
           ],
           "journal": "NANO",
           "publicationYear": 2015,
-          "publicationDate": "2015-10-01",
+          "publicationDate": "2015-10-16",
           "volume": "10",
           "issue": "07",
           "pages": "1550103",
@@ -14690,7 +14698,7 @@
             "Savisha Mahalingam",
             "Aisyah Bolhan"
           ],
-          "journal": "Ceramic engineering and science proceedings",
+          "journal": "Ceramic Engineering and Science Proceedings",
           "publicationYear": 2014,
           "publicationDate": "2014-12-19",
           "volume": "",
@@ -14999,7 +15007,7 @@
             "Sahbudin B. Shaari",
             "Mohd Raihan Taha"
           ],
-          "journal": "Journal of Physics D Applied Physics",
+          "journal": "Journal of Physics D: Applied Physics",
           "publicationYear": 2013,
           "publicationDate": "2013-03-27",
           "volume": "46",
@@ -15677,7 +15685,7 @@
           "authors": [
             "Avi Shalav"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2009,
           "publicationDate": "2009-08-18",
           "volume": "17",
@@ -16407,7 +16415,7 @@
           ],
           "journal": "Energy Technology",
           "publicationYear": 2026,
-          "publicationDate": "2026-10-01",
+          "publicationDate": "2026-10-24",
           "volume": "14",
           "issue": "10",
           "pages": "e70699",
@@ -16864,7 +16872,7 @@
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
             "Kang‐Ling Liau",
-            "Changwei Hu",
+            "Chia Hui Hu",
             "Chih‐Hung Chen",
             "Yun‐Shuo Liu",
             "Wei‐Chun Chou",
@@ -16932,7 +16940,7 @@
             "Janne Halme",
             "Heikki A. Nurmi",
             "Aldeliane M. da Silva",
-            "Gabriela S. Lorite",
+            "Gabriela Simone Lorite",
             "David Martineau",
             "Stèphanie Narbey",
             "Naeimeh Mozaffari",
@@ -16961,7 +16969,7 @@
             "Janusz Strzelecki",
             "Anna M. Zawadzka"
           ],
-          "journal": "Physica B Condensed Matter",
+          "journal": "Physica B: Condensed Matter",
           "publicationYear": 2024,
           "publicationDate": "2024-03-15",
           "volume": "682",
@@ -17891,7 +17899,7 @@
           ],
           "journal": "ChemNanoMat",
           "publicationYear": 2026,
-          "publicationDate": "2026-11-01",
+          "publicationDate": "2026-11-14",
           "volume": "12",
           "issue": "11",
           "pages": "e70398",
@@ -18299,7 +18307,7 @@
             "Shofia Saghya Infant",
             "Arivudainambi Saravanan",
             "Vidhya Lakshmi Sivakumar",
-            "P. Thamarai",
+            "Packiyam Thamarai",
             "Sivasubramanian Manikandan",
             "Shivani Chopra",
             "Hitesh Chopra"
@@ -18632,7 +18640,7 @@
             "Yuna Lee",
             "Tung Thanh Dang",
             "Thanh‐Tuân Bui",
-            "Hui-Seon Kim"
+            "Hui‐Seon Kim"
           ],
           "journal": "Sustainable Chemistry for Energy Materials",
           "publicationYear": 2026,
@@ -18999,9 +19007,9 @@
             "Mérida Sotelo-Lerma",
             "Hailin Zhao Hu"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2023,
-          "publicationDate": "2023-12-01",
+          "publicationDate": "2023-12-10",
           "volume": "34",
           "issue": "36",
           "pages": "2263",
@@ -19102,7 +19110,7 @@
           ],
           "journal": "ChemistrySelect",
           "publicationYear": 2026,
-          "publicationDate": "2026-11-01",
+          "publicationDate": "2026-11-24",
           "volume": "11",
           "issue": "44",
           "pages": "e75272",
@@ -19540,7 +19548,7 @@
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
             "Kang‐Ling Liau",
-            "Changwei Hu",
+            "Chia Hui Hu",
             "Chih‐Hung Chen",
             "Yun‐Shuo Liu",
             "Wei‐Chun Chou",
@@ -19938,7 +19946,7 @@
       "doi": "10.1016/j.orgel.2023.106847",
       "title": "Enhancing efficiency and stability of perovskite solar cells through two-step deposition method with the addition of cesium halides to PbI2 precursor",
       "publicationYear": 2023,
-      "currentCitationCount": 11,
+      "currentCitationCount": 12,
       "sourceUrl": "https://api.openalex.org/works?filter=cites:W4376619834",
       "citationsByYear": [
         {
@@ -19955,7 +19963,7 @@
         },
         {
           "year": 2026,
-          "citations": 3
+          "citations": 4
         }
       ],
       "rawCitationsByYear": [
@@ -19973,15 +19981,15 @@
         },
         {
           "year": 2026,
-          "citations": 3
+          "citations": 4
         }
       ],
-      "historyTotal": 11,
-      "rawHistoryTotal": 11,
+      "historyTotal": 12,
+      "rawHistoryTotal": 12,
       "excludedInvalidCitationCount": 0,
       "excludedInvalidCitations": [],
       "unassignedCitationCount": 0,
-      "citingWorkCount": 11,
+      "citingWorkCount": 12,
       "citingArticlesWithDoiCount": 11,
       "citingArticlesWithDoi": [
         {
@@ -20007,6 +20015,26 @@
           "type": "article"
         },
         {
+          "openAlexId": "W7119465149",
+          "doi": "10.1007/s10854-025-16379-2",
+          "doiUrl": "https://doi.org/10.1007/s10854-025-16379-2",
+          "title": "Optimized surface engineering of zinc oxide thin films for enhanced performance of MAPbI3 perovskite layers",
+          "authors": [
+            "Subathra Muniandy",
+            "Muhammad Idzdihar Bin Idris",
+            "Z. A. F. M. Napiah",
+            "Zarina Baharudin",
+            "Marzaini Rashid"
+          ],
+          "journal": "Journal of Materials Science: Materials in Electronics",
+          "publicationYear": 2026,
+          "publicationDate": "2026-01-09",
+          "volume": "37",
+          "issue": "2",
+          "pages": "156",
+          "type": "article"
+        },
+        {
           "openAlexId": "W7118118095",
           "doi": "10.1002/slct.202503737",
           "doiUrl": "https://doi.org/10.1002/slct.202503737",
@@ -20021,30 +20049,10 @@
           ],
           "journal": "ChemistrySelect",
           "publicationYear": 2026,
-          "publicationDate": "2026-01-01",
+          "publicationDate": "2026-01-03",
           "volume": "11",
           "issue": "1",
           "pages": "e03737",
-          "type": "article"
-        },
-        {
-          "openAlexId": "W7119465149",
-          "doi": "10.1007/s10854-025-16379-2",
-          "doiUrl": "https://doi.org/10.1007/s10854-025-16379-2",
-          "title": "Optimized surface engineering of zinc oxide thin films for enhanced performance of MAPbI3 perovskite layers",
-          "authors": [
-            "Subathra Muniandy",
-            "Muhammad Idzdihar Bin Idris",
-            "Z. A. F. M. Napiah",
-            "Zarina Baharudin",
-            "Marzaini Rashid"
-          ],
-          "journal": "Journal of Materials Science Materials in Electronics",
-          "publicationYear": 2026,
-          "publicationDate": "2026-01-01",
-          "volume": "37",
-          "issue": "2",
-          "pages": "156",
           "type": "article"
         },
         {
@@ -20801,7 +20809,7 @@
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
             "Kang‐Ling Liau",
-            "Changwei Hu",
+            "Chia Hui Hu",
             "Chih‐Hung Chen",
             "Yun‐Shuo Liu",
             "Wei‐Chun Chou",
@@ -21814,7 +21822,7 @@
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
             "Kang‐Ling Liau",
-            "Changwei Hu",
+            "Chia Hui Hu",
             "Chih‐Hung Chen",
             "Yun‐Shuo Liu",
             "Wei‐Chun Chou",
@@ -22272,7 +22280,7 @@
             "Shih‐I Lu",
             "Hsiao‐Chi Hsieh",
             "Kang‐Ling Liau",
-            "Changwei Hu",
+            "Chia Hui Hu",
             "Chih‐Hung Chen",
             "Yun‐Shuo Liu",
             "Wei‐Chun Chou",
@@ -22364,7 +22372,7 @@
             "Wei‐Hao Chiu",
             "Shih‐Hsuan Chen",
             "Ming-Chung Wu",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Materials Today Energy",
           "publicationYear": 2026,
@@ -22405,7 +22413,7 @@
             "Rahul Narasimhan Arunagirinathan",
             "Maimur Hossain"
           ],
-          "journal": "Engineering materials",
+          "journal": "Engineering Materials",
           "publicationYear": 2026,
           "publicationDate": "2026-05-25",
           "volume": "",
@@ -22422,7 +22430,7 @@
             "Bharat Bhushan Bhatt",
             "Dipti Gupta"
           ],
-          "journal": "Engineering materials",
+          "journal": "Engineering Materials",
           "publicationYear": 2026,
           "publicationDate": "2026-05-25",
           "volume": "",
@@ -22442,7 +22450,7 @@
             "Wei‐Chen Chu",
             "Yi-Wen Sung",
             "Gao Chen",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Chemical Engineering Journal",
           "publicationYear": 2026,
@@ -22528,7 +22536,7 @@
             "Hui Lin Li",
             "Ying Liu",
             "Rong Liu",
-            "Fu Min Li",
+            "Fumin Li",
             "Chong Chen"
           ],
           "journal": "Materials Today Chemistry",
@@ -22679,7 +22687,7 @@
           "authors": [
             "Ziv Hameiri"
           ],
-          "journal": "Progress in Photovoltaics Research and Applications",
+          "journal": "Progress in Photovoltaics: Research and Applications",
           "publicationYear": 2024,
           "publicationDate": "2024-11-11",
           "volume": "32",
@@ -22791,9 +22799,9 @@
             "M. Y. A. Rahman",
             "А. А. Умар"
           ],
-          "journal": "Journal of Materials Science Materials in Electronics",
+          "journal": "Journal of Materials Science: Materials in Electronics",
           "publicationYear": 2026,
-          "publicationDate": "2026-04-01",
+          "publicationDate": "2026-04-28",
           "volume": "37",
           "issue": "12",
           "pages": "936",
@@ -23546,7 +23554,7 @@
           "title": "Analysis of electrochemical performance for lithium-air flow battery with lithium peroxide deposition in discharging",
           "authors": [
             "wenshuai Cheng",
-            "wei Chen"
+            "Wei Chen"
           ],
           "journal": "Research Square",
           "publicationYear": 2026,
@@ -23571,7 +23579,7 @@
             "P. Varatharajan",
             "Jen‐Fu Hsu",
             "Gao Chen",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Chemical Engineering Journal",
           "publicationYear": 2026,
@@ -23674,7 +23682,7 @@
           "title": "Recent advancements in membranes for vanadium redox flow batteries",
           "authors": [
             "Ting Zhang",
-            "Lili Lin",
+            "Liangbin Lin",
             "Huanxi Liao",
             "Gao Yu",
             "Xin Wang",
@@ -23964,7 +23972,7 @@
             "Wei‐Hao Chiu",
             "Shih‐Hsuan Chen",
             "Ming-Chung Wu",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Materials Today Energy",
           "publicationYear": 2026,
@@ -24058,7 +24066,7 @@
             "Wei‐Chen Chu",
             "Yi-Wen Sung",
             "Gao Chen",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Chemical Engineering Journal",
           "publicationYear": 2026,
@@ -24110,7 +24118,7 @@
           ],
           "journal": "Solar RRL",
           "publicationYear": 2026,
-          "publicationDate": "2026-01-01",
+          "publicationDate": "2026-01-10",
           "volume": "10",
           "issue": "1",
           "pages": "e202500762",
@@ -24180,7 +24188,7 @@
             "P. Varatharajan",
             "Jen‐Fu Hsu",
             "Gao Chen",
-            "Kun-Mu Lee"
+            "Kun‐Mu Lee"
           ],
           "journal": "Chemical Engineering Journal",
           "publicationYear": 2026,
