@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 43,
   "notFoundCount": 0,
-  "lastSuccessfulUpdate": "2026-12-29T09:41:51Z",
+  "lastSuccessfulUpdate": "2026-12-30T09:26:27Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -66,8 +66,8 @@
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
       "citationCount": 7,
-      "fwci": 6.2166,
-      "citationPercentile": 0.96319719,
+      "fwci": 6.1527,
+      "citationPercentile": 0.96266516,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
@@ -105,8 +105,8 @@
       "openAlexId": "W4411847970",
       "url": "https://openalex.org/W4411847970",
       "citationCount": 9,
-      "fwci": 0.3398,
-      "citationPercentile": 0.28162974,
+      "fwci": 0.3358,
+      "citationPercentile": 0.27656027,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -442,12 +442,12 @@
       "title": "Effects of mesoscopic poly(3,4-ethylenedioxythiophene) films as counter electrodes for dye-sensitized solar cells",
       "openAlexId": "W2055510369",
       "url": "https://openalex.org/W2055510369",
-      "citationCount": 97,
-      "fwci": 3.6228,
-      "citationPercentile": 0.92466539,
+      "citationCount": 98,
+      "fwci": 3.6218,
+      "citationPercentile": 0.92460733,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
+      "openAlexUpdatedDate": "2026-12-30T07:25:40.243907"
     },
     "10.1016/j.solmat.2009.07.017": {
       "status": "verified",
@@ -481,12 +481,12 @@
       "title": "Formation of Branched ZnO Nanowires from Solvothermal Method and Dye-Sensitized Solar Cells Applications",
       "openAlexId": "W2055166593",
       "url": "https://openalex.org/W2055166593",
-      "citationCount": 293,
-      "fwci": 11.3981,
-      "citationPercentile": 0.98980487,
+      "citationCount": 294,
+      "fwci": 11.3919,
+      "citationPercentile": 0.9898177,
       "isTop1Percent": false,
       "isTop10Percent": true,
-      "openAlexUpdatedDate": "2026-12-21T08:40:32.006807"
+      "openAlexUpdatedDate": "2026-12-30T07:25:40.243907"
     },
     "10.1016/j.optcom.2004.10.003": {
       "status": "verified",
