@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:55:41Z",
+  "generatedAt": "2026-12-31T07:58:12Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 548,
-    "activeUsers": 255,
-    "sessions": 300,
-    "engagementRate": 0.19333333333333333
+    "pageViews": 526,
+    "activeUsers": 257,
+    "sessions": 298,
+    "engagementRate": 0.18120805369127516
   },
   "monthlyTrend": [
     {
@@ -39,58 +39,52 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 631,
-      "activeUsers": 262
+      "pageViews": 647,
+      "activeUsers": 273
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 167,
-      "activeUsers": 142
+      "pageViews": 166,
+      "activeUsers": 141
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 72,
+      "pageViews": 64,
       "activeUsers": 8
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 36,
+      "pageViews": 35,
       "activeUsers": 10
     },
     {
       "title": "Conference Publications | Wei-Hao Chiu",
       "path": "/publications/conferences/",
-      "pageViews": 34,
+      "pageViews": 28,
       "activeUsers": 5
     },
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/index.html",
-      "pageViews": 19,
+      "pageViews": 18,
       "activeUsers": 3
     },
     {
       "title": "Chinese Journal Publications | Wei-Hao Chiu",
       "path": "/publications/chinese-journals/",
       "pageViews": 14,
-      "activeUsers": 9
+      "activeUsers": 11
     },
     {
       "title": "News | Wei-Hao Chiu",
       "path": "/news.html",
-      "pageViews": 14,
+      "pageViews": 12,
       "activeUsers": 7
-    },
-    {
-      "title": "Patents | Wei-Hao Chiu",
-      "path": "/patents.html",
-      "pageViews": 13,
-      "activeUsers": 6
     },
     {
       "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
@@ -111,10 +105,10 @@
       "activeUsers": 5
     },
     {
-      "title": "Publications | Wei-Hao Chiu",
-      "path": "/publications.html",
+      "title": "Patents | Wei-Hao Chiu",
+      "path": "/patents.html",
       "pageViews": 10,
-      "activeUsers": 5
+      "activeUsers": 6
     },
     {
       "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
@@ -133,13 +127,19 @@
       "path": "/publications/10-1016-j-solmat-2025-114015.html",
       "pageViews": 7,
       "activeUsers": 7
+    },
+    {
+      "title": "Publications | Wei-Hao Chiu",
+      "path": "/publications.html",
+      "pageViews": 7,
+      "activeUsers": 4
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 280,
-      "activeUsers": 246
+      "sessions": 279,
+      "activeUsers": 249
     },
     {
       "channel": "Referral",
@@ -148,8 +148,8 @@
     },
     {
       "channel": "Organic Search",
-      "sessions": 6,
-      "activeUsers": 6
+      "sessions": 5,
+      "activeUsers": 5
     },
     {
       "channel": "AI Assistant",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 280,
-      "activeUsers": 246
+      "sessions": 279,
+      "activeUsers": 249
     },
     {
       "source": "l.meta.ai",
@@ -173,8 +173,8 @@
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 4,
-      "activeUsers": 4
+      "sessions": 3,
+      "activeUsers": 3
     },
     {
       "source": "cgu.edu.tw",
@@ -216,18 +216,18 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 81,
-      "pageViews": 83
+      "activeUsers": 79,
+      "pageViews": 80
     },
     {
       "country": "China",
-      "activeUsers": 32,
-      "pageViews": 34
+      "activeUsers": 33,
+      "pageViews": 35
     },
     {
       "country": "United Kingdom",
-      "activeUsers": 19,
-      "pageViews": 18
+      "activeUsers": 18,
+      "pageViews": 17
     },
     {
       "country": "Brazil",
@@ -236,8 +236,8 @@
     },
     {
       "country": "France",
-      "activeUsers": 13,
-      "pageViews": 14
+      "activeUsers": 16,
+      "pageViews": 17
     },
     {
       "country": "Hong Kong",
@@ -246,18 +246,13 @@
     },
     {
       "country": "Taiwan",
-      "activeUsers": 12,
-      "pageViews": 293
+      "activeUsers": 13,
+      "pageViews": 271
     },
     {
       "country": "India",
       "activeUsers": 10,
       "pageViews": 15
-    },
-    {
-      "country": "Indonesia",
-      "activeUsers": 6,
-      "pageViews": 6
     },
     {
       "country": "Ecuador",
@@ -266,6 +261,11 @@
     },
     {
       "country": "Germany",
+      "activeUsers": 5,
+      "pageViews": 5
+    },
+    {
+      "country": "Indonesia",
       "activeUsers": 5,
       "pageViews": 5
     },
@@ -281,8 +281,8 @@
     },
     {
       "country": "Singapore",
-      "activeUsers": 4,
-      "pageViews": 4
+      "activeUsers": 5,
+      "pageViews": 5
     },
     {
       "country": "Vietnam",
@@ -297,17 +297,17 @@
     },
     {
       "device": "mobile",
-      "activeUsers": 5
+      "activeUsers": 7
     }
   ],
   "academicEvents": [
     {
-      "eventName": "patent_click",
+      "eventName": "doi_click",
       "eventCount": 8
     },
     {
-      "eventName": "doi_click",
-      "eventCount": 7
+      "eventName": "patent_click",
+      "eventCount": 6
     },
     {
       "eventName": "orcid_click",
