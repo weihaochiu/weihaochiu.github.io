@@ -297,5 +297,33 @@
         "caption": "At 驛站 after the seminar, 25 November 2026. Behind us: “Good Science Begins with Communication.” Photo supplied by Wei-Hao Chiu."
       }
     ]
+  },
+  {
+    "id": "leo-solar-forum-2026",
+    "sortDate": "2026-12-29",
+    "dateLabel": "29 December 2026",
+    "title": "Forum on Solar Energy for LEO Satellites and Space Applications",
+    "summary": "At the forum in Taoyuan, I especially enjoyed Prof. Yi Hou’s invited talk on perovskite solar cells in space.",
+    "paragraphs": [
+      "During the forum at LOCKIN CENTER in Taoyuan, I spoke with Professors Hao-Chung Kuo, Eric Wei-Guang Diau, Yi Hou, and Kun-Mu Lee. Prof. Hou’s invited talk, “Perovskite Tandem Photovoltaics for Space in the AI Era,” stood out to me.",
+      "Prof. Hou shared early data from CRIMSON-1, reporting that both flexible perovskite solar modules were still operating at or above their initial efficiency levels after about 331 orbits around Earth."
+    ],
+    "image": {
+      "src": "assets/images/news/leo-solar-forum-2026-group.webp",
+      "full": "assets/images/news/leo-solar-forum-2026-group-full.jpg",
+      "width": 1000,
+      "height": 750,
+      "alt": "Five forum participants making finger hearts in front of the LOCKIN CENTER sign.",
+      "caption": "From right to left, Wei-Hao Chiu, Prof. Hao-Chung Kuo, Prof. Eric Wei-Guang Diau, Prof. Yi Hou, and Prof. Kun-Mu Lee.",
+      "thumbnail": "assets/images/news/leo-solar-forum-2026-group-thumb.webp",
+      "thumbnailWidth": 280,
+      "thumbnailHeight": 210
+    },
+    "sources": [
+      {
+        "url": "https://www.tpria.org/leo-satellite-space-solar-forum",
+        "label": "Official forum program"
+      }
+    ]
   }
 ]
