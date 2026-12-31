@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-28T15:58:44+08:00",
+  "generatedAt": "2026-12-31T15:53:57+08:00",
   "repository": "https://github.com/weihaochiu/weihaochiu.github.io",
-  "status": "partial",
+  "status": "completed",
   "summary": {
     "publications": 0,
     "patents": 2,
@@ -16,8 +16,8 @@
     },
     "totalCandidates": 2,
     "sourceErrors": 0,
-    "sourceWarnings": 4,
-    "resolvedRecordsSuppressed": 13
+    "sourceWarnings": 0,
+    "resolvedRecordsSuppressed": 17
   },
   "publications": [],
   "patents": [
@@ -180,7 +180,7 @@
       "url": "https://pub.orcid.org/v3.0/0000-0003-4484-3117/works",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-28T15:58:38+08:00",
+      "checkedAt": "2026-12-31T15:53:48+08:00",
       "candidateCount": 2
     },
     {
@@ -188,51 +188,23 @@
       "url": "https://patents.google.com/?q=inventor%3D%22Wei-Hao+Chiu%22",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-28T15:58:39+08:00",
+      "checkedAt": "2026-12-31T15:53:48+08:00",
       "candidateCount": 10
-    },
-    {
-      "name": "Google Patents exact record EP3910799B1",
-      "url": "https://patents.google.com/patent/EP3910799B1/en",
-      "status": "warning",
-      "message": "HTTP 429: Too Many Requests",
-      "checkedAt": "2026-12-28T15:58:40+08:00"
     },
     {
       "name": "Google Patents",
       "url": "https://patents.google.com/?q=inventor%3D%22%E9%82%B1%E5%81%89%E8%B1%AA%22",
       "status": "success",
       "message": "",
-      "checkedAt": "2026-12-28T15:58:41+08:00",
+      "checkedAt": "2026-12-31T15:53:53+08:00",
       "candidateCount": 10
-    },
-    {
-      "name": "Google Patents exact record TW201620377A",
-      "url": "https://patents.google.com/patent/TW201620377A/en",
-      "status": "warning",
-      "message": "HTTP 429: Too Many Requests",
-      "checkedAt": "2026-12-28T15:58:42+08:00"
-    },
-    {
-      "name": "Google Patents exact record TWI592090B",
-      "url": "https://patents.google.com/patent/TWI592090B/en",
-      "status": "warning",
-      "message": "HTTP 429: Too Many Requests",
-      "checkedAt": "2026-12-28T15:58:43+08:00"
-    },
-    {
-      "name": "Google Patents exact record TW202222029A",
-      "url": "https://patents.google.com/patent/TW202222029A/en",
-      "status": "warning",
-      "message": "HTTP 429: Too Many Requests",
-      "checkedAt": "2026-12-28T15:58:44+08:00"
     },
     {
       "name": "GRB (Playwright snapshot)",
       "url": "https://www.grb.gov.tw/advq?queryStr=%E9%82%B1%E5%81%89%E8%B1%AA&queryType=grb05",
       "status": "success",
       "message": "GRB Playwright discovery completed; 0 pending record(s) require review.",
-      "checkedAt": "2026-12-28T15:58:44+08:00",
+      "checkedAt": "2026-12-31T15:53:57+08:00",
       "candidateCount": 0
     }
   ],
