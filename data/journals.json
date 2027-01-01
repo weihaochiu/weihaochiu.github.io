@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-10T12:32:25.443785Z",
+  "lastUpdated": "2027-01-01T11:06:00.660193Z",
   "journalCount": 22,
   "activeJournalCount": 22,
   "sourcePolicy": {
@@ -30,7 +30,8 @@
       "title": "Advanced Functional Materials",
       "aliases": [
         "Advanced Functional Materials",
-        "Adv Funct Materials"
+        "Adv Funct Materials",
+        "Adv Funct Mater"
       ],
       "metricsByYear": {
         "2012": {
@@ -524,9 +525,34 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ADV FUNCT MATER&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 19.9,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=advanced+functional+materials",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:58:54.684387Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=advanced+functional+materials",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:58:54.684387Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Adv Funct Materials",
+      "abbreviation": "Adv Funct Mater",
       "publisher": "Wiley",
       "issn": "1616-301X",
       "eissn": "1616-3028",
@@ -546,11 +572,11 @@
       "openAlexId": "S135204980",
       "openAlexUrl": "https://openalex.org/S135204980",
       "openAlexStats": {
-        "worksCount": 44569,
-        "citedByCount": 2839953,
-        "twoYearMeanCitedness": 18.54,
-        "hIndex": 500,
-        "i10Index": 29872
+        "worksCount": 44134,
+        "citedByCount": 2887210,
+        "twoYearMeanCitedness": 18.19,
+        "hIndex": 503,
+        "i10Index": 30187
       },
       "foundedYear": 2001,
       "publicationCount": 1,
@@ -602,19 +628,19 @@
       "currentlyUsedInPublications": true,
       "country": "Germany",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 28.7,
         "hIndex": 459,
         "sjr": 5.022,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=advanced+functional+materials",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:06.028141Z",
+          "retrievedAt": "2027-01-01T10:58:54.684414Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -626,7 +652,8 @@
       "journalId": "advanced-science",
       "title": "Advanced Science",
       "aliases": [
-        "Advanced Science"
+        "Advanced Science",
+        "Adv Sci (Weinh)"
       ],
       "metricsByYear": {
         "2025": {
@@ -710,9 +737,34 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ADV SCI&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 14.1,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=advanced+science",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:16.796286Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=advanced+science",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:16.796286Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Advanced Science",
+      "abbreviation": "Adv Sci (Weinh)",
       "publisher": "Wiley",
       "issn": "2198-3844",
       "eissn": "2198-3844",
@@ -731,11 +783,11 @@
       "openAlexId": "S2737737698",
       "openAlexUrl": "https://openalex.org/S2737737698",
       "openAlexStats": {
-        "worksCount": 23121,
-        "citedByCount": 801998,
-        "twoYearMeanCitedness": 13.55,
-        "hIndex": 297,
-        "i10Index": 12369
+        "worksCount": 23186,
+        "citedByCount": 825881,
+        "twoYearMeanCitedness": 13.69,
+        "hIndex": 299,
+        "i10Index": 12767
       },
       "publicationCount": 2,
       "publicationYears": [
@@ -779,19 +831,19 @@
       "currentlyUsedInPublications": true,
       "country": "Germany",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 18.1,
         "hIndex": 253,
         "sjr": 3.288,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=advanced+science",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:10.018198Z",
+          "retrievedAt": "2027-01-01T10:59:16.796314Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -804,7 +856,8 @@
       "title": "Chemical Communications",
       "aliases": [
         "Chemical Communications",
-        "Chem. Commun."
+        "Chem. Commun.",
+        "Chem Commun (Camb)"
       ],
       "metricsByYear": {
         "2012": {
@@ -1278,9 +1331,34 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=CHEM COMMUN&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 4.3,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=chemical+communications",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:36.244394Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=chemical+communications",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:36.244394Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Chem. Commun.",
+      "abbreviation": "Chem Commun (Camb)",
       "publisher": "Royal Society of Chemistry",
       "issn": "1359-7345",
       "eissn": "1364-548X",
@@ -1300,11 +1378,11 @@
       "openAlexId": "S152760256",
       "openAlexUrl": "https://openalex.org/S152760256",
       "openAlexStats": {
-        "worksCount": 78921,
-        "citedByCount": 3426727,
-        "twoYearMeanCitedness": 4.1,
-        "hIndex": 419,
-        "i10Index": 56339
+        "worksCount": 79100,
+        "citedByCount": 3463104,
+        "twoYearMeanCitedness": 4.48,
+        "hIndex": 421,
+        "i10Index": 56552
       },
       "foundedYear": 1996,
       "publicationCount": 1,
@@ -1353,7 +1431,7 @@
           "priority": 60
         }
       },
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
@@ -1362,13 +1440,13 @@
         "hIndex": 397,
         "sjr": 0.907,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=chemical+communications",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:13.396060Z",
+          "retrievedAt": "2027-01-01T10:59:36.244421Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -1380,7 +1458,8 @@
       "journalId": "chemical-engineering-journal",
       "title": "Chemical Engineering Journal",
       "aliases": [
-        "Chemical Engineering Journal"
+        "Chemical Engineering Journal",
+        "Chem Eng J"
       ],
       "metricsByYear": {
         "2012": {
@@ -1867,10 +1946,35 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=CHEM ENG J&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 12.5,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=chemical+engineering+journal",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:55.454575Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=chemical+engineering+journal",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T10:59:55.454575Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Chemical Engineering Journal",
-      "publisher": "Elsevier",
+      "abbreviation": "Chem Eng J",
+      "publisher": "Elsevier BV",
       "issn": "1385-8947",
       "eissn": "1873-3212",
       "issnL": "1385-8947",
@@ -1889,11 +1993,11 @@
       "openAlexId": "S149937609",
       "openAlexUrl": "https://openalex.org/S149937609",
       "openAlexStats": {
-        "worksCount": 80715,
-        "citedByCount": 3745289,
-        "twoYearMeanCitedness": 13.09,
-        "hIndex": 409,
-        "i10Index": 57345
+        "worksCount": 81817,
+        "citedByCount": 3811458,
+        "twoYearMeanCitedness": 11.54,
+        "hIndex": 412,
+        "i10Index": 58124
       },
       "publicationCount": 5,
       "publicationYears": [
@@ -1945,7 +2049,7 @@
           "priority": 60
         }
       },
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
@@ -1954,13 +2058,13 @@
         "hIndex": 369,
         "sjr": 2.259,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=chemical+engineering+journal",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:16.765133Z",
+          "retrievedAt": "2027-01-01T10:59:55.454602Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -1975,9 +2079,382 @@
         "Chemistry–An Asian Journal",
         "Chemistry – An Asian Journal",
         "Chemistry - An Asian Journal",
-        "Chemistry  An Asian Journal"
+        "Chemistry  An Asian Journal",
+        "Chemistry-An Asian Journal",
+        "Chem Asian J"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 4.572,
+          "totalArticles": 372,
+          "totalCites": 6084,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.855005Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.855005Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.855005Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 3.935,
+          "totalArticles": 385,
+          "totalCites": 7131,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854985Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854985Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854985Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 4.587,
+          "totalArticles": 428,
+          "totalCites": 9401,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854966Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854966Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854966Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 4.592,
+          "totalArticles": 332,
+          "totalCites": 10448,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854946Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854946Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854946Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 4.083,
+          "totalArticles": 469,
+          "totalCites": 10417,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854926Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854926Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854926Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 3.692,
+          "totalArticles": 431,
+          "totalCites": 10936,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854905Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854905Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854905Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 3.698,
+          "totalArticles": 475,
+          "totalCites": 12018,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854884Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854884Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854884Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 4.056,
+          "totalArticles": 498,
+          "totalCites": 13186,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854858Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854858Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854858Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 4.568,
+          "totalArticles": 513,
+          "totalCites": 15425,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854837Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854837Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854837Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 4.839,
+          "totalCites": 17327,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854816Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854816Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 4.1,
+          "totalCites": 16123,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854795Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854795Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 3.5,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854773Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 3.3,
+          "totalCites": 16663,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854749Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854749Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 3.2,
           "fiveYearImpactFactor": 3.3,
@@ -1994,7 +2471,7 @@
           "sourceUrls": [
             "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=CHEM-ASIAN J&year=2025"
           ],
-          "verificationStatus": "official-jcr-pdf-verified",
+          "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-17T13:12:00Z",
           "fieldSources": {
             "impactFactor": {
@@ -2028,14 +2505,31 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854698Z",
+              "priority": 90
+            },
+            "jcrReleaseYear": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:12.854698Z",
+              "priority": 90
             }
           },
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=CHEM-ASIAN J&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 17642
         }
       },
-      "abbreviation": "Chemistry  An Asian Journal",
+      "abbreviation": "Chem Asian J",
       "publisher": "Wiley",
       "issn": "1861-4728",
       "eissn": "1861-471X",
@@ -2055,11 +2549,11 @@
       "openAlexId": "S188582317",
       "openAlexUrl": "https://openalex.org/S188582317",
       "openAlexStats": {
-        "worksCount": 10370,
-        "citedByCount": 236547,
-        "twoYearMeanCitedness": 3.17,
-        "hIndex": 150,
-        "i10Index": 5545
+        "worksCount": 10051,
+        "citedByCount": 239390,
+        "twoYearMeanCitedness": 3.52,
+        "hIndex": 151,
+        "i10Index": 5586
       },
       "publicationCount": 3,
       "publicationYears": [
@@ -2088,6 +2582,14 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:33:21.432676Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/CHEM-ASIAN-J",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:00:12.855009Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
@@ -2098,13 +2600,13 @@
         "hIndex": 139,
         "sjr": 0.606,
         "quartile": "Q2",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=chemistry+-+an+asian+journal",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:21.432641Z",
+          "retrievedAt": "2027-01-01T11:00:15.756403Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -2117,9 +2619,381 @@
       "journalId": "electrochimica-acta",
       "title": "Electrochimica Acta",
       "aliases": [
-        "Electrochimica Acta"
+        "Electrochimica Acta",
+        "Electrochim Acta"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 3.777,
+          "totalArticles": 1440,
+          "totalCites": 46698,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180731Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180731Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180731Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 4.086,
+          "totalArticles": 2159,
+          "totalCites": 56724,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180713Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180713Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180713Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 4.504,
+          "totalArticles": 2203,
+          "totalCites": 67465,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180694Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180694Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180694Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 4.803,
+          "totalArticles": 2302,
+          "totalCites": 76922,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180674Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180674Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180674Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 4.798,
+          "totalArticles": 2341,
+          "totalCites": 84704,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180654Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180654Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180654Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 5.116,
+          "totalArticles": 2144,
+          "totalCites": 96148,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180634Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180634Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180634Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 5.383,
+          "totalArticles": 2122,
+          "totalCites": 103577,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180613Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180613Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180613Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 6.215,
+          "totalArticles": 2225,
+          "totalCites": 118897,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180592Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180592Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180592Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 6.901,
+          "totalArticles": 1705,
+          "totalCites": 134486,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180572Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180572Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180572Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 7.336,
+          "totalCites": 141066,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180551Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180551Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 6.6,
+          "totalCites": 130946,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180530Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180530Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 5.5,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180508Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 5.6,
+          "totalCites": 126304,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180483Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180483Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 5.8,
           "jcrReleaseYear": 2026,
@@ -2164,6 +3038,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:33.180435Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -2183,17 +3065,44 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ELECTROCHIM ACTA&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 124974
+        },
+        "2026": {
+          "impactFactor": 5.8,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=electrochimica+acta",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:35.883551Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=electrochimica+acta",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:00:35.883551Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Electrochimica Acta",
-      "publisher": "Elsevier",
+      "abbreviation": "Electrochim Acta",
+      "publisher": "Elsevier BV",
       "issn": "0013-4686",
       "eissn": "1873-3859",
       "issnL": "0013-4686",
       "allIssns": [
         "0013-4686",
-        "1873-3859"
+        "1873-3859",
+        "0965-5441"
       ],
       "homepage": "http://www.elsevier.com/wps/find/journaldescription.cws_home/205/description#description",
       "countryCode": "GB",
@@ -2206,11 +3115,11 @@
       "openAlexId": "S198339081",
       "openAlexUrl": "https://openalex.org/S198339081",
       "openAlexStats": {
-        "worksCount": 54020,
-        "citedByCount": 2213565,
-        "twoYearMeanCitedness": 5.67,
-        "hIndex": 351,
-        "i10Index": 38186
+        "worksCount": 54138,
+        "citedByCount": 2244765,
+        "twoYearMeanCitedness": 5.45,
+        "hIndex": 354,
+        "i10Index": 38411
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -2237,24 +3146,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:33:25.204521Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/ELECTROCHIM-ACTA",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:00:33.180735Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 9.5,
         "hIndex": 303,
         "sjr": 0.954,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=electrochimica+acta",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:25.204508Z",
+          "retrievedAt": "2027-01-01T11:00:35.883575Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -2268,7 +3185,8 @@
       "aliases": [
         "Energy & Environmental Science",
         "Energy &amp; Environmental Science",
-        "Energy Environ. Sci."
+        "Energy Environ. Sci.",
+        "Energy Environ Sci"
       ],
       "metricsByYear": {
         "2012": {
@@ -2746,7 +3664,7 @@
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
         }
       },
-      "abbreviation": "Energy Environ. Sci.",
+      "abbreviation": "Energy Environ Sci",
       "publisher": "Royal Society of Chemistry",
       "issn": "1754-5692",
       "eissn": "1754-5706",
@@ -2764,11 +3682,11 @@
       "openAlexId": "S117082959",
       "openAlexUrl": "https://openalex.org/S117082959",
       "openAlexStats": {
-        "worksCount": 8462,
-        "citedByCount": 1460062,
-        "twoYearMeanCitedness": 29.12,
-        "hIndex": 551,
-        "i10Index": 6599
+        "worksCount": 8492,
+        "citedByCount": 1484057,
+        "twoYearMeanCitedness": 30.58,
+        "hIndex": 556,
+        "i10Index": 6641
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -2812,13 +3730,13 @@
       "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ENERG ENVIRON SCI&year=2025",
       "jcrPdfVerificationStatus": "verified-from-uploaded-jcr-pdf",
       "scopusLatest": {
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=energy+%26+environmental+science",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-10-01T10:07:14.585052Z",
+          "retrievedAt": "2027-01-01T11:00:55.365646Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -2828,7 +3746,8 @@
       "journalId": "journal-of-environmental-chemical-engineering",
       "title": "Journal of environmental chemical engineering",
       "aliases": [
-        "Journal of Environmental Chemical Engineering"
+        "Journal of Environmental Chemical Engineering",
+        "J Environ Chem Eng"
       ],
       "metricsByYear": {
         "2025": {
@@ -2899,10 +3818,35 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=J ENVIRON CHEM ENG&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 7.5,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=journal+of+environmental+chemical+engineering",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:16.279247Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=journal+of+environmental+chemical+engineering",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:16.279247Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Journal of Environmental Chemical Engineering",
-      "publisher": "Elsevier",
+      "abbreviation": "J Environ Chem Eng",
+      "publisher": "Elsevier BV",
       "issn": "2213-3437",
       "eissn": "2213-3437",
       "issnL": "2213-2929",
@@ -2921,11 +3865,11 @@
       "openAlexId": "S2764859491",
       "openAlexUrl": "https://openalex.org/S2764859491",
       "openAlexStats": {
-        "worksCount": 26092,
-        "citedByCount": 635734,
-        "twoYearMeanCitedness": 8.49,
-        "hIndex": 204,
-        "i10Index": 14449
+        "worksCount": 26357,
+        "citedByCount": 652303,
+        "twoYearMeanCitedness": 7.33,
+        "hIndex": 207,
+        "i10Index": 14764
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -2957,19 +3901,19 @@
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 10.2,
         "hIndex": 172,
         "sjr": 1.273,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=journal+of+environmental+chemical+engineering",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:33.540961Z",
+          "retrievedAt": "2027-01-01T11:01:16.279274Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -2982,7 +3926,8 @@
       "title": "Journal of Materials Chemistry",
       "aliases": [
         "Journal of Materials Chemistry",
-        "J. Mater. Chem."
+        "J. Mater. Chem.",
+        "J Mater Chem"
       ],
       "metricsByYear": {
         "2013": {
@@ -3063,7 +4008,7 @@
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
         }
       },
-      "abbreviation": "J. Mater. Chem.",
+      "abbreviation": "J Mater Chem",
       "publisher": "Royal Society of Chemistry",
       "issn": "0959-9428",
       "eissn": "1364-5501",
@@ -3081,11 +4026,11 @@
       "openAlexId": "S45305740",
       "openAlexUrl": "https://openalex.org/S45305740",
       "openAlexStats": {
-        "worksCount": 18471,
-        "citedByCount": 1298612,
+        "worksCount": 18453,
+        "citedByCount": 1313500,
         "twoYearMeanCitedness": 0.0,
-        "hIndex": 383,
-        "i10Index": 15130
+        "hIndex": 386,
+        "i10Index": 15151
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -3136,13 +4081,13 @@
       "frequency": "",
       "latestMetricYear": 2013,
       "scopusLatest": {
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=journal+of+materials+chemistry",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:37.840753Z",
+          "retrievedAt": "2027-01-01T11:01:36.362726Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3154,9 +4099,381 @@
       "journalId": "journal-of-power-sources",
       "title": "Journal of Power Sources",
       "aliases": [
-        "Journal of Power Sources"
+        "Journal of Power Sources",
+        "J Power Sources"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 4.675,
+          "totalArticles": 1236,
+          "totalCites": 55389,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747969Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747969Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747969Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 5.211,
+          "totalArticles": 1529,
+          "totalCites": 66425,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747951Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747951Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747951Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 6.217,
+          "totalArticles": 2139,
+          "totalCites": 83937,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747932Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747932Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747932Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 6.333,
+          "totalArticles": 1973,
+          "totalCites": 90839,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747913Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747913Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747913Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 6.395,
+          "totalArticles": 1633,
+          "totalCites": 99158,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747894Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747894Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747894Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 6.945,
+          "totalArticles": 1315,
+          "totalCites": 113385,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747874Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747874Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747874Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 7.467,
+          "totalArticles": 1198,
+          "totalCites": 116432,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747854Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747854Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747854Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 8.247,
+          "totalArticles": 1256,
+          "totalCites": 125055,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747834Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747834Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747834Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 9.127,
+          "totalArticles": 1346,
+          "totalCites": 140819,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747814Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747814Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747814Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 9.794,
+          "totalCites": 157002,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747793Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747793Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 9.2,
+          "totalCites": 146453,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747772Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747772Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 8.1,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747750Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 7.9,
+          "totalCites": 150348,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747727Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747727Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 8.4,
           "fiveYearImpactFactor": 8.4,
@@ -3237,21 +4554,56 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:53.747681Z",
+              "priority": 90
             }
           },
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=J POWER SOURCES&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 161739
+        },
+        "2026": {
+          "impactFactor": 8.4,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=journal+of+power+sources",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:56.271209Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=journal+of+power+sources",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:01:56.271209Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Journal of Power Sources",
-      "publisher": "Elsevier",
+      "abbreviation": "J Power Sources",
+      "publisher": "Elsevier BV",
       "issn": "0378-7753",
       "eissn": "1873-2755",
       "issnL": "0378-7753",
       "allIssns": [
         "0378-7753",
-        "1873-2755"
+        "1873-2755",
+        "0965-5441"
       ],
       "homepage": "http://www.elsevier.com/wps/find/journaldescription.cws_home/504093/description",
       "countryCode": "NL",
@@ -3264,11 +4616,11 @@
       "openAlexId": "S177147899",
       "openAlexUrl": "https://openalex.org/S177147899",
       "openAlexStats": {
-        "worksCount": 41699,
-        "citedByCount": 2498161,
-        "twoYearMeanCitedness": 9.12,
-        "hIndex": 449,
-        "i10Index": 31455
+        "worksCount": 41872,
+        "citedByCount": 2540110,
+        "twoYearMeanCitedness": 8.84,
+        "hIndex": 455,
+        "i10Index": 31658
       },
       "foundedYear": 1976,
       "publicationCount": 6,
@@ -3312,9 +4664,17 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:33:41.849882Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/J-POWER-SOURCES",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:01:53.747974Z",
+          "priority": 90
         }
       },
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
@@ -3323,13 +4683,13 @@
         "hIndex": 396,
         "sjr": 1.598,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=journal+of+power+sources",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:41.849868Z",
+          "retrievedAt": "2027-01-01T11:01:56.271238Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3341,7 +4701,8 @@
       "journalId": "materials-today-chemistry",
       "title": "Materials Today Chemistry",
       "aliases": [
-        "Materials Today Chemistry"
+        "Materials Today Chemistry",
+        "Mater Today Chem"
       ],
       "metricsByYear": {
         "2025": {
@@ -3412,10 +4773,35 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=MATER TODAY CHEM&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 7.4,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=materials+today+chemistry",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:18.319009Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=materials+today+chemistry",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:18.319009Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Materials Today Chemistry",
-      "publisher": "Elsevier",
+      "abbreviation": "Mater Today Chem",
+      "publisher": "Elsevier BV",
       "issn": "2468-5194",
       "eissn": "2468-5194",
       "issnL": "2468-5194",
@@ -3433,11 +4819,11 @@
       "openAlexId": "S2898120712",
       "openAlexUrl": "https://openalex.org/S2898120712",
       "openAlexStats": {
-        "worksCount": 4153,
-        "citedByCount": 84235,
-        "twoYearMeanCitedness": 7.97,
-        "hIndex": 102,
-        "i10Index": 2088
+        "worksCount": 4216,
+        "citedByCount": 86581,
+        "twoYearMeanCitedness": 6.93,
+        "hIndex": 103,
+        "i10Index": 2129
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -3469,19 +4855,19 @@
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 11.9,
         "hIndex": 88,
         "sjr": 1.152,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=materials+today+chemistry",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:46.189384Z",
+          "retrievedAt": "2027-01-01T11:02:18.319034Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3493,7 +4879,8 @@
       "journalId": "materials-today-energy",
       "title": "Materials Today Energy",
       "aliases": [
-        "Materials Today Energy"
+        "Materials Today Energy",
+        "Mater Today Energy"
       ],
       "metricsByYear": {
         "2025": {
@@ -3568,10 +4955,35 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=MATER TODAY ENERGY&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 8.1,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=materials+today+energy",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:39.195470Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=materials+today+energy",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:39.195470Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Materials Today Energy",
-      "publisher": "Elsevier",
+      "abbreviation": "Mater Today Energy",
+      "publisher": "Elsevier BV",
       "issn": "2468-6069",
       "eissn": "2468-6069",
       "issnL": "2468-6069",
@@ -3589,11 +5001,11 @@
       "openAlexId": "S2898308537",
       "openAlexUrl": "https://openalex.org/S2898308537",
       "openAlexStats": {
-        "worksCount": 2406,
-        "citedByCount": 72003,
-        "twoYearMeanCitedness": 7.75,
-        "hIndex": 106,
-        "i10Index": 1590
+        "worksCount": 2433,
+        "citedByCount": 73449,
+        "twoYearMeanCitedness": 7.43,
+        "hIndex": 107,
+        "i10Index": 1614
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -3625,19 +5037,19 @@
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 13.9,
         "hIndex": 95,
         "sjr": 1.88,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=materials+today+energy",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:50.509052Z",
+          "retrievedAt": "2027-01-01T11:02:39.195497Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3649,7 +5061,8 @@
       "journalId": "nanomaterials",
       "title": "Nanomaterials",
       "aliases": [
-        "Nanomaterials"
+        "Nanomaterials",
+        "Nanomaterials (Basel)"
       ],
       "metricsByYear": {
         "2025": {
@@ -3728,10 +5141,35 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=NANOMATERIALS-BASEL&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 4.8,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=nanomaterials",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:59.247371Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=nanomaterials",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:02:59.247371Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Nanomaterials",
-      "publisher": "MDPI",
+      "abbreviation": "Nanomaterials (Basel)",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
       "issn": "2079-4991",
       "eissn": "2079-4991",
       "issnL": "2079-4991",
@@ -3749,11 +5187,11 @@
       "openAlexId": "S2764646681",
       "openAlexUrl": "https://openalex.org/S2764646681",
       "openAlexStats": {
-        "worksCount": 23085,
-        "citedByCount": 626065,
-        "twoYearMeanCitedness": 5.78,
-        "hIndex": 223,
-        "i10Index": 14587
+        "worksCount": 23245,
+        "citedByCount": 644495,
+        "twoYearMeanCitedness": 7.77,
+        "hIndex": 228,
+        "i10Index": 14876
       },
       "publicationCount": 3,
       "publicationYears": [
@@ -3786,19 +5224,19 @@
       "currentlyUsedInPublications": true,
       "country": "Switzerland",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 10.3,
         "hIndex": 175,
         "sjr": 0.805,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=nanomaterials",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:54.249453Z",
+          "retrievedAt": "2027-01-01T11:02:59.247400Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3810,9 +5248,381 @@
       "journalId": "optics-communications",
       "title": "Optics Communications",
       "aliases": [
-        "Optics Communications"
+        "Optics Communications",
+        "Opt Commun"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 1.438,
+          "totalArticles": 986,
+          "totalCites": 16532,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695802Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695802Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695802Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 1.542,
+          "totalArticles": 967,
+          "totalCites": 18419,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695783Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695783Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695783Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 1.449,
+          "totalArticles": 962,
+          "totalCites": 18622,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695763Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695763Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695763Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 1.48,
+          "totalArticles": 1041,
+          "totalCites": 18880,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695742Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695742Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695742Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 1.588,
+          "totalArticles": 847,
+          "totalCites": 19946,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695722Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695722Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695722Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 1.887,
+          "totalArticles": 1028,
+          "totalCites": 21801,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695702Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695702Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695702Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 1.961,
+          "totalArticles": 1004,
+          "totalCites": 22968,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695681Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695681Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695681Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 2.125,
+          "totalArticles": 987,
+          "totalCites": 23379,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695661Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695661Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695661Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 2.31,
+          "totalArticles": 1024,
+          "totalCites": 25457,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695640Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695640Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695640Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 2.335,
+          "totalCites": 26676,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695618Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695618Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 2.4,
+          "totalCites": 26625,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695596Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695596Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 2.2,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695575Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 2.5,
+          "totalCites": 27116,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695551Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695551Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 2.7,
           "jcrReleaseYear": 2026,
@@ -3857,6 +5667,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:16.695503Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -3876,17 +5694,44 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=OPT COMMUN&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 27551
+        },
+        "2026": {
+          "impactFactor": 2.7,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=optics+communications",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:19.283876Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=optics+communications",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:19.283876Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Optics Communications",
-      "publisher": "Elsevier",
+      "abbreviation": "Opt Commun",
+      "publisher": "Elsevier BV",
       "issn": "0030-4018",
       "eissn": "1873-0310",
       "issnL": "0030-4018",
       "allIssns": [
         "0030-4018",
-        "1873-0310"
+        "1873-0310",
+        "0217-7323"
       ],
       "homepage": "http://www.elsevier.com/wps/find/journaldescription.cws_home/505711/description",
       "countryCode": "NL",
@@ -3899,11 +5744,11 @@
       "openAlexId": "S186881120",
       "openAlexUrl": "https://openalex.org/S186881120",
       "openAlexStats": {
-        "worksCount": 40622,
-        "citedByCount": 739834,
-        "twoYearMeanCitedness": 3.07,
-        "hIndex": 205,
-        "i10Index": 18907
+        "worksCount": 40733,
+        "citedByCount": 750515,
+        "twoYearMeanCitedness": 2.88,
+        "hIndex": 206,
+        "i10Index": 19071
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -3930,24 +5775,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:33:58.687485Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/OPT-COMMUN",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:03:16.695806Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 4.7,
         "hIndex": 162,
         "sjr": 0.546,
         "quartile": "Q2",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=optics+communications",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:33:58.687470Z",
+          "retrievedAt": "2027-01-01T11:03:19.283903Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -3959,9 +5812,381 @@
       "journalId": "organic-electronics",
       "title": "Organic Electronics",
       "aliases": [
-        "Organic Electronics"
+        "Organic Electronics",
+        "Org Electron"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 3.836,
+          "totalArticles": 459,
+          "totalCites": 5856,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680114Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680114Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680114Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 3.676,
+          "totalArticles": 476,
+          "totalCites": 7421,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680094Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680094Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680094Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 3.827,
+          "totalArticles": 498,
+          "totalCites": 9341,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680074Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680074Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680074Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 3.471,
+          "totalArticles": 451,
+          "totalCites": 10088,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680045Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680045Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680045Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 3.399,
+          "totalArticles": 503,
+          "totalCites": 11069,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680026Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680026Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680026Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 3.68,
+          "totalArticles": 538,
+          "totalCites": 11814,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680007Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680007Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.680007Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 3.495,
+          "totalArticles": 575,
+          "totalCites": 12429,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679987Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679987Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679987Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 3.31,
+          "totalArticles": 519,
+          "totalCites": 13319,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679967Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679967Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679967Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 3.721,
+          "totalArticles": 436,
+          "totalCites": 14945,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679948Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679948Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679948Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 3.868,
+          "totalCites": 14558,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679927Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679927Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 3.2,
+          "totalCites": 12508,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679905Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679905Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 2.7,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679883Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 2.6,
+          "totalCites": 10920,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679859Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679859Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 2.9,
           "jcrReleaseYear": 2026,
@@ -4006,6 +6231,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:36.679810Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -4029,11 +6262,37 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ORG ELECTRON&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 9946
+        },
+        "2026": {
+          "impactFactor": 2.9,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=organic+electronics",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:39.260022Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=organic+electronics",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:39.260022Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Organic Electronics",
-      "publisher": "Elsevier",
+      "abbreviation": "Org Electron",
+      "publisher": "Elsevier BV",
       "issn": "1566-1199",
       "eissn": "1878-5530",
       "issnL": "1566-1199",
@@ -4052,11 +6311,11 @@
       "openAlexId": "S99846442",
       "openAlexUrl": "https://openalex.org/S99846442",
       "openAlexStats": {
-        "worksCount": 7155,
-        "citedByCount": 208968,
-        "twoYearMeanCitedness": 3.17,
-        "hIndex": 136,
-        "i10Index": 5201
+        "worksCount": 7165,
+        "citedByCount": 212070,
+        "twoYearMeanCitedness": 2.89,
+        "hIndex": 138,
+        "i10Index": 5232
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -4083,24 +6342,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:34:03.302975Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/ORG-ELECTRON",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:03:36.680118Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 5.9,
         "hIndex": 123,
         "sjr": 0.603,
         "quartile": "Q2",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=organic+electronics",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:34:03.302960Z",
+          "retrievedAt": "2027-01-01T11:03:39.260049Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4112,9 +6379,381 @@
       "journalId": "polymers",
       "title": "Polymers",
       "aliases": [
-        "Polymers"
+        "Polymers",
+        "Polymers (Basel)"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 1.687,
+          "totalArticles": 79,
+          "totalCites": 308,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702651Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702651Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702651Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 2.505,
+          "totalArticles": 56,
+          "totalCites": 677,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702630Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702630Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702630Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 3.681,
+          "totalArticles": 159,
+          "totalCites": 1242,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702608Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702608Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702608Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 2.944,
+          "totalArticles": 149,
+          "totalCites": 1837,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702540Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702540Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702540Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 3.364,
+          "totalArticles": 438,
+          "totalCites": 2890,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702520Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702520Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702520Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 2.935,
+          "totalArticles": 725,
+          "totalCites": 4549,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702499Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702499Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702499Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 3.164,
+          "totalArticles": 1407,
+          "totalCites": 7759,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702477Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702477Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702477Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 3.426,
+          "totalArticles": 2111,
+          "totalCites": 14006,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702455Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702455Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702455Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 4.329,
+          "totalArticles": 3030,
+          "totalCites": 27637,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702433Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702433Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702433Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 4.967,
+          "totalCites": 48436,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702410Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702410Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 5.0,
+          "totalCites": 71416,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702386Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702386Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 4.7,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702362Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 4.9,
+          "totalCites": 121159,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702336Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702336Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 5.8,
           "jcrReleaseYear": 2026,
@@ -4159,6 +6798,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:56.702284Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -4178,11 +6825,37 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=POLYMERS-BASEL&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 158068
+        },
+        "2026": {
+          "impactFactor": 5.8,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=polymers",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:59.565162Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=polymers",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:03:59.565162Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Polymers",
-      "publisher": "MDPI",
+      "abbreviation": "Polymers (Basel)",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
       "issn": "2073-4360",
       "eissn": "2073-4360",
       "issnL": "2073-4360",
@@ -4200,11 +6873,11 @@
       "openAlexId": "S123288148",
       "openAlexUrl": "https://openalex.org/S123288148",
       "openAlexStats": {
-        "worksCount": 33229,
-        "citedByCount": 948076,
-        "twoYearMeanCitedness": 7.28,
-        "hIndex": 264,
-        "i10Index": 21286
+        "worksCount": 33459,
+        "citedByCount": 987673,
+        "twoYearMeanCitedness": 9.29,
+        "hIndex": 270,
+        "i10Index": 21824
       },
       "publicationCount": 2,
       "publicationYears": [
@@ -4232,24 +6905,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:34:07.161162Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/POLYMERS-BASEL",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:03:56.702655Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "Switzerland",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 11.0,
         "hIndex": 199,
         "sjr": 0.928,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=polymers",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:34:07.161147Z",
+          "retrievedAt": "2027-01-01T11:03:59.565189Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4261,9 +6942,381 @@
       "journalId": "separation-and-purification-technology",
       "title": "Separation and Purification Technology",
       "aliases": [
-        "Separation and Purification Technology"
+        "Separation and Purification Technology",
+        "Sep Purif Technol"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 2.894,
+          "totalArticles": 479,
+          "totalCites": 10602,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961742Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961742Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961742Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 3.065,
+          "totalArticles": 594,
+          "totalCites": 12770,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961723Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961723Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961723Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 3.091,
+          "totalArticles": 565,
+          "totalCites": 14804,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961705Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961705Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961705Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 3.299,
+          "totalArticles": 659,
+          "totalCites": 17259,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961686Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961686Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961686Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 3.359,
+          "totalArticles": 465,
+          "totalCites": 20723,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961667Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961667Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961667Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 3.927,
+          "totalArticles": 767,
+          "totalCites": 24362,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961647Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961647Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961647Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 5.107,
+          "totalArticles": 741,
+          "totalCites": 28152,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961627Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961627Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961627Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 5.774,
+          "totalArticles": 1127,
+          "totalCites": 34812,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961606Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961606Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961606Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 7.312,
+          "totalArticles": 1463,
+          "totalCites": 48147,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961585Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961585Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961585Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 9.136,
+          "totalCites": 65771,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961564Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961564Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 8.6,
+          "totalCites": 76726,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961542Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961542Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 8.1,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961519Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 9.0,
+          "totalCites": 121121,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961496Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961496Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 9.1,
           "jcrReleaseYear": 2026,
@@ -4308,6 +7361,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:16.961449Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -4327,11 +7388,37 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=SEP PURIF TECHNOL&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 159203
+        },
+        "2026": {
+          "impactFactor": 9.1,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=separation+and+purification+technology",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:19.608583Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=separation+and+purification+technology",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:19.608583Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Separation and Purification Technology",
-      "publisher": "Elsevier",
+      "abbreviation": "Sep Purif Technol",
+      "publisher": "Elsevier BV",
       "issn": "1383-5866",
       "eissn": "1873-3794",
       "issnL": "1383-5866",
@@ -4350,11 +7437,11 @@
       "openAlexId": "S69753523",
       "openAlexUrl": "https://openalex.org/S69753523",
       "openAlexStats": {
-        "worksCount": 31956,
-        "citedByCount": 1084786,
-        "twoYearMeanCitedness": 9.75,
-        "hIndex": 254,
-        "i10Index": 21778
+        "worksCount": 32326,
+        "citedByCount": 1107119,
+        "twoYearMeanCitedness": 8.53,
+        "hIndex": 257,
+        "i10Index": 22052
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -4381,24 +7468,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T10:34:11.485393Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/SEP-PURIF-TECHNOL",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:04:16.961746Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 14.3,
         "hIndex": 226,
         "sjr": 1.564,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=separation+and+purification+technology",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:34:11.485380Z",
+          "retrievedAt": "2027-01-01T11:04:19.608610Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4410,9 +7505,381 @@
       "journalId": "solar-energy",
       "title": "Solar Energy",
       "aliases": [
-        "Solar Energy"
+        "Solar Energy",
+        "Sol Energy"
       ],
       "metricsByYear": {
+        "2012": {
+          "impactFactor": 2.952,
+          "totalArticles": 349,
+          "totalCites": 10348,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089217Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089217Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089217Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2013": {
+          "impactFactor": 3.541,
+          "totalArticles": 402,
+          "totalCites": 13069,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089198Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089198Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089198Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2014": {
+          "impactFactor": 3.469,
+          "totalArticles": 491,
+          "totalCites": 16656,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089178Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089178Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089178Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2015": {
+          "impactFactor": 3.685,
+          "totalArticles": 585,
+          "totalCites": 18965,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089158Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089158Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089158Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2016": {
+          "impactFactor": 4.018,
+          "totalArticles": 701,
+          "totalCites": 24226,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089139Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089139Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089139Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2017": {
+          "impactFactor": 4.374,
+          "totalArticles": 832,
+          "totalCites": 29151,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089118Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089118Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089118Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2018": {
+          "impactFactor": 4.674,
+          "totalArticles": 1048,
+          "totalCites": 33264,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089097Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089097Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089097Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2019": {
+          "impactFactor": 4.608,
+          "totalArticles": 1077,
+          "totalCites": 36018,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089077Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089077Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089077Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2020": {
+          "impactFactor": 5.742,
+          "totalArticles": 1152,
+          "totalCites": 47228,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089047Z",
+              "priority": 90
+            },
+            "totalArticles": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089047Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089047Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2021": {
+          "impactFactor": 7.188,
+          "totalCites": 58637,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089026Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089026Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2022": {
+          "impactFactor": 6.7,
+          "totalCites": 59215,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089004Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.089004Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2023": {
+          "impactFactor": 6.0,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.088981Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
+        "2024": {
+          "impactFactor": 6.6,
+          "totalCites": 61493,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.088957Z",
+              "priority": 90
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.088957Z",
+              "priority": 90
+            }
+          },
+          "verificationStatus": "secondary-source"
+        },
         "2025": {
           "impactFactor": 7.9,
           "jcrReleaseYear": 2026,
@@ -4457,6 +7924,14 @@
               "verificationStatus": "official-jcr-pdf-verified",
               "retrievedAt": "2026-07-17T13:12:00Z",
               "priority": 100
+            },
+            "totalCites": {
+              "name": "Bioxbio",
+              "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:37.088910Z",
+              "priority": 90
             }
           },
           "verificationStatus": "secondary-source",
@@ -4476,11 +7951,37 @@
           "retrievedAt": "2026-07-17T13:12:00Z",
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=SOL ENERGY&year=2025",
           "officialJcrPdfVerified": true,
-          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+          "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf",
+          "totalCites": 66608
+        },
+        "2026": {
+          "impactFactor": 7.9,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+energy",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:39.829176Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+energy",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:04:39.829176Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Solar Energy",
-      "publisher": "Elsevier",
+      "abbreviation": "Sol Energy",
+      "publisher": "Elsevier BV",
       "issn": "0038-092X",
       "eissn": "1471-1257",
       "issnL": "0038-092X",
@@ -4499,11 +8000,11 @@
       "openAlexId": "S5745031",
       "openAlexUrl": "https://openalex.org/S5745031",
       "openAlexStats": {
-        "worksCount": 20334,
-        "citedByCount": 958373,
-        "twoYearMeanCitedness": 9.42,
-        "hIndex": 315,
-        "i10Index": 13674
+        "worksCount": 20137,
+        "citedByCount": 983998,
+        "twoYearMeanCitedness": 9.3,
+        "hIndex": 321,
+        "i10Index": 13798
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -4530,24 +8031,32 @@
           "verificationStatus": "secondary-source",
           "retrievedAt": "2026-07-16T11:54:37.428029Z",
           "priority": 60
+        },
+        "bioxbio": {
+          "name": "Bioxbio",
+          "url": "https://www.bioxbio.com/journal/SOL-ENERGY",
+          "type": "secondary-source",
+          "verificationStatus": "secondary-source",
+          "retrievedAt": "2027-01-01T11:04:37.089222Z",
+          "priority": 90
         }
       },
       "currentlyUsedInPublications": true,
       "country": "United Kingdom",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 13.0,
         "hIndex": 252,
         "sjr": 1.336,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=solar+energy",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T11:54:37.427995Z",
+          "retrievedAt": "2027-01-01T11:04:39.829203Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4559,7 +8068,8 @@
       "journalId": "solar-energy-materials-and-solar-cells",
       "title": "Solar Energy Materials and Solar Cells",
       "aliases": [
-        "Solar Energy Materials and Solar Cells"
+        "Solar Energy Materials and Solar Cells",
+        "Sol Energy Mater Sol Cells"
       ],
       "metricsByYear": {
         "2025": {
@@ -4634,16 +8144,42 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=SOL ENERG MAT SOL C&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 6.6,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+energy+materials+and+solar+cells",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:05:00.360206Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+energy+materials+and+solar+cells",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:05:00.360206Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Solar Energy Materials and Solar Cells",
-      "publisher": "Elsevier",
+      "abbreviation": "Sol Energy Mater Sol Cells",
+      "publisher": "Elsevier BV",
       "issn": "0927-0248",
       "eissn": "1879-3398",
       "issnL": "0927-0248",
       "allIssns": [
         "0927-0248",
-        "1879-3398"
+        "1879-3398",
+        "1537-6494"
       ],
       "homepage": "https://www.sciencedirect.com/journal/solar-energy-materials-and-solar-cellsnals&journal=09270248",
       "countryCode": "NL",
@@ -4656,11 +8192,11 @@
       "openAlexId": "S166040772",
       "openAlexUrl": "https://openalex.org/S166040772",
       "openAlexStats": {
-        "worksCount": 13912,
-        "citedByCount": 672958,
-        "twoYearMeanCitedness": 7.39,
-        "hIndex": 268,
-        "i10Index": 10342
+        "worksCount": 13966,
+        "citedByCount": 687334,
+        "twoYearMeanCitedness": 7.84,
+        "hIndex": 273,
+        "i10Index": 10418
       },
       "publicationCount": 2,
       "publicationYears": [
@@ -4693,19 +8229,19 @@
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 12.1,
         "hIndex": 235,
         "sjr": 1.183,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=solar+energy+materials+and+solar+cells",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:34:20.213979Z",
+          "retrievedAt": "2027-01-01T11:05:00.360233Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4717,7 +8253,8 @@
       "journalId": "solar-rrl",
       "title": "Solar RRL",
       "aliases": [
-        "Solar RRL"
+        "Solar RRL",
+        "Sol RRL"
       ],
       "metricsByYear": {
         "2025": {
@@ -4788,9 +8325,34 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=SOL RRL&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 4.8,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+rrl",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:05:20.350460Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=solar+rrl",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:05:20.350460Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
-      "abbreviation": "Solar RRL",
+      "abbreviation": "Sol RRL",
       "publisher": "Wiley",
       "issn": "2367-198X",
       "eissn": "2367-198X",
@@ -4809,11 +8371,11 @@
       "openAlexId": "S4210176222",
       "openAlexUrl": "https://openalex.org/S4210176222",
       "openAlexStats": {
-        "worksCount": 4107,
-        "citedByCount": 86112,
-        "twoYearMeanCitedness": 4.46,
-        "hIndex": 102,
-        "i10Index": 2228
+        "worksCount": 3962,
+        "citedByCount": 88000,
+        "twoYearMeanCitedness": 4.62,
+        "hIndex": 104,
+        "i10Index": 2274
       },
       "publicationCount": 2,
       "publicationYears": [
@@ -4846,19 +8408,19 @@
       "currentlyUsedInPublications": true,
       "country": "Germany",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 9.6,
         "hIndex": 93,
         "sjr": 1.161,
         "quartile": "Q1",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=solar+rrl",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T11:54:50.146080Z",
+          "retrievedAt": "2027-01-01T11:05:20.350486Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
@@ -4872,7 +8434,8 @@
       "aliases": [
         "The Journal of Physical Chemistry C",
         "J. Phys. Chem. C",
-        "Journal of Physical Chemistry C"
+        "Journal of Physical Chemistry C",
+        "J Phys Chem C Nanomater Interfaces"
       ],
       "metricsByYear": {
         "2012": {
@@ -5328,7 +8891,7 @@
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
         }
       },
-      "abbreviation": "J. Phys. Chem. C",
+      "abbreviation": "J Phys Chem C Nanomater Interfaces",
       "publisher": "American Chemical Society",
       "issn": "1932-7447",
       "eissn": "1932-7455",
@@ -5346,11 +8909,11 @@
       "openAlexId": "S95739953",
       "openAlexUrl": "https://openalex.org/S95739953",
       "openAlexStats": {
-        "worksCount": 59704,
-        "citedByCount": 2572742,
-        "twoYearMeanCitedness": 3.58,
-        "hIndex": 394,
-        "i10Index": 44245
+        "worksCount": 59781,
+        "citedByCount": 2610251,
+        "twoYearMeanCitedness": 3.9,
+        "hIndex": 397,
+        "i10Index": 44515
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -5857,16 +9420,42 @@
           "jcrProfileUrl": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=THIN SOLID FILMS&year=2025",
           "officialJcrPdfVerified": true,
           "fiveYearImpactFactorVerificationStatus": "not-present-in-jcr-pdf"
+        },
+        "2026": {
+          "impactFactor": 2.4,
+          "jcrReleaseYear": 2027,
+          "fieldSources": {
+            "impactFactor": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=thin+solid+films",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:06:00.653835Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            },
+            "jcrReleaseYear": {
+              "name": "JournalSearches",
+              "url": "https://journalsearches.com/journal.php?title=thin+solid+films",
+              "type": "secondary-source",
+              "verificationStatus": "secondary-source",
+              "retrievedAt": "2027-01-01T11:06:00.653835Z",
+              "priority": 60,
+              "note": "Backup JIF source; quartile is stored separately as Scopus quartile."
+            }
+          },
+          "verificationStatus": "secondary-source"
         }
       },
       "abbreviation": "Thin Solid Films",
-      "publisher": "Elsevier",
+      "publisher": "Elsevier BV",
       "issn": "0040-6090",
       "eissn": "1879-2731",
       "issnL": "0040-6090",
       "allIssns": [
         "0040-6090",
-        "1879-2731"
+        "1879-2731",
+        "0217-7323"
       ],
       "homepage": "http://www.journals.elsevier.com/thin-solid-films/",
       "countryCode": "NL",
@@ -5879,11 +9468,11 @@
       "openAlexId": "S84339699",
       "openAlexUrl": "https://openalex.org/S84339699",
       "openAlexStats": {
-        "worksCount": 46911,
-        "citedByCount": 1230714,
-        "twoYearMeanCitedness": 2.49,
-        "hIndex": 275,
-        "i10Index": 27731
+        "worksCount": 46914,
+        "citedByCount": 1251141,
+        "twoYearMeanCitedness": 2.71,
+        "hIndex": 276,
+        "i10Index": 27958
       },
       "publicationCount": 1,
       "publicationYears": [
@@ -5923,19 +9512,19 @@
       "currentlyUsedInPublications": true,
       "country": "Netherlands",
       "frequency": "",
-      "latestMetricYear": 2025,
+      "latestMetricYear": 2026,
       "scopusLatest": {
         "citeScore": 4.3,
         "hIndex": 225,
         "sjr": 0.408,
         "quartile": "Q2",
-        "releaseYear": 2026,
+        "releaseYear": 2027,
         "source": {
           "name": "JournalSearches",
           "url": "https://journalsearches.com/journal.php?title=thin+solid+films",
           "type": "secondary-source",
           "verificationStatus": "secondary-source",
-          "retrievedAt": "2026-07-16T10:34:33.181900Z",
+          "retrievedAt": "2027-01-01T11:06:00.653861Z",
           "priority": 60,
           "metricSystem": "Scopus/SCImago"
         }
