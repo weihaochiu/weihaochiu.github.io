@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:58:12Z",
+  "generatedAt": "2027-01-01T08:23:22Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 526,
-    "activeUsers": 257,
-    "sessions": 298,
-    "engagementRate": 0.18120805369127516
+    "pageViews": 488,
+    "activeUsers": 258,
+    "sessions": 297,
+    "engagementRate": 0.1750841750841751
   },
   "monthlyTrend": [
     {
@@ -39,27 +39,27 @@
     },
     {
       "month": "2026-12",
-      "pageViews": 647,
-      "activeUsers": 273
+      "pageViews": 664,
+      "activeUsers": 287
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 166,
-      "activeUsers": 141
+      "pageViews": 171,
+      "activeUsers": 145
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 64,
-      "activeUsers": 8
+      "pageViews": 65,
+      "activeUsers": 9
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 35,
+      "pageViews": 34,
       "activeUsers": 10
     },
     {
@@ -71,20 +71,14 @@
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/index.html",
-      "pageViews": 18,
+      "pageViews": 17,
       "activeUsers": 3
     },
     {
       "title": "Chinese Journal Publications | Wei-Hao Chiu",
       "path": "/publications/chinese-journals/",
-      "pageViews": 14,
-      "activeUsers": 11
-    },
-    {
-      "title": "News | Wei-Hao Chiu",
-      "path": "/news.html",
-      "pageViews": 12,
-      "activeUsers": 7
+      "pageViews": 16,
+      "activeUsers": 13
     },
     {
       "title": "Coupled morphology and phase regulation of in-situ grown TiO2 nanostructures on graphite felt for enhanced redox kinetics in vanadium redox flow batteries | Wei-Hao Chiu",
@@ -93,28 +87,10 @@
       "activeUsers": 5
     },
     {
-      "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
-      "path": "/publications/10-1002-advs-77623.html",
-      "pageViews": 10,
-      "activeUsers": 9
-    },
-    {
-      "title": "At the NSTC energy research meeting in Hsinchu | Wei-Hao Chiu",
-      "path": "/news/nstc-2025-energy-research-meeting.html",
-      "pageViews": 10,
-      "activeUsers": 5
-    },
-    {
       "title": "Patents | Wei-Hao Chiu",
       "path": "/patents.html",
       "pageViews": 10,
       "activeUsers": 6
-    },
-    {
-      "title": "ChemComm inside front cover for our perovskite study | Wei-Hao Chiu",
-      "path": "/news/chemcomm-2023-inside-front-cover.html",
-      "pageViews": 9,
-      "activeUsers": 3
     },
     {
       "title": "Research Projects | Wei-Hao Chiu",
@@ -133,23 +109,47 @@
       "path": "/publications.html",
       "pageViews": 7,
       "activeUsers": 4
+    },
+    {
+      "title": "Research | Wei-Hao Chiu",
+      "path": "/research.html",
+      "pageViews": 7,
+      "activeUsers": 7
+    },
+    {
+      "title": "News | Wei-Hao Chiu",
+      "path": "/news.html",
+      "pageViews": 6,
+      "activeUsers": 6
+    },
+    {
+      "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
+      "path": "/publications/10-1002-advs-77623.html",
+      "pageViews": 4,
+      "activeUsers": 3
+    },
+    {
+      "title": "Graphitic Carbon Nitride Modified Graphite Felt for Vanadium Redox Flow Battery | Wei-Hao Chiu",
+      "path": "/publications/jsap-2025-autumn-8p-p01-38.html",
+      "pageViews": 4,
+      "activeUsers": 2
     }
   ],
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 279,
-      "activeUsers": 249
+      "sessions": 277,
+      "activeUsers": 251
     },
     {
       "channel": "Referral",
-      "sessions": 13,
+      "sessions": 15,
       "activeUsers": 3
     },
     {
       "channel": "Organic Search",
-      "sessions": 5,
-      "activeUsers": 5
+      "sessions": 4,
+      "activeUsers": 4
     },
     {
       "channel": "AI Assistant",
@@ -161,8 +161,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 279,
-      "activeUsers": 249
+      "sessions": 277,
+      "activeUsers": 251
     },
     {
       "source": "l.meta.ai",
@@ -171,16 +171,16 @@
       "activeUsers": 1
     },
     {
-      "source": "bing",
-      "medium": "organic",
-      "sessions": 3,
-      "activeUsers": 3
-    },
-    {
       "source": "cgu.edu.tw",
       "medium": "referral",
-      "sessions": 1,
+      "sessions": 3,
       "activeUsers": 1
+    },
+    {
+      "source": "bing",
+      "medium": "organic",
+      "sessions": 2,
+      "activeUsers": 2
     },
     {
       "source": "chatgpt.com",
@@ -216,48 +216,43 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 79,
-      "pageViews": 80
+      "activeUsers": 75,
+      "pageViews": 76
     },
     {
       "country": "China",
-      "activeUsers": 33,
-      "pageViews": 35
-    },
-    {
-      "country": "United Kingdom",
-      "activeUsers": 18,
-      "pageViews": 17
-    },
-    {
-      "country": "Brazil",
-      "activeUsers": 17,
-      "pageViews": 16
+      "activeUsers": 36,
+      "pageViews": 38
     },
     {
       "country": "France",
+      "activeUsers": 19,
+      "pageViews": 20
+    },
+    {
+      "country": "United Kingdom",
+      "activeUsers": 19,
+      "pageViews": 18
+    },
+    {
+      "country": "Brazil",
       "activeUsers": 16,
-      "pageViews": 17
-    },
-    {
-      "country": "Hong Kong",
-      "activeUsers": 13,
-      "pageViews": 13
-    },
-    {
-      "country": "Taiwan",
-      "activeUsers": 13,
-      "pageViews": 271
-    },
-    {
-      "country": "India",
-      "activeUsers": 10,
       "pageViews": 15
     },
     {
-      "country": "Ecuador",
-      "activeUsers": 5,
-      "pageViews": 5
+      "country": "Hong Kong",
+      "activeUsers": 14,
+      "pageViews": 14
+    },
+    {
+      "country": "Taiwan",
+      "activeUsers": 14,
+      "pageViews": 233
+    },
+    {
+      "country": "India",
+      "activeUsers": 11,
+      "pageViews": 16
     },
     {
       "country": "Germany",
@@ -285,6 +280,11 @@
       "pageViews": 5
     },
     {
+      "country": "Ecuador",
+      "activeUsers": 4,
+      "pageViews": 4
+    },
+    {
       "country": "Vietnam",
       "activeUsers": 4,
       "pageViews": 4
@@ -293,7 +293,7 @@
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 250
+      "activeUsers": 251
     },
     {
       "device": "mobile",
@@ -314,12 +314,12 @@
       "eventCount": 3
     },
     {
-      "eventName": "openalex_click",
+      "eventName": "scholar_click",
       "eventCount": 2
     },
     {
-      "eventName": "scholar_click",
-      "eventCount": 2
+      "eventName": "openalex_click",
+      "eventCount": 1
     }
   ]
 }
