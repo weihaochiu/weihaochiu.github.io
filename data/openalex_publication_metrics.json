@@ -5,7 +5,7 @@
   "publicationCount": 43,
   "verifiedCount": 43,
   "notFoundCount": 0,
-  "lastSuccessfulUpdate": "2026-12-31T09:31:20Z",
+  "lastSuccessfulUpdate": "2027-01-01T09:52:43Z",
   "records": {
     "10.1016/j.cej.2026.183177": {
       "status": "verified",
@@ -66,8 +66,8 @@
       "openAlexId": "W7118007754",
       "url": "https://openalex.org/W7118007754",
       "citationCount": 7,
-      "fwci": 6.1527,
-      "citationPercentile": 0.96266516,
+      "fwci": 6.0284,
+      "citationPercentile": 0.96163432,
       "isTop1Percent": false,
       "isTop10Percent": true,
       "openAlexUpdatedDate": "2026-12-18T07:30:05.520858"
@@ -79,8 +79,8 @@
       "openAlexId": "W4415443362",
       "url": "https://openalex.org/W4415443362",
       "citationCount": 13,
-      "fwci": 2.0311,
-      "citationPercentile": 0.86459364,
+      "fwci": 1.9961,
+      "citationPercentile": 0.86185279,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -105,8 +105,8 @@
       "openAlexId": "W4411847970",
       "url": "https://openalex.org/W4411847970",
       "citationCount": 9,
-      "fwci": 0.3358,
-      "citationPercentile": 0.27656027,
+      "fwci": 0.3322,
+      "citationPercentile": 0.27441639,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -118,8 +118,8 @@
       "openAlexId": "W4415028078",
       "url": "https://openalex.org/W4415028078",
       "citationCount": 2,
-      "fwci": 0.3125,
-      "citationPercentile": 0.4025052,
+      "fwci": 0.3071,
+      "citationPercentile": 0.39928718,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-10T08:27:13.731797"
@@ -131,8 +131,8 @@
       "openAlexId": "W4411365246",
       "url": "https://openalex.org/W4411365246",
       "citationCount": 2,
-      "fwci": 0.3114,
-      "citationPercentile": 0.40236972,
+      "fwci": 0.3071,
+      "citationPercentile": 0.39928718,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-29T07:05:21.630693"
@@ -157,8 +157,8 @@
       "openAlexId": "W4402883453",
       "url": "https://openalex.org/W4402883453",
       "citationCount": 14,
-      "fwci": 1.1674,
-      "citationPercentile": 0.74775558,
+      "fwci": 1.1523,
+      "citationPercentile": 0.74452061,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -170,8 +170,8 @@
       "openAlexId": "W4400613411",
       "url": "https://openalex.org/W4400613411",
       "citationCount": 17,
-      "fwci": 1.4176,
-      "citationPercentile": 0.79610396,
+      "fwci": 1.3992,
+      "citationPercentile": 0.79305365,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -196,8 +196,8 @@
       "openAlexId": "W4391230843",
       "url": "https://openalex.org/W4391230843",
       "citationCount": 11,
-      "fwci": 0.9173,
-      "citationPercentile": 0.68200914,
+      "fwci": 0.9054,
+      "citationPercentile": 0.67832922,
       "isTop1Percent": false,
       "isTop10Percent": false,
       "openAlexUpdatedDate": "2026-12-17T07:06:39.104651"
@@ -455,12 +455,12 @@
       "title": "Dye-sensitized solar cells with a micro-porous TiO2 electrode and gel polymer electrolytes prepared by in situ cross-link reaction",
       "openAlexId": "W2053005710",
       "url": "https://openalex.org/W2053005710",
-      "citationCount": 44,
-      "fwci": 2.7126,
-      "citationPercentile": 0.8911194,
+      "citationCount": 45,
+      "fwci": 2.7159,
+      "citationPercentile": 0.89146475,
       "isTop1Percent": false,
       "isTop10Percent": false,
-      "openAlexUpdatedDate": "2026-12-19T07:32:56.254426"
+      "openAlexUpdatedDate": "2027-01-01T07:08:09.838822"
     },
     "10.1039/b902595m": {
       "status": "verified",
