@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:23:22Z",
+  "generatedAt": "2027-01-02T07:45:48Z",
   "period": {
     "overview": "28daysAgo to yesterday",
     "trend": "365daysAgo to yesterday"
   },
   "overview": {
-    "pageViews": 488,
-    "activeUsers": 258,
-    "sessions": 297,
-    "engagementRate": 0.1750841750841751
+    "pageViews": 501,
+    "activeUsers": 266,
+    "sessions": 306,
+    "engagementRate": 0.17320261437908496
   },
   "monthlyTrend": [
     {
@@ -41,32 +41,37 @@
       "month": "2026-12",
       "pageViews": 664,
       "activeUsers": 287
+    },
+    {
+      "month": "2027-01",
+      "pageViews": 18,
+      "activeUsers": 14
     }
   ],
   "topPages": [
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
       "path": "/",
-      "pageViews": 171,
-      "activeUsers": 145
+      "pageViews": 178,
+      "activeUsers": 151
     },
     {
       "title": "International Journal Publications | Wei-Hao Chiu",
       "path": "/publications/international-journals/",
-      "pageViews": 65,
+      "pageViews": 66,
       "activeUsers": 9
     },
     {
       "title": "About | Wei-Hao Chiu",
       "path": "/about.html",
-      "pageViews": 34,
-      "activeUsers": 10
+      "pageViews": 35,
+      "activeUsers": 9
     },
     {
       "title": "Conference Publications | Wei-Hao Chiu",
       "path": "/publications/conferences/",
-      "pageViews": 28,
-      "activeUsers": 5
+      "pageViews": 27,
+      "activeUsers": 4
     },
     {
       "title": "Wei-Hao Chiu, Ph.D. | Academic Profile",
@@ -105,6 +110,12 @@
       "activeUsers": 7
     },
     {
+      "title": "News | Wei-Hao Chiu",
+      "path": "/news.html",
+      "pageViews": 7,
+      "activeUsers": 6
+    },
+    {
       "title": "Publications | Wei-Hao Chiu",
       "path": "/publications.html",
       "pageViews": 7,
@@ -115,12 +126,6 @@
       "path": "/research.html",
       "pageViews": 7,
       "activeUsers": 7
-    },
-    {
-      "title": "News | Wei-Hao Chiu",
-      "path": "/news.html",
-      "pageViews": 6,
-      "activeUsers": 6
     },
     {
       "title": "Asymmetric Fluorinated Spiro Hole-Transport Materials Enabled by a Rapid Core-Forming Strategy for Blade-Coated Perovskite Solar Cells | Wei-Hao Chiu",
@@ -138,8 +143,8 @@
   "trafficChannels": [
     {
       "channel": "Direct",
-      "sessions": 277,
-      "activeUsers": 251
+      "sessions": 286,
+      "activeUsers": 259
     },
     {
       "channel": "Referral",
@@ -161,8 +166,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 277,
-      "activeUsers": 251
+      "sessions": 286,
+      "activeUsers": 259
     },
     {
       "source": "l.meta.ai",
@@ -216,18 +221,18 @@
   "topCountries": [
     {
       "country": "United States",
-      "activeUsers": 75,
-      "pageViews": 76
+      "activeUsers": 77,
+      "pageViews": 78
     },
     {
       "country": "China",
-      "activeUsers": 36,
-      "pageViews": 38
+      "activeUsers": 37,
+      "pageViews": 39
     },
     {
       "country": "France",
-      "activeUsers": 19,
-      "pageViews": 20
+      "activeUsers": 23,
+      "pageViews": 24
     },
     {
       "country": "United Kingdom",
@@ -247,12 +252,17 @@
     {
       "country": "Taiwan",
       "activeUsers": 14,
-      "pageViews": 233
+      "pageViews": 238
     },
     {
       "country": "India",
       "activeUsers": 11,
       "pageViews": 16
+    },
+    {
+      "country": "Singapore",
+      "activeUsers": 6,
+      "pageViews": 6
     },
     {
       "country": "Germany",
@@ -275,7 +285,7 @@
       "pageViews": 3
     },
     {
-      "country": "Singapore",
+      "country": "Vietnam",
       "activeUsers": 5,
       "pageViews": 5
     },
@@ -283,17 +293,12 @@
       "country": "Ecuador",
       "activeUsers": 4,
       "pageViews": 4
-    },
-    {
-      "country": "Vietnam",
-      "activeUsers": 4,
-      "pageViews": 4
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "activeUsers": 251
+      "activeUsers": 259
     },
     {
       "device": "mobile",
